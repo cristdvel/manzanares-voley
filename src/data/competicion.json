@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-27T23:55:46.356Z",
+  "actualizado": "2026-11-28T16:40:00.524Z",
   "temporada": "2026/2027",
   "grupos": [
     {
@@ -14,14 +14,14 @@
           "pos": 1,
           "equipo": "Mirasur School Alevin Femenino",
           "esManzanares": false,
-          "pts": 12,
-          "pj": 4,
-          "pg": 4,
+          "pts": 15,
+          "pj": 5,
+          "pg": 5,
           "pp": 0,
-          "setsFavor": 12,
+          "setsFavor": 15,
           "setsContra": 0,
-          "puntosFavor": 305,
-          "puntosContra": 163
+          "puntosFavor": 380,
+          "puntosContra": 181
         },
         {
           "pos": 2,
@@ -66,43 +66,56 @@
           "pos": 5,
           "equipo": "CV Nueva Castilla Alevin Femenino",
           "esManzanares": false,
-          "pts": 6,
-          "pj": 3,
+          "pts": 7,
+          "pj": 4,
           "pg": 2,
-          "pp": 1,
-          "setsFavor": 6,
-          "setsContra": 4,
-          "puntosFavor": 191,
-          "puntosContra": 154
+          "pp": 2,
+          "setsFavor": 8,
+          "setsContra": 7,
+          "puntosFavor": 291,
+          "puntosContra": 261
         },
         {
           "pos": 6,
           "equipo": "Avp A Pozo Red",
           "esManzanares": false,
           "pts": 6,
-          "pj": 4,
+          "pj": 5,
           "pg": 2,
-          "pp": 2,
+          "pp": 3,
           "setsFavor": 7,
-          "setsContra": 6,
-          "puntosFavor": 276,
-          "puntosContra": 260
+          "setsContra": 9,
+          "puntosFavor": 294,
+          "puntosContra": 335
         },
         {
           "pos": 7,
           "equipo": "Cde Parla Voley Folder B",
           "esManzanares": false,
-          "pts": 3,
-          "pj": 4,
-          "pg": 1,
+          "pts": 5,
+          "pj": 5,
+          "pg": 2,
           "pp": 3,
-          "setsFavor": 4,
-          "setsContra": 9,
-          "puntosFavor": 264,
-          "puntosContra": 303
+          "setsFavor": 7,
+          "setsContra": 11,
+          "puntosFavor": 371,
+          "puntosContra": 403
         },
         {
           "pos": 8,
+          "equipo": "Grupo Egido Pinto B Alevin Femenino",
+          "esManzanares": false,
+          "pts": 4,
+          "pj": 4,
+          "pg": 1,
+          "pp": 3,
+          "setsFavor": 6,
+          "setsContra": 10,
+          "puntosFavor": 325,
+          "puntosContra": 358
+        },
+        {
+          "pos": 9,
           "equipo": "Cde Parla Voley Maxcolchon C Alevin Femenino",
           "esManzanares": false,
           "pts": 3,
@@ -115,30 +128,17 @@
           "puntosContra": 272
         },
         {
-          "pos": 9,
+          "pos": 10,
           "equipo": "CV Madrid B Alevin Femenino",
           "esManzanares": false,
           "pts": 3,
-          "pj": 4,
+          "pj": 5,
           "pg": 1,
-          "pp": 3,
-          "setsFavor": 0,
-          "setsContra": 9,
-          "puntosFavor": 172,
-          "puntosContra": 226
-        },
-        {
-          "pos": 10,
-          "equipo": "Grupo Egido Pinto B Alevin Femenino",
-          "esManzanares": false,
-          "pts": 1,
-          "pj": 3,
-          "pg": 0,
-          "pp": 3,
-          "setsFavor": 3,
-          "setsContra": 9,
-          "puntosFavor": 227,
-          "puntosContra": 279
+          "pp": 4,
+          "setsFavor": 1,
+          "setsContra": 12,
+          "puntosFavor": 251,
+          "puntosContra": 324
         },
         {
           "pos": 11,
@@ -2099,27 +2099,27 @@
           "pos": 1,
           "equipo": "CV Madrid A",
           "esManzanares": false,
-          "pts": 21,
-          "pj": 7,
-          "pg": 7,
+          "pts": 23,
+          "pj": 8,
+          "pg": 8,
           "pp": 0,
-          "setsFavor": 21,
-          "setsContra": 5,
-          "puntosFavor": 640,
-          "puntosContra": 473
+          "setsFavor": 24,
+          "setsContra": 7,
+          "puntosFavor": 752,
+          "puntosContra": 574
         },
         {
           "pos": 2,
           "equipo": "Grupo Egido Pinto A",
           "esManzanares": false,
-          "pts": 20,
-          "pj": 7,
+          "pts": 21,
+          "pj": 8,
           "pg": 7,
-          "pp": 0,
-          "setsFavor": 21,
-          "setsContra": 3,
-          "puntosFavor": 568,
-          "puntosContra": 400
+          "pp": 1,
+          "setsFavor": 23,
+          "setsContra": 6,
+          "puntosFavor": 669,
+          "puntosContra": 512
         },
         {
           "pos": 3,
@@ -2136,6 +2136,19 @@
         },
         {
           "pos": 4,
+          "equipo": "Club Voleibol Torrelodones A",
+          "esManzanares": false,
+          "pts": 16,
+          "pj": 8,
+          "pg": 5,
+          "pp": 3,
+          "setsFavor": 20,
+          "setsContra": 12,
+          "puntosFavor": 709,
+          "puntosContra": 640
+        },
+        {
+          "pos": 5,
           "equipo": "Cd Newman A",
           "esManzanares": false,
           "pts": 14,
@@ -2148,7 +2161,7 @@
           "puntosContra": 571
         },
         {
-          "pos": 5,
+          "pos": 6,
           "equipo": "Coslada Voley A",
           "esManzanares": false,
           "pts": 13,
@@ -2161,43 +2174,30 @@
           "puntosContra": 602
         },
         {
-          "pos": 6,
-          "equipo": "Club Voleibol Torrelodones A",
-          "esManzanares": false,
-          "pts": 13,
-          "pj": 7,
-          "pg": 4,
-          "pp": 3,
-          "setsFavor": 17,
-          "setsContra": 11,
-          "puntosFavor": 602,
-          "puntosContra": 552
-        },
-        {
           "pos": 7,
           "equipo": "Sad Recuerdo A",
           "esManzanares": false,
-          "pts": 10,
-          "pj": 7,
-          "pg": 3,
+          "pts": 13,
+          "pj": 8,
+          "pg": 4,
           "pp": 4,
-          "setsFavor": 13,
+          "setsFavor": 16,
           "setsContra": 12,
-          "puntosFavor": 531,
-          "puntosContra": 502
+          "puntosFavor": 606,
+          "puntosContra": 552
         },
         {
           "pos": 8,
           "equipo": "Manzanares Voley A",
           "esManzanares": true,
           "pts": 6,
-          "pj": 7,
+          "pj": 8,
           "pg": 2,
-          "pp": 5,
-          "setsFavor": 10,
-          "setsContra": 18,
-          "puntosFavor": 513,
-          "puntosContra": 624
+          "pp": 6,
+          "setsFavor": 11,
+          "setsContra": 21,
+          "puntosFavor": 601,
+          "puntosContra": 731
         },
         {
           "pos": 9,
@@ -2217,13 +2217,13 @@
           "equipo": "Cde Voleibol Colmenar A",
           "esManzanares": false,
           "pts": 4,
-          "pj": 7,
+          "pj": 8,
           "pg": 1,
-          "pp": 6,
+          "pp": 7,
           "setsFavor": 6,
-          "setsContra": 19,
-          "puntosFavor": 474,
-          "puntosContra": 588
+          "setsContra": 22,
+          "puntosFavor": 524,
+          "puntosContra": 663
         },
         {
           "pos": 11,
@@ -2837,7 +2837,10 @@
               "aplazado": false,
               "direccion": "GALLUR 2",
               "mapa": "https://www.google.com/maps/search/?api=1&query=GALLUR , CDM GALLUR 2, MADRID",
-              "jugado": false
+              "jugado": true,
+              "setsLocal": 1,
+              "setsVisitante": 3,
+              "resultado": "1-3"
             },
             {
               "id": 59903,
@@ -4029,7 +4032,10 @@
           "aplazado": false,
           "direccion": "GALLUR 2",
           "mapa": "https://www.google.com/maps/search/?api=1&query=GALLUR , CDM GALLUR 2, MADRID",
-          "jugado": false
+          "jugado": true,
+          "setsLocal": 1,
+          "setsVisitante": 3,
+          "resultado": "1-3"
         },
         {
           "id": 59911,
@@ -4224,6 +4230,19 @@
         },
         {
           "pos": 2,
+          "equipo": "Cuv Alcorcón Blanco B",
+          "esManzanares": false,
+          "pts": 18,
+          "pj": 8,
+          "pg": 6,
+          "pp": 2,
+          "setsFavor": 20,
+          "setsContra": 8,
+          "puntosFavor": 649,
+          "puntosContra": 513
+        },
+        {
+          "pos": 3,
           "equipo": "Club Deportivo Loreto Madrid",
           "esManzanares": false,
           "pts": 16,
@@ -4236,7 +4255,7 @@
           "puntosContra": 486
         },
         {
-          "pos": 3,
+          "pos": 4,
           "equipo": "Cuv Alcorcón Naranja C",
           "esManzanares": false,
           "pts": 16,
@@ -4249,7 +4268,7 @@
           "puntosContra": 451
         },
         {
-          "pos": 4,
+          "pos": 5,
           "equipo": "Cde Parla Voley Multiopticas B",
           "esManzanares": false,
           "pts": 15,
@@ -4262,20 +4281,20 @@
           "puntosContra": 465
         },
         {
-          "pos": 5,
-          "equipo": "Cuv Alcorcón Blanco B",
+          "pos": 6,
+          "equipo": "Claret Madrid B",
           "esManzanares": false,
-          "pts": 15,
-          "pj": 7,
-          "pg": 5,
-          "pp": 2,
-          "setsFavor": 17,
-          "setsContra": 8,
-          "puntosFavor": 574,
-          "puntosContra": 471
+          "pts": 14,
+          "pj": 8,
+          "pg": 4,
+          "pp": 4,
+          "setsFavor": 16,
+          "setsContra": 14,
+          "puntosFavor": 622,
+          "puntosContra": 583
         },
         {
-          "pos": 6,
+          "pos": 7,
           "equipo": "A.D.perales",
           "esManzanares": false,
           "pts": 12,
@@ -4286,19 +4305,6 @@
           "setsContra": 11,
           "puntosFavor": 546,
           "puntosContra": 506
-        },
-        {
-          "pos": 7,
-          "equipo": "Claret Madrid B",
-          "esManzanares": false,
-          "pts": 11,
-          "pj": 7,
-          "pg": 3,
-          "pp": 4,
-          "setsFavor": 13,
-          "setsContra": 13,
-          "puntosFavor": 521,
-          "puntosContra": 511
         },
         {
           "pos": 8,
@@ -4318,26 +4324,26 @@
           "equipo": "Manzanares Voley B",
           "esManzanares": true,
           "pts": 6,
-          "pj": 7,
+          "pj": 8,
           "pg": 2,
-          "pp": 5,
-          "setsFavor": 6,
-          "setsContra": 15,
-          "puntosFavor": 373,
-          "puntosContra": 456
+          "pp": 6,
+          "setsFavor": 7,
+          "setsContra": 18,
+          "puntosFavor": 445,
+          "puntosContra": 557
         },
         {
           "pos": 10,
           "equipo": "Salesianos San Miguel",
           "esManzanares": false,
           "pts": 4,
-          "pj": 7,
+          "pj": 8,
           "pg": 1,
-          "pp": 6,
+          "pp": 7,
           "setsFavor": 6,
-          "setsContra": 18,
-          "puntosFavor": 402,
-          "puntosContra": 552
+          "setsContra": 21,
+          "puntosFavor": 444,
+          "puntosContra": 627
         },
         {
           "pos": 11,
@@ -4929,7 +4935,10 @@
               "aplazado": false,
               "direccion": "CARR. DE CARABANCHEL A VILLAVERDE, 82, VILLAVERDE",
               "mapa": "https://www.google.com/maps/search/?api=1&query=COLEGIO GREENFIELD   CARR. DE CARABANCHEL A VILLAVERDE, 82, VILLAVERDE, MADRID",
-              "jugado": false
+              "jugado": true,
+              "setsLocal": 1,
+              "setsVisitante": 3,
+              "resultado": "1-3"
             },
             {
               "id": 73306,
@@ -6147,7 +6156,10 @@
           "aplazado": false,
           "direccion": "CARR. DE CARABANCHEL A VILLAVERDE, 82, VILLAVERDE",
           "mapa": "https://www.google.com/maps/search/?api=1&query=COLEGIO GREENFIELD   CARR. DE CARABANCHEL A VILLAVERDE, 82, VILLAVERDE, MADRID",
-          "jugado": false
+          "jugado": true,
+          "setsLocal": 1,
+          "setsVisitante": 3,
+          "resultado": "1-3"
         },
         {
           "id": 73311,
@@ -6372,6 +6384,19 @@
         },
         {
           "pos": 4,
+          "equipo": "Manzanares Voley A",
+          "esManzanares": true,
+          "pts": 15,
+          "pj": 8,
+          "pg": 5,
+          "pp": 3,
+          "setsFavor": 18,
+          "setsContra": 13,
+          "puntosFavor": 660,
+          "puntosContra": 585
+        },
+        {
+          "pos": 5,
           "equipo": "Cvleganes.com B",
           "esManzanares": false,
           "pts": 14,
@@ -6384,7 +6409,7 @@
           "puntosContra": 553
         },
         {
-          "pos": 5,
+          "pos": 6,
           "equipo": "CV Sanse",
           "esManzanares": false,
           "pts": 14,
@@ -6397,33 +6422,33 @@
           "puntosContra": 571
         },
         {
-          "pos": 6,
-          "equipo": "Manzanares Voley A",
-          "esManzanares": true,
-          "pts": 13,
-          "pj": 7,
-          "pg": 4,
-          "pp": 3,
-          "setsFavor": 15,
-          "setsContra": 11,
-          "puntosFavor": 565,
-          "puntosContra": 496
-        },
-        {
           "pos": 7,
           "equipo": "CV Collado Villalba A",
           "esManzanares": false,
-          "pts": 12,
-          "pj": 7,
+          "pts": 13,
+          "pj": 8,
           "pg": 4,
-          "pp": 3,
-          "setsFavor": 14,
-          "setsContra": 12,
-          "puntosFavor": 544,
-          "puntosContra": 529
+          "pp": 4,
+          "setsFavor": 16,
+          "setsContra": 15,
+          "puntosFavor": 633,
+          "puntosContra": 624
         },
         {
           "pos": 8,
+          "equipo": "VP Madrid A Amarillo",
+          "esManzanares": false,
+          "pts": 9,
+          "pj": 7,
+          "pg": 3,
+          "pp": 4,
+          "setsFavor": 11,
+          "setsContra": 13,
+          "puntosFavor": 523,
+          "puntosContra": 571
+        },
+        {
+          "pos": 9,
           "equipo": "Chv1995 A",
           "esManzanares": false,
           "pts": 9,
@@ -6436,30 +6461,17 @@
           "puntosContra": 584
         },
         {
-          "pos": 9,
-          "equipo": "VP Madrid A Amarillo",
-          "esManzanares": false,
-          "pts": 6,
-          "pj": 6,
-          "pg": 2,
-          "pp": 4,
-          "setsFavor": 8,
-          "setsContra": 13,
-          "puntosFavor": 444,
-          "puntosContra": 498
-        },
-        {
           "pos": 10,
           "equipo": "CV Alcalá Scolatrip",
           "esManzanares": false,
           "pts": 3,
-          "pj": 7,
+          "pj": 8,
           "pg": 1,
-          "pp": 6,
+          "pp": 7,
           "setsFavor": 6,
-          "setsContra": 18,
-          "puntosFavor": 455,
-          "puntosContra": 576
+          "setsContra": 21,
+          "puntosFavor": 528,
+          "puntosContra": 655
         },
         {
           "pos": 11,
@@ -7073,7 +7085,10 @@
               "aplazado": false,
               "direccion": "PASAJE SAN PASCUL S/N",
               "mapa": "https://www.google.com/maps/search/?api=1&query=POLIDEPORTIVO MUNICIPAL MAJALASTABLAS PASAJE SAN PASCUL S/N, LOS MOLINOS",
-              "jugado": false
+              "jugado": true,
+              "setsLocal": 2,
+              "setsVisitante": 3,
+              "resultado": "2-3"
             },
             {
               "id": 59635,
@@ -8267,7 +8282,10 @@
           "aplazado": false,
           "direccion": "PASAJE SAN PASCUL S/N",
           "mapa": "https://www.google.com/maps/search/?api=1&query=POLIDEPORTIVO MUNICIPAL MAJALASTABLAS PASAJE SAN PASCUL S/N, LOS MOLINOS",
-          "jugado": false
+          "jugado": true,
+          "setsLocal": 2,
+          "setsVisitante": 3,
+          "resultado": "2-3"
         },
         {
           "id": 59637,
@@ -8453,14 +8471,14 @@
           "pos": 1,
           "equipo": "Ucam Torrejón A",
           "esManzanares": false,
-          "pts": 21,
-          "pj": 7,
-          "pg": 7,
+          "pts": 24,
+          "pj": 8,
+          "pg": 8,
           "pp": 0,
-          "setsFavor": 21,
+          "setsFavor": 24,
           "setsContra": 2,
-          "puntosFavor": 569,
-          "puntosContra": 391
+          "puntosFavor": 644,
+          "puntosContra": 446
         },
         {
           "pos": 2,
@@ -8477,6 +8495,19 @@
         },
         {
           "pos": 3,
+          "equipo": "CV Collado Villalba A",
+          "esManzanares": false,
+          "pts": 19,
+          "pj": 8,
+          "pg": 6,
+          "pp": 2,
+          "setsFavor": 22,
+          "setsContra": 11,
+          "puntosFavor": 737,
+          "puntosContra": 649
+        },
+        {
+          "pos": 4,
           "equipo": "Feel Alcobendas Negro",
           "esManzanares": false,
           "pts": 18,
@@ -8487,19 +8518,6 @@
           "setsContra": 9,
           "puntosFavor": 699,
           "puntosContra": 567
-        },
-        {
-          "pos": 4,
-          "equipo": "CV Collado Villalba A",
-          "esManzanares": false,
-          "pts": 16,
-          "pj": 7,
-          "pg": 5,
-          "pp": 2,
-          "setsFavor": 19,
-          "setsContra": 10,
-          "puntosFavor": 640,
-          "puntosContra": 569
         },
         {
           "pos": 5,
@@ -8532,13 +8550,13 @@
           "equipo": "VP Madrid A Amarillo",
           "esManzanares": false,
           "pts": 8,
-          "pj": 7,
+          "pj": 8,
           "pg": 3,
-          "pp": 4,
-          "setsFavor": 10,
-          "setsContra": 14,
-          "puntosFavor": 498,
-          "puntosContra": 517
+          "pp": 5,
+          "setsFavor": 11,
+          "setsContra": 17,
+          "puntosFavor": 578,
+          "puntosContra": 614
         },
         {
           "pos": 8,
@@ -8558,13 +8576,13 @@
           "equipo": "CV Sanse Rojo",
           "esManzanares": false,
           "pts": 7,
-          "pj": 7,
+          "pj": 8,
           "pg": 2,
-          "pp": 5,
+          "pp": 6,
           "setsFavor": 13,
-          "setsContra": 19,
-          "puntosFavor": 607,
-          "puntosContra": 701
+          "setsContra": 22,
+          "puntosFavor": 662,
+          "puntosContra": 776
         },
         {
           "pos": 10,
@@ -10606,27 +10624,27 @@
           "pos": 4,
           "equipo": "Claret Madrid A",
           "esManzanares": false,
-          "pts": 12,
-          "pj": 7,
+          "pts": 13,
+          "pj": 8,
           "pg": 4,
-          "pp": 3,
-          "setsFavor": 14,
-          "setsContra": 11,
-          "puntosFavor": 562,
-          "puntosContra": 551
+          "pp": 4,
+          "setsFavor": 16,
+          "setsContra": 14,
+          "puntosFavor": 658,
+          "puntosContra": 666
         },
         {
           "pos": 5,
           "equipo": "Nuestra Señora Del Pilar Cadete Femenino",
           "esManzanares": false,
-          "pts": 10,
-          "pj": 7,
-          "pg": 3,
+          "pts": 12,
+          "pj": 8,
+          "pg": 4,
           "pp": 4,
-          "setsFavor": 14,
-          "setsContra": 13,
-          "puntosFavor": 579,
-          "puntosContra": 591
+          "setsFavor": 17,
+          "setsContra": 15,
+          "puntosFavor": 694,
+          "puntosContra": 687
         },
         {
           "pos": 6,
@@ -10643,6 +10661,19 @@
         },
         {
           "pos": 7,
+          "equipo": "Grupo Egido Pinto B",
+          "esManzanares": false,
+          "pts": 10,
+          "pj": 8,
+          "pg": 3,
+          "pp": 5,
+          "setsFavor": 14,
+          "setsContra": 18,
+          "puntosFavor": 659,
+          "puntosContra": 695
+        },
+        {
+          "pos": 8,
           "equipo": "Las Nieves A",
           "esManzanares": false,
           "pts": 9,
@@ -10655,7 +10686,7 @@
           "puntosContra": 612
         },
         {
-          "pos": 8,
+          "pos": 9,
           "equipo": "VP Madrid C Blanco C",
           "esManzanares": false,
           "pts": 8,
@@ -10668,7 +10699,7 @@
           "puntosContra": 570
         },
         {
-          "pos": 9,
+          "pos": 10,
           "equipo": "CV Nueva Castilla A",
           "esManzanares": false,
           "pts": 8,
@@ -10681,30 +10712,17 @@
           "puntosContra": 614
         },
         {
-          "pos": 10,
-          "equipo": "Grupo Egido Pinto B",
-          "esManzanares": false,
-          "pts": 8,
-          "pj": 7,
-          "pg": 2,
-          "pp": 5,
-          "setsFavor": 11,
-          "setsContra": 16,
-          "puntosFavor": 554,
-          "puntosContra": 611
-        },
-        {
           "pos": 11,
           "equipo": "C.d.v. Vallecas Cadete Femenino",
           "esManzanares": false,
-          "pts": 6,
-          "pj": 8,
+          "pts": 7,
+          "pj": 9,
           "pg": 2,
-          "pp": 6,
-          "setsFavor": 10,
-          "setsContra": 20,
-          "puntosFavor": 647,
-          "puntosContra": 684
+          "pp": 7,
+          "setsFavor": 12,
+          "setsContra": 23,
+          "puntosFavor": 731,
+          "puntosContra": 789
         },
         {
           "pos": 12,
@@ -12769,14 +12787,14 @@
           "pos": 7,
           "equipo": "Cvd Fuenlabrada Cadete Femenino",
           "esManzanares": false,
-          "pts": 7,
-          "pj": 7,
+          "pts": 8,
+          "pj": 8,
           "pg": 2,
-          "pp": 5,
-          "setsFavor": 13,
-          "setsContra": 17,
-          "puntosFavor": 608,
-          "puntosContra": 627
+          "pp": 6,
+          "setsFavor": 15,
+          "setsContra": 20,
+          "puntosFavor": 709,
+          "puntosContra": 737
         },
         {
           "pos": 8,
@@ -12793,6 +12811,19 @@
         },
         {
           "pos": 9,
+          "equipo": "A.D.perales Blanco",
+          "esManzanares": false,
+          "pts": 5,
+          "pj": 7,
+          "pg": 2,
+          "pp": 5,
+          "setsFavor": 8,
+          "setsContra": 18,
+          "puntosFavor": 536,
+          "puntosContra": 583
+        },
+        {
+          "pos": 10,
           "equipo": "CV Getafe Verde",
           "esManzanares": false,
           "pts": 5,
@@ -12805,7 +12836,7 @@
           "puntosContra": 574
         },
         {
-          "pos": 10,
+          "pos": 11,
           "equipo": "C.d.b.colegio Aquila 2",
           "esManzanares": false,
           "pts": 4,
@@ -12816,19 +12847,6 @@
           "setsContra": 19,
           "puntosFavor": 463,
           "puntosContra": 615
-        },
-        {
-          "pos": 11,
-          "equipo": "A.D.perales Blanco",
-          "esManzanares": false,
-          "pts": 3,
-          "pj": 6,
-          "pg": 1,
-          "pp": 5,
-          "setsFavor": 5,
-          "setsContra": 16,
-          "puntosFavor": 426,
-          "puntosContra": 482
         }
       ],
       "jornadas": [
@@ -14840,16 +14858,29 @@
           "equipo": "Cuv Alcorcón B",
           "esManzanares": false,
           "pts": 12,
-          "pj": 6,
+          "pj": 7,
           "pg": 4,
-          "pp": 2,
+          "pp": 3,
           "setsFavor": 15,
-          "setsContra": 9,
-          "puntosFavor": 526,
-          "puntosContra": 478
+          "setsContra": 12,
+          "puntosFavor": 582,
+          "puntosContra": 553
         },
         {
           "pos": 5,
+          "equipo": "Club Voleibol Móstoles B",
+          "esManzanares": false,
+          "pts": 11,
+          "pj": 6,
+          "pg": 4,
+          "pp": 2,
+          "setsFavor": 13,
+          "setsContra": 8,
+          "puntosFavor": 489,
+          "puntosContra": 427
+        },
+        {
+          "pos": 6,
           "equipo": "A. D. Voleibol Rivas",
           "esManzanares": false,
           "pts": 10,
@@ -14860,19 +14891,6 @@
           "setsContra": 11,
           "puntosFavor": 491,
           "puntosContra": 454
-        },
-        {
-          "pos": 6,
-          "equipo": "Club Voleibol Móstoles B",
-          "esManzanares": false,
-          "pts": 8,
-          "pj": 5,
-          "pg": 3,
-          "pp": 2,
-          "setsFavor": 10,
-          "setsContra": 8,
-          "puntosFavor": 414,
-          "puntosContra": 371
         },
         {
           "pos": 7,
@@ -16899,6 +16917,19 @@
       "clasificacion": [
         {
           "pos": 1,
+          "equipo": "CV Getafe Azul",
+          "esManzanares": false,
+          "pts": 16,
+          "pj": 6,
+          "pg": 5,
+          "pp": 1,
+          "setsFavor": 17,
+          "setsContra": 4,
+          "puntosFavor": 499,
+          "puntosContra": 389
+        },
+        {
+          "pos": 2,
           "equipo": "CV Guadarrama",
           "esManzanares": false,
           "pts": 14,
@@ -16909,19 +16940,6 @@
           "setsContra": 2,
           "puntosFavor": 415,
           "puntosContra": 339
-        },
-        {
-          "pos": 2,
-          "equipo": "CV Getafe Azul",
-          "esManzanares": false,
-          "pts": 13,
-          "pj": 5,
-          "pg": 4,
-          "pp": 1,
-          "setsFavor": 14,
-          "setsContra": 4,
-          "puntosFavor": 424,
-          "puntosContra": 346
         },
         {
           "pos": 3,
@@ -16964,6 +16982,19 @@
         },
         {
           "pos": 6,
+          "equipo": "Voleibol Hispano Usera",
+          "esManzanares": false,
+          "pts": 7,
+          "pj": 6,
+          "pg": 2,
+          "pp": 4,
+          "setsFavor": 8,
+          "setsContra": 14,
+          "puntosFavor": 474,
+          "puntosContra": 501
+        },
+        {
+          "pos": 7,
           "equipo": "CV Majadahonda",
           "esManzanares": false,
           "pts": 6,
@@ -16976,30 +17007,17 @@
           "puntosContra": 442
         },
         {
-          "pos": 7,
+          "pos": 8,
           "equipo": "Avengers Lfimolière Vva. Cañada",
           "esManzanares": false,
           "pts": 6,
-          "pj": 5,
+          "pj": 6,
           "pg": 2,
-          "pp": 3,
-          "setsFavor": 6,
-          "setsContra": 10,
-          "puntosFavor": 324,
-          "puntosContra": 353
-        },
-        {
-          "pos": 8,
-          "equipo": "Voleibol Hispano Usera",
-          "esManzanares": false,
-          "pts": 4,
-          "pj": 5,
-          "pg": 1,
           "pp": 4,
-          "setsFavor": 5,
+          "setsFavor": 7,
           "setsContra": 13,
-          "puntosFavor": 379,
-          "puntosContra": 416
+          "puntosFavor": 409,
+          "puntosContra": 448
         },
         {
           "pos": 9,
@@ -17019,13 +17037,13 @@
           "equipo": "Salesianos Estrecho Bosco Cadete Masculino",
           "esManzanares": false,
           "pts": 0,
-          "pj": 5,
+          "pj": 6,
           "pg": 0,
-          "pp": 5,
+          "pp": 6,
           "setsFavor": 0,
-          "setsContra": 15,
-          "puntosFavor": 217,
-          "puntosContra": 375
+          "setsContra": 18,
+          "puntosFavor": 260,
+          "puntosContra": 450
         }
       ],
       "jornadas": [
@@ -18431,14 +18449,14 @@
           "pos": 1,
           "equipo": "VP Madrid A Amarillo Juvenil Femenino",
           "esManzanares": false,
-          "pts": 25,
-          "pj": 9,
-          "pg": 9,
+          "pts": 28,
+          "pj": 10,
+          "pg": 10,
           "pp": 0,
-          "setsFavor": 27,
-          "setsContra": 7,
-          "puntosFavor": 801,
-          "puntosContra": 683
+          "setsFavor": 30,
+          "setsContra": 8,
+          "puntosFavor": 898,
+          "puntosContra": 749
         },
         {
           "pos": 2,
@@ -18484,13 +18502,13 @@
           "equipo": "Club Voleibol Móstoles A",
           "esManzanares": false,
           "pts": 17,
-          "pj": 9,
+          "pj": 10,
           "pg": 5,
-          "pp": 4,
-          "setsFavor": 22,
-          "setsContra": 15,
-          "puntosFavor": 794,
-          "puntosContra": 747
+          "pp": 5,
+          "setsFavor": 23,
+          "setsContra": 18,
+          "puntosFavor": 860,
+          "puntosContra": 844
         },
         {
           "pos": 6,
@@ -22705,14 +22723,14 @@
           "pos": 3,
           "equipo": "Intervoley Fuenlabrada",
           "esManzanares": false,
-          "pts": 10,
-          "pj": 4,
-          "pg": 3,
+          "pts": 12,
+          "pj": 5,
+          "pg": 4,
           "pp": 1,
-          "setsFavor": 11,
-          "setsContra": 4,
-          "puntosFavor": 338,
-          "puntosContra": 275
+          "setsFavor": 14,
+          "setsContra": 6,
+          "puntosFavor": 435,
+          "puntosContra": 370
         },
         {
           "pos": 4,
@@ -22729,6 +22747,19 @@
         },
         {
           "pos": 5,
+          "equipo": "A.D.perales Blanco Juvenil Femenino",
+          "esManzanares": false,
+          "pts": 8,
+          "pj": 5,
+          "pg": 2,
+          "pp": 3,
+          "setsFavor": 11,
+          "setsContra": 9,
+          "puntosFavor": 415,
+          "puntosContra": 393
+        },
+        {
+          "pos": 6,
           "equipo": "C.d.b.colegio Aquila Juvenil Femenino",
           "esManzanares": false,
           "pts": 7,
@@ -22739,19 +22770,6 @@
           "setsContra": 11,
           "puntosFavor": 415,
           "puntosContra": 448
-        },
-        {
-          "pos": 6,
-          "equipo": "A.D.perales Blanco Juvenil Femenino",
-          "esManzanares": false,
-          "pts": 7,
-          "pj": 4,
-          "pg": 2,
-          "pp": 2,
-          "setsFavor": 9,
-          "setsContra": 6,
-          "puntosFavor": 320,
-          "puntosContra": 296
         },
         {
           "pos": 7,
@@ -24268,6 +24286,19 @@
         },
         {
           "pos": 7,
+          "equipo": "Club Voleibol Torrelodones",
+          "esManzanares": false,
+          "pts": 8,
+          "pj": 7,
+          "pg": 3,
+          "pp": 4,
+          "setsFavor": 11,
+          "setsContra": 15,
+          "puntosFavor": 516,
+          "puntosContra": 568
+        },
+        {
+          "pos": 8,
           "equipo": "CV Aranjuez",
           "esManzanares": false,
           "pts": 7,
@@ -24280,7 +24311,7 @@
           "puntosContra": 582
         },
         {
-          "pos": 8,
+          "pos": 9,
           "equipo": "Cuv Alcorcón B",
           "esManzanares": false,
           "pts": 6,
@@ -24291,19 +24322,6 @@
           "setsContra": 13,
           "puntosFavor": 409,
           "puntosContra": 444
-        },
-        {
-          "pos": 9,
-          "equipo": "Club Voleibol Torrelodones",
-          "esManzanares": false,
-          "pts": 5,
-          "pj": 6,
-          "pg": 2,
-          "pp": 4,
-          "setsFavor": 8,
-          "setsContra": 15,
-          "puntosFavor": 441,
-          "puntosContra": 509
         },
         {
           "pos": 10,
@@ -24323,13 +24341,13 @@
           "equipo": "Salesianos Estrecho Bosco",
           "esManzanares": false,
           "pts": 0,
-          "pj": 7,
+          "pj": 8,
           "pg": 0,
-          "pp": 7,
+          "pp": 8,
           "setsFavor": 1,
-          "setsContra": 21,
-          "puntosFavor": 335,
-          "puntosContra": 542
+          "setsContra": 24,
+          "puntosFavor": 394,
+          "puntosContra": 617
         }
       ],
       "jornadas": [
@@ -34821,51 +34839,6 @@
   ],
   "proximos": [
     {
-      "id": 73309,
-      "jornada": 8,
-      "fechaHora": "2026-11-28T12:00:00.000Z",
-      "local": "Manzanares Voley B",
-      "visitante": "Claret Madrid B",
-      "pabellon": "Colegio Greenfield",
-      "esManzanares": true,
-      "esLocal": true,
-      "aplazado": false,
-      "direccion": "CARR. DE CARABANCHEL A VILLAVERDE, 82, VILLAVERDE",
-      "mapa": "https://www.google.com/maps/search/?api=1&query=COLEGIO GREENFIELD   CARR. DE CARABANCHEL A VILLAVERDE, 82, VILLAVERDE, MADRID",
-      "jugado": false,
-      "categoria": "Infantil Femenino B"
-    },
-    {
-      "id": 59636,
-      "jornada": 8,
-      "fechaHora": "2026-11-28T12:00:00.000Z",
-      "local": "CV Collado Villalba A",
-      "visitante": "Manzanares Voley A",
-      "pabellon": "Polideportivo Municipal Majalastablas",
-      "esManzanares": true,
-      "esLocal": false,
-      "aplazado": false,
-      "direccion": "PASAJE SAN PASCUL S/N",
-      "mapa": "https://www.google.com/maps/search/?api=1&query=POLIDEPORTIVO MUNICIPAL MAJALASTABLAS PASAJE SAN PASCUL S/N, LOS MOLINOS",
-      "jugado": false,
-      "categoria": "Infantil Masculino"
-    },
-    {
-      "id": 59905,
-      "jornada": 8,
-      "fechaHora": "2026-11-28T15:00:00.000Z",
-      "local": "Manzanares Voley A",
-      "visitante": "Club Voleibol Torrelodones A",
-      "pabellon": "Gallur , Cdm",
-      "esManzanares": true,
-      "esLocal": true,
-      "aplazado": false,
-      "direccion": "GALLUR 2",
-      "mapa": "https://www.google.com/maps/search/?api=1&query=GALLUR , CDM GALLUR 2, MADRID",
-      "jugado": false,
-      "categoria": "Infantil Femenino A"
-    },
-    {
       "id": 67196,
       "jornada": 8,
       "fechaHora": "2026-11-28T16:00:00.000Z",
@@ -35239,9 +35212,102 @@
       "aplazado": false,
       "jugado": false,
       "categoria": "Alevín Femenino"
+    },
+    {
+      "id": 59916,
+      "jornada": 10,
+      "fechaHora": "2026-12-20T00:00:00.000Z",
+      "local": "Manzanares Voley A",
+      "visitante": "Feel Alcobendas B",
+      "pabellon": null,
+      "esManzanares": true,
+      "esLocal": true,
+      "aplazado": false,
+      "jugado": false,
+      "categoria": "Infantil Femenino A"
+    },
+    {
+      "id": 73320,
+      "jornada": 10,
+      "fechaHora": "2026-12-20T00:00:00.000Z",
+      "local": "Manzanares Voley B",
+      "visitante": "Stars Sport Madrid Verde",
+      "pabellon": null,
+      "esManzanares": true,
+      "esLocal": true,
+      "aplazado": false,
+      "jugado": false,
+      "categoria": "Infantil Femenino B"
+    },
+    {
+      "id": 59648,
+      "jornada": 10,
+      "fechaHora": "2026-12-20T00:00:00.000Z",
+      "local": "Manzanares Voley A",
+      "visitante": "VP Madrid A Amarillo",
+      "pabellon": null,
+      "esManzanares": true,
+      "esLocal": true,
+      "aplazado": false,
+      "jugado": false,
+      "categoria": "Infantil Masculino"
     }
   ],
   "ultimos": [
+    {
+      "id": 59905,
+      "jornada": 8,
+      "fechaHora": "2026-11-28T15:00:00.000Z",
+      "local": "Manzanares Voley A",
+      "visitante": "Club Voleibol Torrelodones A",
+      "pabellon": "Gallur , Cdm",
+      "esManzanares": true,
+      "esLocal": true,
+      "aplazado": false,
+      "direccion": "GALLUR 2",
+      "mapa": "https://www.google.com/maps/search/?api=1&query=GALLUR , CDM GALLUR 2, MADRID",
+      "jugado": true,
+      "setsLocal": 1,
+      "setsVisitante": 3,
+      "resultado": "1-3",
+      "categoria": "Infantil Femenino A"
+    },
+    {
+      "id": 73309,
+      "jornada": 8,
+      "fechaHora": "2026-11-28T12:00:00.000Z",
+      "local": "Manzanares Voley B",
+      "visitante": "Claret Madrid B",
+      "pabellon": "Colegio Greenfield",
+      "esManzanares": true,
+      "esLocal": true,
+      "aplazado": false,
+      "direccion": "CARR. DE CARABANCHEL A VILLAVERDE, 82, VILLAVERDE",
+      "mapa": "https://www.google.com/maps/search/?api=1&query=COLEGIO GREENFIELD   CARR. DE CARABANCHEL A VILLAVERDE, 82, VILLAVERDE, MADRID",
+      "jugado": true,
+      "setsLocal": 1,
+      "setsVisitante": 3,
+      "resultado": "1-3",
+      "categoria": "Infantil Femenino B"
+    },
+    {
+      "id": 59636,
+      "jornada": 8,
+      "fechaHora": "2026-11-28T12:00:00.000Z",
+      "local": "CV Collado Villalba A",
+      "visitante": "Manzanares Voley A",
+      "pabellon": "Polideportivo Municipal Majalastablas",
+      "esManzanares": true,
+      "esLocal": false,
+      "aplazado": false,
+      "direccion": "PASAJE SAN PASCUL S/N",
+      "mapa": "https://www.google.com/maps/search/?api=1&query=POLIDEPORTIVO MUNICIPAL MAJALASTABLAS PASAJE SAN PASCUL S/N, LOS MOLINOS",
+      "jugado": true,
+      "setsLocal": 2,
+      "setsVisitante": 3,
+      "resultado": "2-3",
+      "categoria": "Infantil Masculino"
+    },
     {
       "id": 58118,
       "jornada": 8,
@@ -35331,60 +35397,6 @@
       "setsVisitante": 3,
       "resultado": "0-3",
       "categoria": "Juvenil Femenino A"
-    },
-    {
-      "id": 60918,
-      "jornada": 7,
-      "fechaHora": "2026-11-22T14:00:00.000Z",
-      "local": "Manzanares Voley B",
-      "visitante": "CV Valdemoro Las Aguas Juvenil Femenino",
-      "pabellon": "Gallur , Cdm",
-      "esManzanares": true,
-      "esLocal": true,
-      "aplazado": false,
-      "direccion": "GALLUR 2",
-      "mapa": "https://www.google.com/maps/search/?api=1&query=GALLUR , CDM GALLUR 2, MADRID",
-      "jugado": true,
-      "setsLocal": 1,
-      "setsVisitante": 3,
-      "resultado": "1-3",
-      "categoria": "Juvenil Femenino B"
-    },
-    {
-      "id": 62630,
-      "jornada": 7,
-      "fechaHora": "2026-11-22T13:30:00.000Z",
-      "local": "CV Guadarrama",
-      "visitante": "Manzanares Voley",
-      "pabellon": "Colegio Publico Villa De Guadarrama",
-      "esManzanares": true,
-      "esLocal": false,
-      "aplazado": false,
-      "direccion": "CALLE DE LOS ESCORIALES 11",
-      "mapa": "https://www.google.com/maps/search/?api=1&query=COLEGIO PUBLICO VILLA DE GUADARRAMA CALLE DE LOS ESCORIALES 11, GUADARRAMA",
-      "jugado": true,
-      "setsLocal": 0,
-      "setsVisitante": 3,
-      "resultado": "0-3",
-      "categoria": "Juvenil Masculino"
-    },
-    {
-      "id": 64706,
-      "jornada": 6,
-      "fechaHora": "2026-11-22T12:15:00.000Z",
-      "local": "Manzanares Voley C",
-      "visitante": "Cde Union Voleibol El Alamo Juvenil Femenino",
-      "pabellon": "El Alamo, Ies",
-      "esManzanares": true,
-      "esLocal": true,
-      "aplazado": false,
-      "direccion": "PASEO DEL OLIVAR 62",
-      "mapa": "https://www.google.com/maps/search/?api=1&query=EL ALAMO, IES PASEO DEL OLIVAR 62, EL ALAMO",
-      "jugado": true,
-      "setsLocal": 1,
-      "setsVisitante": 3,
-      "resultado": "1-3",
-      "categoria": "Juvenil Femenino C"
     }
   ]
 }
