@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-29T01:03:43.777Z",
+  "actualizado": "2026-11-29T12:59:10.823Z",
   "temporada": "2026/2027",
   "grupos": [
     {
@@ -25,6 +25,19 @@
         },
         {
           "pos": 2,
+          "equipo": "Arganvoley",
+          "esManzanares": false,
+          "pts": 12,
+          "pj": 4,
+          "pg": 4,
+          "pp": 0,
+          "setsFavor": 12,
+          "setsContra": 1,
+          "puntosFavor": 320,
+          "puntosContra": 200
+        },
+        {
+          "pos": 3,
           "equipo": "Manzanares Voley Alevin",
           "esManzanares": true,
           "pts": 12,
@@ -37,30 +50,17 @@
           "puntosContra": 268
         },
         {
-          "pos": 3,
-          "equipo": "Arganvoley",
-          "esManzanares": false,
-          "pts": 9,
-          "pj": 3,
-          "pg": 3,
-          "pp": 0,
-          "setsFavor": 9,
-          "setsContra": 1,
-          "puntosFavor": 245,
-          "puntosContra": 151
-        },
-        {
           "pos": 4,
           "equipo": "C.d.b.colegio Aquila",
           "esManzanares": false,
           "pts": 8,
-          "pj": 4,
+          "pj": 5,
           "pg": 3,
-          "pp": 1,
+          "pp": 2,
           "setsFavor": 9,
-          "setsContra": 4,
-          "puntosFavor": 295,
-          "puntosContra": 339
+          "setsContra": 7,
+          "puntosFavor": 344,
+          "puntosContra": 414
         },
         {
           "pos": 5,
@@ -4217,6 +4217,19 @@
       "clasificacion": [
         {
           "pos": 1,
+          "equipo": "Cuv Alcorcón Naranja C",
+          "esManzanares": false,
+          "pts": 19,
+          "pj": 8,
+          "pg": 7,
+          "pp": 1,
+          "setsFavor": 21,
+          "setsContra": 8,
+          "puntosFavor": 656,
+          "puntosContra": 479
+        },
+        {
+          "pos": 2,
           "equipo": "Avp A Rasán",
           "esManzanares": false,
           "pts": 19,
@@ -4229,7 +4242,7 @@
           "puntosContra": 359
         },
         {
-          "pos": 2,
+          "pos": 3,
           "equipo": "Cuv Alcorcón Blanco B",
           "esManzanares": false,
           "pts": 18,
@@ -4242,7 +4255,7 @@
           "puntosContra": 513
         },
         {
-          "pos": 3,
+          "pos": 4,
           "equipo": "Club Deportivo Loreto Madrid",
           "esManzanares": false,
           "pts": 16,
@@ -4253,19 +4266,6 @@
           "setsContra": 7,
           "puntosFavor": 599,
           "puntosContra": 486
-        },
-        {
-          "pos": 4,
-          "equipo": "Cuv Alcorcón Naranja C",
-          "esManzanares": false,
-          "pts": 16,
-          "pj": 7,
-          "pg": 6,
-          "pp": 1,
-          "setsFavor": 18,
-          "setsContra": 8,
-          "puntosFavor": 581,
-          "puntosContra": 451
         },
         {
           "pos": 5,
@@ -4363,13 +4363,13 @@
           "equipo": "Salesianos Estrecho Bosco B",
           "esManzanares": false,
           "pts": 0,
-          "pj": 7,
+          "pj": 8,
           "pg": 0,
-          "pp": 7,
+          "pp": 8,
           "setsFavor": 0,
-          "setsContra": 21,
-          "puntosFavor": 235,
-          "puntosContra": 526
+          "setsContra": 24,
+          "puntosFavor": 263,
+          "puntosContra": 601
         }
       ],
       "jornadas": [
@@ -6345,6 +6345,19 @@
       "clasificacion": [
         {
           "pos": 1,
+          "equipo": "Club Voleibol Móstoles",
+          "esManzanares": false,
+          "pts": 23,
+          "pj": 8,
+          "pg": 8,
+          "pp": 0,
+          "setsFavor": 24,
+          "setsContra": 4,
+          "puntosFavor": 678,
+          "puntosContra": 484
+        },
+        {
+          "pos": 2,
           "equipo": "Cvleganes.com A",
           "esManzanares": false,
           "pts": 20,
@@ -6355,19 +6368,6 @@
           "setsContra": 2,
           "puntosFavor": 558,
           "puntosContra": 352
-        },
-        {
-          "pos": 2,
-          "equipo": "Club Voleibol Móstoles",
-          "esManzanares": false,
-          "pts": 20,
-          "pj": 7,
-          "pg": 7,
-          "pp": 0,
-          "setsFavor": 21,
-          "setsContra": 4,
-          "puntosFavor": 603,
-          "puntosContra": 442
         },
         {
           "pos": 3,
@@ -6452,13 +6452,13 @@
           "equipo": "Chv1995 A",
           "esManzanares": false,
           "pts": 9,
-          "pj": 7,
+          "pj": 8,
           "pg": 3,
-          "pp": 4,
+          "pp": 5,
           "setsFavor": 11,
-          "setsContra": 15,
-          "puntosFavor": 522,
-          "puntosContra": 584
+          "setsContra": 18,
+          "puntosFavor": 564,
+          "puntosContra": 659
         },
         {
           "pos": 10,
@@ -8601,27 +8601,27 @@
           "pos": 11,
           "equipo": "Club Voleibol Móstoles A",
           "esManzanares": false,
-          "pts": 1,
-          "pj": 7,
-          "pg": 0,
+          "pts": 4,
+          "pj": 8,
+          "pg": 1,
           "pp": 7,
-          "setsFavor": 3,
+          "setsFavor": 6,
           "setsContra": 21,
-          "puntosFavor": 429,
-          "puntosContra": 582
+          "puntosFavor": 504,
+          "puntosContra": 628
         },
         {
           "pos": 12,
           "equipo": "A. D. Voleibol Rivas Verde",
           "esManzanares": false,
           "pts": 1,
-          "pj": 7,
+          "pj": 8,
           "pg": 0,
-          "pp": 7,
+          "pp": 8,
           "setsFavor": 3,
-          "setsContra": 21,
-          "puntosFavor": 408,
-          "puntosContra": 578
+          "setsContra": 24,
+          "puntosFavor": 454,
+          "puntosContra": 653
         }
       ],
       "jornadas": [
@@ -10585,27 +10585,27 @@
           "pos": 1,
           "equipo": "Stars Sport Madrid Azul",
           "esManzanares": false,
-          "pts": 21,
-          "pj": 7,
-          "pg": 7,
+          "pts": 24,
+          "pj": 8,
+          "pg": 8,
           "pp": 0,
-          "setsFavor": 21,
+          "setsFavor": 24,
           "setsContra": 1,
-          "puntosFavor": 553,
-          "puntosContra": 356
+          "puntosFavor": 632,
+          "puntosContra": 420
         },
         {
           "pos": 2,
           "equipo": "Cuv Alcorcón Blanco",
           "esManzanares": false,
           "pts": 19,
-          "pj": 7,
+          "pj": 8,
           "pg": 7,
-          "pp": 0,
+          "pp": 1,
           "setsFavor": 21,
-          "setsContra": 7,
-          "puntosFavor": 656,
-          "puntosContra": 572
+          "setsContra": 10,
+          "puntosFavor": 720,
+          "puntosContra": 651
         },
         {
           "pos": 3,
@@ -12752,6 +12752,19 @@
         },
         {
           "pos": 4,
+          "equipo": "CV Aranjuez",
+          "esManzanares": false,
+          "pts": 14,
+          "pj": 7,
+          "pg": 5,
+          "pp": 2,
+          "setsFavor": 17,
+          "setsContra": 10,
+          "puntosFavor": 612,
+          "puntosContra": 535
+        },
+        {
+          "pos": 5,
           "equipo": "Cde Parla Voley Folder D Cadete Femenino",
           "esManzanares": false,
           "pts": 13,
@@ -12764,7 +12777,7 @@
           "puntosContra": 589
         },
         {
-          "pos": 5,
+          "pos": 6,
           "equipo": "Cde Parla Voley Maxcolchon E Cadete Femenino",
           "esManzanares": false,
           "pts": 12,
@@ -12775,19 +12788,6 @@
           "setsContra": 12,
           "puntosFavor": 562,
           "puntosContra": 553
-        },
-        {
-          "pos": 6,
-          "equipo": "CV Aranjuez",
-          "esManzanares": false,
-          "pts": 11,
-          "pj": 6,
-          "pg": 4,
-          "pp": 2,
-          "setsFavor": 14,
-          "setsContra": 10,
-          "puntosFavor": 537,
-          "puntosContra": 491
         },
         {
           "pos": 7,
@@ -12804,19 +12804,6 @@
         },
         {
           "pos": 8,
-          "equipo": "CV Nueva Castilla B Cadete Femenino",
-          "esManzanares": false,
-          "pts": 5,
-          "pj": 7,
-          "pg": 2,
-          "pp": 5,
-          "setsFavor": 9,
-          "setsContra": 19,
-          "puntosFavor": 501,
-          "puntosContra": 627
-        },
-        {
-          "pos": 9,
           "equipo": "A.D.perales Blanco",
           "esManzanares": false,
           "pts": 5,
@@ -12829,7 +12816,7 @@
           "puntosContra": 583
         },
         {
-          "pos": 10,
+          "pos": 9,
           "equipo": "CV Getafe Verde",
           "esManzanares": false,
           "pts": 5,
@@ -12840,6 +12827,19 @@
           "setsContra": 18,
           "puntosFavor": 519,
           "puntosContra": 574
+        },
+        {
+          "pos": 10,
+          "equipo": "CV Nueva Castilla B Cadete Femenino",
+          "esManzanares": false,
+          "pts": 5,
+          "pj": 8,
+          "pg": 2,
+          "pp": 6,
+          "setsFavor": 9,
+          "setsContra": 22,
+          "puntosFavor": 545,
+          "puntosContra": 702
         },
         {
           "pos": 11,
@@ -14921,14 +14921,14 @@
           "pos": 8,
           "equipo": "A.D.perales",
           "esManzanares": false,
-          "pts": 6,
-          "pj": 6,
-          "pg": 2,
+          "pts": 9,
+          "pj": 7,
+          "pg": 3,
           "pp": 4,
-          "setsFavor": 7,
+          "setsFavor": 10,
           "setsContra": 14,
-          "puntosFavor": 430,
-          "puntosContra": 461
+          "puntosFavor": 505,
+          "puntosContra": 511
         },
         {
           "pos": 9,
@@ -14961,13 +14961,13 @@
           "equipo": "Mintonette CV Pozuelo",
           "esManzanares": false,
           "pts": 1,
-          "pj": 7,
+          "pj": 8,
           "pg": 0,
-          "pp": 7,
+          "pp": 8,
           "setsFavor": 2,
-          "setsContra": 21,
-          "puntosFavor": 280,
-          "puntosContra": 556
+          "setsContra": 24,
+          "puntosFavor": 330,
+          "puntosContra": 631
         }
       ],
       "jornadas": [
@@ -18478,6 +18478,19 @@
         },
         {
           "pos": 2,
+          "equipo": "Ucam Torrejón A",
+          "esManzanares": false,
+          "pts": 23,
+          "pj": 10,
+          "pg": 8,
+          "pp": 2,
+          "setsFavor": 26,
+          "setsContra": 14,
+          "puntosFavor": 892,
+          "puntosContra": 812
+        },
+        {
+          "pos": 3,
           "equipo": "Feel Alcobendas Negro",
           "esManzanares": false,
           "pts": 23,
@@ -18490,7 +18503,7 @@
           "puntosContra": 690
         },
         {
-          "pos": 3,
+          "pos": 4,
           "equipo": "Cvleganes.com A",
           "esManzanares": false,
           "pts": 21,
@@ -18501,19 +18514,6 @@
           "setsContra": 12,
           "puntosFavor": 842,
           "puntosContra": 710
-        },
-        {
-          "pos": 4,
-          "equipo": "Ucam Torrejón A",
-          "esManzanares": false,
-          "pts": 20,
-          "pj": 9,
-          "pg": 7,
-          "pp": 2,
-          "setsFavor": 23,
-          "setsContra": 13,
-          "puntosFavor": 793,
-          "puntosContra": 742
         },
         {
           "pos": 5,
@@ -18572,13 +18572,13 @@
           "equipo": "CV Las Rozas A",
           "esManzanares": false,
           "pts": 8,
-          "pj": 9,
+          "pj": 10,
           "pg": 3,
-          "pp": 6,
-          "setsFavor": 12,
-          "setsContra": 23,
-          "puntosFavor": 674,
-          "puntosContra": 778
+          "pp": 7,
+          "setsFavor": 13,
+          "setsContra": 26,
+          "puntosFavor": 744,
+          "puntosContra": 877
         },
         {
           "pos": 10,
@@ -20614,14 +20614,14 @@
           "pos": 2,
           "equipo": "VP Madrid B Negro",
           "esManzanares": false,
-          "pts": 20,
-          "pj": 7,
-          "pg": 7,
+          "pts": 23,
+          "pj": 8,
+          "pg": 8,
           "pp": 0,
-          "setsFavor": 21,
+          "setsFavor": 24,
           "setsContra": 4,
-          "puntosFavor": 593,
-          "puntosContra": 466
+          "puntosFavor": 668,
+          "puntosContra": 524
         },
         {
           "pos": 3,
@@ -20719,13 +20719,13 @@
           "equipo": "Arganvoley",
           "esManzanares": false,
           "pts": 6,
-          "pj": 7,
+          "pj": 8,
           "pg": 2,
-          "pp": 5,
+          "pp": 6,
           "setsFavor": 8,
-          "setsContra": 17,
-          "puntosFavor": 515,
-          "puntosContra": 587
+          "setsContra": 20,
+          "puntosFavor": 573,
+          "puntosContra": 662
         },
         {
           "pos": 11,
@@ -24247,14 +24247,14 @@
           "pos": 2,
           "equipo": "A.D.perales",
           "esManzanares": false,
-          "pts": 15,
-          "pj": 6,
-          "pg": 5,
+          "pts": 18,
+          "pj": 7,
+          "pg": 6,
           "pp": 1,
-          "setsFavor": 15,
+          "setsFavor": 18,
           "setsContra": 3,
-          "puntosFavor": 432,
-          "puntosContra": 318
+          "puntosFavor": 507,
+          "puntosContra": 377
         },
         {
           "pos": 3,
@@ -24352,13 +24352,13 @@
           "equipo": "VP Madrid B Negro B",
           "esManzanares": false,
           "pts": 3,
-          "pj": 7,
+          "pj": 8,
           "pg": 1,
-          "pp": 6,
+          "pp": 7,
           "setsFavor": 5,
-          "setsContra": 19,
-          "puntosFavor": 444,
-          "puntosContra": 559
+          "setsContra": 22,
+          "puntosFavor": 503,
+          "puntosContra": 634
         },
         {
           "pos": 11,
@@ -28583,6 +28583,19 @@
         },
         {
           "pos": 11,
+          "equipo": "CV Getafe Azul",
+          "esManzanares": false,
+          "pts": 6,
+          "pj": 9,
+          "pg": 2,
+          "pp": 7,
+          "setsFavor": 6,
+          "setsContra": 22,
+          "puntosFavor": 508,
+          "puntosContra": 642
+        },
+        {
+          "pos": 12,
           "equipo": "B. M. 2 De Mayo",
           "esManzanares": false,
           "pts": 3,
@@ -28595,30 +28608,17 @@
           "puntosContra": 612
         },
         {
-          "pos": 12,
-          "equipo": "CV Getafe Azul",
-          "esManzanares": false,
-          "pts": 3,
-          "pj": 8,
-          "pg": 1,
-          "pp": 7,
-          "setsFavor": 3,
-          "setsContra": 21,
-          "puntosFavor": 413,
-          "puntosContra": 566
-        },
-        {
           "pos": 13,
           "equipo": "Chv1995 Arganzuela",
           "esManzanares": false,
           "pts": 3,
-          "pj": 8,
+          "pj": 9,
           "pg": 1,
-          "pp": 7,
-          "setsFavor": 3,
-          "setsContra": 21,
-          "puntosFavor": 407,
-          "puntosContra": 582
+          "pp": 8,
+          "setsFavor": 4,
+          "setsContra": 24,
+          "puntosFavor": 483,
+          "puntosContra": 677
         },
         {
           "pos": 14,
@@ -31346,29 +31346,29 @@
         },
         {
           "pos": 10,
-          "equipo": "Cd Newman A",
+          "equipo": "CV Sanse A",
           "esManzanares": false,
-          "pts": 4,
-          "pj": 7,
-          "pg": 1,
+          "pts": 6,
+          "pj": 8,
+          "pg": 2,
           "pp": 6,
-          "setsFavor": 7,
-          "setsContra": 20,
-          "puntosFavor": 474,
-          "puntosContra": 609
+          "setsFavor": 8,
+          "setsContra": 21,
+          "puntosFavor": 602,
+          "puntosContra": 676
         },
         {
           "pos": 11,
-          "equipo": "CV Sanse A",
+          "equipo": "Cd Newman A",
           "esManzanares": false,
-          "pts": 3,
-          "pj": 7,
+          "pts": 4,
+          "pj": 8,
           "pg": 1,
-          "pp": 6,
-          "setsFavor": 5,
-          "setsContra": 20,
-          "puntosFavor": 498,
-          "puntosContra": 583
+          "pp": 7,
+          "setsFavor": 8,
+          "setsContra": 23,
+          "puntosFavor": 567,
+          "puntosContra": 713
         },
         {
           "pos": 12,
