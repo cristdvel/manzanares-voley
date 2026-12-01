@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-30T20:53:23.795Z",
+  "actualizado": "2026-12-01T14:42:01.721Z",
   "temporada": "2026/2027",
   "grupos": [
     {
@@ -563,14 +563,27 @@
             {
               "id": 75822,
               "jornada": 6,
-              "fechaHora": "2026-12-13T00:00:00.000Z",
+              "fechaHora": "2026-12-12T16:00:00.000Z",
               "local": "Cde Parla Voley Maxcolchon C Alevin Femenino",
               "visitante": "Manzanares Voley Alevin",
-              "pabellon": null,
+              "pabellon": "Miguel Hernandez, Ceip",
               "esManzanares": true,
               "esLocal": false,
               "aplazado": false,
+              "direccion": "CALLE SANTANDER (ESQUINA CALLE CUENCA)",
+              "mapa": "https://www.google.com/maps/search/?api=1&query=MIGUEL HERNANDEZ, CEIP CALLE SANTANDER (ESQUINA CALLE CUENCA), PARLA",
               "jugado": false
+            },
+            {
+              "id": 75824,
+              "jornada": 6,
+              "fechaHora": "2026-12-12T17:45:00.000Z",
+              "local": "Cde Parla Voley Folder B",
+              "visitante": "Grupo Egido Pinto B Alevin Femenino",
+              "pabellon": "Miguel Hernandez, Ceip",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
             },
             {
               "id": 75823,
@@ -578,17 +591,6 @@
               "fechaHora": "2026-12-13T00:00:00.000Z",
               "local": "Descansa...",
               "visitante": "CV Madrid B Alevin Femenino",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
-              "id": 75824,
-              "jornada": 6,
-              "fechaHora": "2026-12-13T00:00:00.000Z",
-              "local": "Cde Parla Voley Folder B",
-              "visitante": "Grupo Egido Pinto B Alevin Femenino",
               "pabellon": null,
               "esManzanares": false,
               "esLocal": false,
@@ -844,7 +846,7 @@
             {
               "id": 75848,
               "jornada": 10,
-              "fechaHora": "2027-01-23T10:00:00.000Z",
+              "fechaHora": "2027-01-23T12:00:00.000Z",
               "local": "Avp B Yagüe",
               "visitante": "CV Madrid B Alevin Femenino",
               "pabellon": "Pabellón Ceip José Hierro",
@@ -1880,13 +1882,15 @@
         {
           "id": 75822,
           "jornada": 6,
-          "fechaHora": "2026-12-13T00:00:00.000Z",
+          "fechaHora": "2026-12-12T16:00:00.000Z",
           "local": "Cde Parla Voley Maxcolchon C Alevin Femenino",
           "visitante": "Manzanares Voley Alevin",
-          "pabellon": null,
+          "pabellon": "Miguel Hernandez, Ceip",
           "esManzanares": true,
           "esLocal": false,
           "aplazado": false,
+          "direccion": "CALLE SANTANDER (ESQUINA CALLE CUENCA)",
+          "mapa": "https://www.google.com/maps/search/?api=1&query=MIGUEL HERNANDEZ, CEIP CALLE SANTANDER (ESQUINA CALLE CUENCA), PARLA",
           "jugado": false
         },
         {
@@ -2882,6 +2886,31 @@
           "fecha": "2026-12-13T00:00:00.000Z",
           "partidos": [
             {
+              "id": 59911,
+              "jornada": 9,
+              "fechaHora": "2026-12-12T09:45:00.000Z",
+              "local": "Cde Voleibol Colmenar A",
+              "visitante": "Manzanares Voley A",
+              "pabellon": "Lorenzo Rico",
+              "esManzanares": true,
+              "esLocal": false,
+              "aplazado": false,
+              "direccion": "HUERTAS, S/N",
+              "mapa": "https://www.google.com/maps/search/?api=1&query=LORENZO RICO HUERTAS, S/N, COLMENAR VIEJO",
+              "jugado": false
+            },
+            {
+              "id": 59912,
+              "jornada": 9,
+              "fechaHora": "2026-12-12T10:30:00.000Z",
+              "local": "Feel Alcobendas B",
+              "visitante": "Sad Recuerdo A",
+              "pabellon": "Luis Buñuel, Pabellon",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
               "id": 59908,
               "jornada": 9,
               "fechaHora": "2026-12-12T11:00:00.000Z",
@@ -2906,33 +2935,10 @@
             {
               "id": 59909,
               "jornada": 9,
-              "fechaHora": "2026-12-13T00:00:00.000Z",
+              "fechaHora": "2026-12-12T12:30:00.000Z",
               "local": "CV Madrid A",
               "visitante": "Dragons Voleibol Moralzarzal Blanco B",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
-              "id": 59911,
-              "jornada": 9,
-              "fechaHora": "2026-12-13T00:00:00.000Z",
-              "local": "Cde Voleibol Colmenar A",
-              "visitante": "Manzanares Voley A",
-              "pabellon": null,
-              "esManzanares": true,
-              "esLocal": false,
-              "aplazado": false,
-              "jugado": false
-            },
-            {
-              "id": 59912,
-              "jornada": 9,
-              "fechaHora": "2026-12-13T00:00:00.000Z",
-              "local": "Feel Alcobendas B",
-              "visitante": "Sad Recuerdo A",
-              "pabellon": null,
+              "pabellon": "Colegio Greenfield",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -2940,10 +2946,10 @@
             {
               "id": 59913,
               "jornada": 9,
-              "fechaHora": "2026-12-13T00:00:00.000Z",
+              "fechaHora": "2026-12-12T16:00:00.000Z",
               "local": "Intervoley Fuenlabrada",
               "visitante": "Coslada Voley A",
-              "pabellon": null,
+              "pabellon": "Juan De La Cierva, Colegio",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -4040,13 +4046,15 @@
         {
           "id": 59911,
           "jornada": 9,
-          "fechaHora": "2026-12-13T00:00:00.000Z",
+          "fechaHora": "2026-12-12T09:45:00.000Z",
           "local": "Cde Voleibol Colmenar A",
           "visitante": "Manzanares Voley A",
-          "pabellon": null,
+          "pabellon": "Lorenzo Rico",
           "esManzanares": true,
           "esLocal": false,
           "aplazado": false,
+          "direccion": "HUERTAS, S/N",
+          "mapa": "https://www.google.com/maps/search/?api=1&query=LORENZO RICO HUERTAS, S/N, COLMENAR VIEJO",
           "jugado": false
         },
         {
@@ -4212,7 +4220,7 @@
       "categoria": "Infantil Femenino B",
       "division": "2ª División Aut. Zonal",
       "competicion": "Infantil Femenino",
-      "fase": "Liga",
+      "fase": "Fase Regular",
       "urlFmvoley": "https://fmvoley.com/clasificaciones-y-resultados",
       "clasificacion": [
         {
@@ -5002,6 +5010,28 @@
           "fecha": "2026-12-13T00:00:00.000Z",
           "partidos": [
             {
+              "id": 73312,
+              "jornada": 9,
+              "fechaHora": "2026-12-12T10:00:00.000Z",
+              "local": "Stars Sport Madrid Verde",
+              "visitante": "Avp A Rasán",
+              "pabellon": "Colegio Nueva Castilla (Nuevo)",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
+              "id": 73313,
+              "jornada": 9,
+              "fechaHora": "2026-12-12T10:00:00.000Z",
+              "local": "Salesianos San Miguel",
+              "visitante": "Cde Parla Voley Multiopticas B",
+              "pabellon": "San Miguel, Colegio Salesianos",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
               "id": 73311,
               "jornada": 9,
               "fechaHora": "2026-12-12T12:00:00.000Z",
@@ -5033,28 +5063,6 @@
               "local": "Club Deportivo Loreto Madrid",
               "visitante": "Cuv Alcorcón Blanco B",
               "pabellon": "Club Deportivo Loreto Madrid",
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
-              "id": 73312,
-              "jornada": 9,
-              "fechaHora": "2026-12-13T00:00:00.000Z",
-              "local": "Stars Sport Madrid Verde",
-              "visitante": "Avp A Rasán",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
-              "id": 73313,
-              "jornada": 9,
-              "fechaHora": "2026-12-13T00:00:00.000Z",
-              "local": "Salesianos San Miguel",
-              "visitante": "Cde Parla Voley Multiopticas B",
-              "pabellon": null,
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -5298,17 +5306,6 @@
           "fecha": "2027-01-24T00:00:00.000Z",
           "partidos": [
             {
-              "id": 73338,
-              "jornada": 13,
-              "fechaHora": "2027-01-23T12:30:00.000Z",
-              "local": "Avp A Rasán",
-              "visitante": "Cde Parla Voley Folder C",
-              "pabellon": "Pabellón Ceip José Hierro",
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
               "id": 73334,
               "jornada": 13,
               "fechaHora": "2027-01-24T00:00:00.000Z",
@@ -5360,6 +5357,17 @@
               "local": "Cde Parla Voley Multiopticas B",
               "visitante": "Cuv Alcorcón Blanco B",
               "pabellon": null,
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
+              "id": 73338,
+              "jornada": 13,
+              "fechaHora": "2027-01-24T15:00:00.000Z",
+              "local": "Avp A Rasán",
+              "visitante": "Cde Parla Voley Folder C",
+              "pabellon": "Pabellón Ceip José Hierro",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -7143,21 +7151,10 @@
             {
               "id": 59638,
               "jornada": 9,
-              "fechaHora": "2026-12-13T00:00:00.000Z",
+              "fechaHora": "2026-12-12T18:00:00.000Z",
               "local": "VP Madrid A Amarillo",
               "visitante": "CV Collado Villalba A",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
-              "id": 59639,
-              "jornada": 9,
-              "fechaHora": "2026-12-13T00:00:00.000Z",
-              "local": "Cuv Alcorcón A",
-              "visitante": "CV Alcalá Scolatrip",
-              "pabellon": null,
+              "pabellon": "Antonio Machado, Colegio",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -7165,21 +7162,21 @@
             {
               "id": 59640,
               "jornada": 9,
-              "fechaHora": "2026-12-13T00:00:00.000Z",
+              "fechaHora": "2026-12-13T11:30:00.000Z",
               "local": "Chv1995 A",
               "visitante": "Cvleganes.com B",
-              "pabellon": null,
+              "pabellon": "Ceip Antonio Fontán",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
             },
             {
-              "id": 59641,
+              "id": 59639,
               "jornada": 9,
-              "fechaHora": "2026-12-13T00:00:00.000Z",
-              "local": "Cde Parla Voley Parlazul",
-              "visitante": "Club Voleibol Móstoles",
-              "pabellon": null,
+              "fechaHora": "2026-12-13T12:30:00.000Z",
+              "local": "Cuv Alcorcón A",
+              "visitante": "CV Alcalá Scolatrip",
+              "pabellon": "Los Cantos, Polideportivo",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -7197,6 +7194,17 @@
               "direccion": "CALLE MAZATERON, 12",
               "mapa": "https://www.google.com/maps/search/?api=1&query=COLEGIO NUEVA CASTILLA (NUEVO) CALLE MAZATERON, 12, MADRID",
               "jugado": false
+            },
+            {
+              "id": 59641,
+              "jornada": 9,
+              "fechaHora": "2026-12-13T17:45:00.000Z",
+              "local": "Cde Parla Voley Parlazul",
+              "visitante": "Club Voleibol Móstoles",
+              "pabellon": "Miguel Hernandez, Ceip",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
             }
           ]
         },
@@ -9265,12 +9273,34 @@
               "aplazado": false
             },
             {
+              "id": 57196,
+              "jornada": 9,
+              "fechaHora": "2026-12-12T13:30:00.000Z",
+              "local": "A. D. Voleibol Rivas Verde",
+              "visitante": "Cvleganes.com B",
+              "pabellon": "Jose Hierro, Polideportivo",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
               "id": 57191,
               "jornada": 9,
               "fechaHora": "2026-12-12T15:30:00.000Z",
               "local": "VP Madrid A Amarillo",
               "visitante": "Club Voleibol Móstoles A",
               "pabellon": "Pau 4, Polideportivo",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
+              "id": 57192,
+              "jornada": 9,
+              "fechaHora": "2026-12-12T16:00:00.000Z",
+              "local": "CV Las Rozas A",
+              "visitante": "CV Collado Villalba A",
+              "pabellon": "Centro Deportivo Y Cultural - La Marazuela",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -9287,38 +9317,18 @@
               "aplazado": false
             },
             {
-              "id": 57192,
-              "jornada": 9,
-              "fechaHora": "2026-12-13T00:00:00.000Z",
-              "local": "CV Las Rozas A",
-              "visitante": "CV Collado Villalba A",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
               "id": 57193,
               "jornada": 9,
-              "fechaHora": "2026-12-13T00:00:00.000Z",
+              "fechaHora": "2026-12-13T12:00:00.000Z",
               "local": "Manzanares Voley A",
               "visitante": "Feel Alcobendas Negro",
-              "pabellon": null,
+              "pabellon": "Gallur , Cdm",
               "esManzanares": true,
               "esLocal": true,
               "aplazado": false,
+              "direccion": "GALLUR 2",
+              "mapa": "https://www.google.com/maps/search/?api=1&query=GALLUR , CDM GALLUR 2, MADRID",
               "jugado": false
-            },
-            {
-              "id": 57196,
-              "jornada": 9,
-              "fechaHora": "2026-12-13T00:00:00.000Z",
-              "local": "A. D. Voleibol Rivas Verde",
-              "visitante": "Cvleganes.com B",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
             }
           ]
         },
@@ -10412,13 +10422,15 @@
         {
           "id": 57193,
           "jornada": 9,
-          "fechaHora": "2026-12-13T00:00:00.000Z",
+          "fechaHora": "2026-12-13T12:00:00.000Z",
           "local": "Manzanares Voley A",
           "visitante": "Feel Alcobendas Negro",
-          "pabellon": null,
+          "pabellon": "Gallur , Cdm",
           "esManzanares": true,
           "esLocal": true,
           "aplazado": false,
+          "direccion": "GALLUR 2",
+          "mapa": "https://www.google.com/maps/search/?api=1&query=GALLUR , CDM GALLUR 2, MADRID",
           "jugado": false
         },
         {
@@ -11402,34 +11414,12 @@
               "aplazado": false
             },
             {
-              "id": 67199,
-              "jornada": 9,
-              "fechaHora": "2026-12-13T00:00:00.000Z",
-              "local": "Gsd Las Suertes",
-              "visitante": "Claret Madrid A",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
               "id": 67201,
               "jornada": 9,
-              "fechaHora": "2026-12-13T00:00:00.000Z",
+              "fechaHora": "2026-12-12T10:00:00.000Z",
               "local": "Stars Sport Madrid Azul",
               "visitante": "Grupo Egido Pinto B",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
-              "id": 67202,
-              "jornada": 9,
-              "fechaHora": "2026-12-13T00:00:00.000Z",
-              "local": "VP Madrid C Blanco C",
-              "visitante": "Cuv Alcorcón Blanco",
-              "pabellon": null,
+              "pabellon": "Colegio Nueva Castilla (Nuevo)",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -11437,10 +11427,32 @@
             {
               "id": 67203,
               "jornada": 9,
-              "fechaHora": "2026-12-13T00:00:00.000Z",
+              "fechaHora": "2026-12-12T18:30:00.000Z",
               "local": "CV Nueva Castilla A",
               "visitante": "Cde Parla Voley Parlazul B",
-              "pabellon": null,
+              "pabellon": "Pabellon Nueva Castilla",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
+              "id": 67202,
+              "jornada": 9,
+              "fechaHora": "2026-12-12T19:00:00.000Z",
+              "local": "VP Madrid C Blanco C",
+              "visitante": "Cuv Alcorcón Blanco",
+              "pabellon": "Los Cantos, Polideportivo",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
+              "id": 67199,
+              "jornada": 9,
+              "fechaHora": "2026-12-13T17:30:00.000Z",
+              "local": "Gsd Las Suertes",
+              "visitante": "Claret Madrid A",
+              "pabellon": "Gsd Las Suertes",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -13491,6 +13503,28 @@
           "fecha": "2026-12-13T00:00:00.000Z",
           "partidos": [
             {
+              "id": 72186,
+              "jornada": 9,
+              "fechaHora": "2026-12-12T09:30:00.000Z",
+              "local": "Cde Parla Voley Maxcolchon E Cadete Femenino",
+              "visitante": "Avp A Pozo Red",
+              "pabellon": "Miguel Hernandez, Ceip",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
+              "id": 72183,
+              "jornada": 9,
+              "fechaHora": "2026-12-12T10:00:00.000Z",
+              "local": "CV Nueva Castilla B Cadete Femenino",
+              "visitante": "A.D.perales Blanco",
+              "pabellon": "Pabellon Nueva Castilla",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
               "id": 72184,
               "jornada": 9,
               "fechaHora": "2026-12-12T13:30:00.000Z",
@@ -13502,6 +13536,31 @@
               "aplazado": false
             },
             {
+              "id": 72185,
+              "jornada": 9,
+              "fechaHora": "2026-12-12T16:00:00.000Z",
+              "local": "Mirasur School Cadete Femenino",
+              "visitante": "Cde Parla Voley Folder D Cadete Femenino",
+              "pabellon": "Colegio Mirasur, Pabellon",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
+              "id": 72187,
+              "jornada": 9,
+              "fechaHora": "2026-12-12T16:00:00.000Z",
+              "local": "CV Getafe Verde",
+              "visitante": "Manzanares Voley C Cadete Femenino",
+              "pabellon": "Ignacio Pinedo, Pabellon",
+              "esManzanares": true,
+              "esLocal": false,
+              "aplazado": false,
+              "direccion": "C/ VELARDE S/N",
+              "mapa": "https://www.google.com/maps/search/?api=1&query=IGNACIO PINEDO, PABELLON C/ VELARDE S/N, GETAFE",
+              "jugado": false
+            },
+            {
               "id": 72182,
               "jornada": 9,
               "fechaHora": "2026-12-13T00:00:00.000Z",
@@ -13511,51 +13570,6 @@
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
-            },
-            {
-              "id": 72183,
-              "jornada": 9,
-              "fechaHora": "2026-12-13T00:00:00.000Z",
-              "local": "CV Nueva Castilla B Cadete Femenino",
-              "visitante": "A.D.perales Blanco",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
-              "id": 72185,
-              "jornada": 9,
-              "fechaHora": "2026-12-13T00:00:00.000Z",
-              "local": "Mirasur School Cadete Femenino",
-              "visitante": "Cde Parla Voley Folder D Cadete Femenino",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
-              "id": 72186,
-              "jornada": 9,
-              "fechaHora": "2026-12-13T00:00:00.000Z",
-              "local": "Cde Parla Voley Maxcolchon E Cadete Femenino",
-              "visitante": "Avp A Pozo Red",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
-              "id": 72187,
-              "jornada": 9,
-              "fechaHora": "2026-12-13T00:00:00.000Z",
-              "local": "CV Getafe Verde",
-              "visitante": "Manzanares Voley C Cadete Femenino",
-              "pabellon": null,
-              "esManzanares": true,
-              "esLocal": false,
-              "aplazado": false,
-              "jugado": false
             }
           ]
         },
@@ -14653,13 +14667,15 @@
         {
           "id": 72187,
           "jornada": 9,
-          "fechaHora": "2026-12-13T00:00:00.000Z",
+          "fechaHora": "2026-12-12T16:00:00.000Z",
           "local": "CV Getafe Verde",
           "visitante": "Manzanares Voley C Cadete Femenino",
-          "pabellon": null,
+          "pabellon": "Ignacio Pinedo, Pabellon",
           "esManzanares": true,
           "esLocal": false,
           "aplazado": false,
+          "direccion": "C/ VELARDE S/N",
+          "mapa": "https://www.google.com/maps/search/?api=1&query=IGNACIO PINEDO, PABELLON C/ VELARDE S/N, GETAFE",
           "jugado": false
         },
         {
@@ -15626,6 +15642,17 @@
               "jugado": false
             },
             {
+              "id": 63011,
+              "jornada": 9,
+              "fechaHora": "2026-12-12T16:30:00.000Z",
+              "local": "Cuv Alcorcón B",
+              "visitante": "Club Voleibol Plaza Castilla A",
+              "pabellon": "Los Cantos, Polideportivo",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
               "id": 63013,
               "jornada": 9,
               "fechaHora": "2026-12-12T18:00:00.000Z",
@@ -15650,21 +15677,10 @@
             {
               "id": 63010,
               "jornada": 9,
-              "fechaHora": "2026-12-13T00:00:00.000Z",
+              "fechaHora": "2026-12-13T13:00:00.000Z",
               "local": "VP Madrid B Negro B",
               "visitante": "A. D. Voleibol Rivas",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
-              "id": 63011,
-              "jornada": 9,
-              "fechaHora": "2026-12-13T00:00:00.000Z",
-              "local": "Cuv Alcorcón B",
-              "visitante": "Club Voleibol Plaza Castilla A",
-              "pabellon": null,
+              "pabellon": "Ceip La Rioja",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -17485,7 +17501,7 @@
             {
               "id": 63266,
               "jornada": 7,
-              "fechaHora": "2026-12-12T16:00:00.000Z",
+              "fechaHora": "2026-12-12T18:30:00.000Z",
               "local": "CV Majadahonda",
               "visitante": "Avengers Lfimolière Vva. Cañada",
               "pabellon": "Principe Felipe, Polideportivo",
@@ -17496,10 +17512,10 @@
             {
               "id": 63263,
               "jornada": 7,
-              "fechaHora": "2026-12-13T00:00:00.000Z",
+              "fechaHora": "2026-12-13T12:00:00.000Z",
               "local": "CV Guadarrama",
               "visitante": "Salesianos Estrecho Bosco Cadete Masculino",
-              "pabellon": null,
+              "pabellon": "Pabellon Municipal Guadarrama, Juan Antonio Cuadrillero",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -17507,13 +17523,15 @@
             {
               "id": 63264,
               "jornada": 7,
-              "fechaHora": "2026-12-13T00:00:00.000Z",
+              "fechaHora": "2026-12-13T14:00:00.000Z",
               "local": "Manzanares Voley B",
               "visitante": "Santa Isabel La Asunción",
-              "pabellon": null,
+              "pabellon": "Gallur , Cdm",
               "esManzanares": true,
               "esLocal": true,
               "aplazado": false,
+              "direccion": "GALLUR 2",
+              "mapa": "https://www.google.com/maps/search/?api=1&query=GALLUR , CDM GALLUR 2, MADRID",
               "jugado": false
             },
             {
@@ -18318,13 +18336,15 @@
         {
           "id": 63264,
           "jornada": 7,
-          "fechaHora": "2026-12-13T00:00:00.000Z",
+          "fechaHora": "2026-12-13T14:00:00.000Z",
           "local": "Manzanares Voley B",
           "visitante": "Santa Isabel La Asunción",
-          "pabellon": null,
+          "pabellon": "Gallur , Cdm",
           "esManzanares": true,
           "esLocal": true,
           "aplazado": false,
+          "direccion": "GALLUR 2",
+          "mapa": "https://www.google.com/maps/search/?api=1&query=GALLUR , CDM GALLUR 2, MADRID",
           "jugado": false
         },
         {
@@ -19412,38 +19432,29 @@
           "fecha": "2026-12-13T00:00:00.000Z",
           "partidos": [
             {
-              "id": 56800,
+              "id": 56802,
               "jornada": 11,
-              "fechaHora": "2026-12-13T00:00:00.000Z",
-              "local": "CV Las Rozas A",
-              "visitante": "Chv1995 A",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
+              "fechaHora": "2026-12-12T15:00:00.000Z",
+              "local": "Manzanares Voley A",
+              "visitante": "Baumit CV Collado Villalba",
+              "pabellon": "Gallur , Cdm",
+              "esManzanares": true,
+              "esLocal": true,
+              "aplazado": false,
+              "direccion": "GALLUR 2",
+              "mapa": "https://www.google.com/maps/search/?api=1&query=GALLUR , CDM GALLUR 2, MADRID",
+              "jugado": false
             },
             {
               "id": 56801,
               "jornada": 11,
-              "fechaHora": "2026-12-13T00:00:00.000Z",
+              "fechaHora": "2026-12-13T11:30:00.000Z",
               "local": "V-Valley CValcalá G1",
               "visitante": "Ucam Torrejón A",
-              "pabellon": null,
+              "pabellon": "Espartales, Ciudad Deportiva",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
-            },
-            {
-              "id": 56802,
-              "jornada": 11,
-              "fechaHora": "2026-12-13T00:00:00.000Z",
-              "local": "Manzanares Voley A",
-              "visitante": "Baumit CV Collado Villalba",
-              "pabellon": null,
-              "esManzanares": true,
-              "esLocal": true,
-              "aplazado": false,
-              "jugado": false
             },
             {
               "id": 56805,
@@ -19452,6 +19463,17 @@
               "local": "CV Bulldogs A",
               "visitante": "VP Madrid A Amarillo Juvenil Femenino",
               "pabellon": "Universidad Camilo Jose Cela, Pabellon",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
+              "id": 56800,
+              "jornada": 11,
+              "fechaHora": "2026-12-13T13:30:00.000Z",
+              "local": "CV Las Rozas A",
+              "visitante": "Chv1995 A",
+              "pabellon": "Centro Deportivo Y Cultural - La Marazuela",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -20458,13 +20480,15 @@
         {
           "id": 56802,
           "jornada": 11,
-          "fechaHora": "2026-12-13T00:00:00.000Z",
+          "fechaHora": "2026-12-12T15:00:00.000Z",
           "local": "Manzanares Voley A",
           "visitante": "Baumit CV Collado Villalba",
-          "pabellon": null,
+          "pabellon": "Gallur , Cdm",
           "esManzanares": true,
           "esLocal": true,
           "aplazado": false,
+          "direccion": "GALLUR 2",
+          "mapa": "https://www.google.com/maps/search/?api=1&query=GALLUR , CDM GALLUR 2, MADRID",
           "jugado": false
         },
         {
@@ -21396,17 +21420,6 @@
           "fecha": "2026-12-13T00:00:00.000Z",
           "partidos": [
             {
-              "id": 60934,
-              "jornada": 9,
-              "fechaHora": "2026-12-11T20:30:00.000Z",
-              "local": "B. M. 2 Ciudad Getafe",
-              "visitante": "Cde Parla Voley Folder",
-              "pabellon": "Amanecer, Colegio",
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
               "id": 60930,
               "jornada": 9,
               "fechaHora": "2026-12-12T17:30:00.000Z",
@@ -21418,24 +21431,12 @@
               "aplazado": false
             },
             {
-              "id": 60929,
+              "id": 60934,
               "jornada": 9,
-              "fechaHora": "2026-12-13T00:00:00.000Z",
-              "local": "Manzanares Voley B",
-              "visitante": "Voleibol Hispano Usera",
-              "pabellon": null,
-              "esManzanares": true,
-              "esLocal": true,
-              "aplazado": false,
-              "jugado": false
-            },
-            {
-              "id": 60931,
-              "jornada": 9,
-              "fechaHora": "2026-12-13T00:00:00.000Z",
-              "local": "Abv Boadilla B",
-              "visitante": "CV Valdemoro Las Aguas Juvenil Femenino",
-              "pabellon": null,
+              "fechaHora": "2026-12-12T18:00:00.000Z",
+              "local": "B. M. 2 Ciudad Getafe",
+              "visitante": "Cde Parla Voley Folder",
+              "pabellon": "Amanecer, Colegio",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -21443,21 +21444,46 @@
             {
               "id": 60932,
               "jornada": 9,
-              "fechaHora": "2026-12-13T00:00:00.000Z",
+              "fechaHora": "2026-12-13T10:00:00.000Z",
               "local": "VP Madrid B Negro",
               "visitante": "Cuv Alcorcón Blanco",
-              "pabellon": null,
+              "pabellon": "Los Cantos, Polideportivo",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
             },
             {
+              "id": 60929,
+              "jornada": 9,
+              "fechaHora": "2026-12-13T12:00:00.000Z",
+              "local": "Manzanares Voley B",
+              "visitante": "Voleibol Hispano Usera",
+              "pabellon": "Gallur , Cdm",
+              "esManzanares": true,
+              "esLocal": true,
+              "aplazado": false,
+              "direccion": "GALLUR 2",
+              "mapa": "https://www.google.com/maps/search/?api=1&query=GALLUR , CDM GALLUR 2, MADRID",
+              "jugado": false
+            },
+            {
               "id": 60933,
               "jornada": 9,
-              "fechaHora": "2026-12-13T00:00:00.000Z",
+              "fechaHora": "2026-12-13T17:30:00.000Z",
               "local": "VP Madrid C Blanco",
               "visitante": "Arganvoley",
-              "pabellon": null,
+              "pabellon": "Ceip La Rioja",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
+              "id": 60931,
+              "jornada": 9,
+              "fechaHora": "2026-12-13T18:00:00.000Z",
+              "local": "Abv Boadilla B",
+              "visitante": "CV Valdemoro Las Aguas Juvenil Femenino",
+              "pabellon": "Angel Nieto, Boadilla",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -22554,13 +22580,15 @@
         {
           "id": 60929,
           "jornada": 9,
-          "fechaHora": "2026-12-13T00:00:00.000Z",
+          "fechaHora": "2026-12-13T12:00:00.000Z",
           "local": "Manzanares Voley B",
           "visitante": "Voleibol Hispano Usera",
-          "pabellon": null,
+          "pabellon": "Gallur , Cdm",
           "esManzanares": true,
           "esLocal": true,
           "aplazado": false,
+          "direccion": "GALLUR 2",
+          "mapa": "https://www.google.com/maps/search/?api=1&query=GALLUR , CDM GALLUR 2, MADRID",
           "jugado": false
         },
         {
@@ -23252,7 +23280,7 @@
             {
               "id": 64711,
               "jornada": 7,
-              "fechaHora": "2026-12-12T17:00:00.000Z",
+              "fechaHora": "2026-12-12T18:00:00.000Z",
               "local": "Avp B Rafranjo",
               "visitante": "C.d.b.colegio Aquila Juvenil Femenino",
               "pabellon": "Pabellón Ceip José Hierro",
@@ -23263,13 +23291,15 @@
             {
               "id": 64709,
               "jornada": 7,
-              "fechaHora": "2026-12-13T00:00:00.000Z",
+              "fechaHora": "2026-12-12T18:30:00.000Z",
               "local": "Intervoley Fuenlabrada",
               "visitante": "Manzanares Voley C",
-              "pabellon": null,
+              "pabellon": "Juan De La Cierva, Colegio",
               "esManzanares": true,
               "esLocal": false,
               "aplazado": false,
+              "direccion": "CAMINO DEL MOLINO, 1,",
+              "mapa": "https://www.google.com/maps/search/?api=1&query=JUAN DE LA CIERVA, COLEGIO CAMINO DEL MOLINO, 1, , FUENLABRADA, MADRID",
               "jugado": false
             },
             {
@@ -24091,13 +24121,15 @@
         {
           "id": 64709,
           "jornada": 7,
-          "fechaHora": "2026-12-13T00:00:00.000Z",
+          "fechaHora": "2026-12-12T18:30:00.000Z",
           "local": "Intervoley Fuenlabrada",
           "visitante": "Manzanares Voley C",
-          "pabellon": null,
+          "pabellon": "Juan De La Cierva, Colegio",
           "esManzanares": true,
           "esLocal": false,
           "aplazado": false,
+          "direccion": "CAMINO DEL MOLINO, 1,",
+          "mapa": "https://www.google.com/maps/search/?api=1&query=JUAN DE LA CIERVA, COLEGIO CAMINO DEL MOLINO, 1, , FUENLABRADA, MADRID",
           "jugado": false
         },
         {
@@ -25022,23 +25054,23 @@
               "aplazado": false
             },
             {
-              "id": 62641,
+              "id": 62642,
               "jornada": 9,
-              "fechaHora": "2026-12-13T00:00:00.000Z",
-              "local": "CV Guadarrama",
-              "visitante": "A.D.perales",
-              "pabellon": null,
+              "fechaHora": "2026-12-13T09:30:00.000Z",
+              "local": "Club Voleibol Plaza Castilla",
+              "visitante": "Cuv Alcorcón B",
+              "pabellon": "Colegio Mater Immaculada",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
             },
             {
-              "id": 62642,
+              "id": 62641,
               "jornada": 9,
-              "fechaHora": "2026-12-13T00:00:00.000Z",
-              "local": "Club Voleibol Plaza Castilla",
-              "visitante": "Cuv Alcorcón B",
-              "pabellon": null,
+              "fechaHora": "2026-12-13T10:00:00.000Z",
+              "local": "CV Guadarrama",
+              "visitante": "A.D.perales",
+              "pabellon": "Pabellon Municipal Guadarrama, Juan Antonio Cuadrillero",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -25046,22 +25078,24 @@
             {
               "id": 62643,
               "jornada": 9,
-              "fechaHora": "2026-12-13T00:00:00.000Z",
+              "fechaHora": "2026-12-13T13:00:00.000Z",
               "local": "CV Getafe Azul",
               "visitante": "Manzanares Voley",
-              "pabellon": null,
+              "pabellon": "Ignacio Pinedo, Pabellon",
               "esManzanares": true,
               "esLocal": false,
               "aplazado": false,
+              "direccion": "C/ VELARDE S/N",
+              "mapa": "https://www.google.com/maps/search/?api=1&query=IGNACIO PINEDO, PABELLON C/ VELARDE S/N, GETAFE",
               "jugado": false
             },
             {
               "id": 62645,
               "jornada": 9,
-              "fechaHora": "2026-12-13T00:00:00.000Z",
+              "fechaHora": "2026-12-13T14:30:00.000Z",
               "local": "CV Aranjuez",
               "visitante": "Salesianos Estrecho Bosco",
-              "pabellon": null,
+              "pabellon": "Santa Teresa",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -26164,13 +26198,15 @@
         {
           "id": 62643,
           "jornada": 9,
-          "fechaHora": "2026-12-13T00:00:00.000Z",
+          "fechaHora": "2026-12-13T13:00:00.000Z",
           "local": "CV Getafe Azul",
           "visitante": "Manzanares Voley",
-          "pabellon": null,
+          "pabellon": "Ignacio Pinedo, Pabellon",
           "esManzanares": true,
           "esLocal": false,
           "aplazado": false,
+          "direccion": "C/ VELARDE S/N",
+          "mapa": "https://www.google.com/maps/search/?api=1&query=IGNACIO PINEDO, PABELLON C/ VELARDE S/N, GETAFE",
           "jugado": false
         },
         {
@@ -27204,57 +27240,48 @@
           "fecha": "2026-12-13T00:00:00.000Z",
           "partidos": [
             {
-              "id": 57336,
+              "id": 57341,
               "jornada": 10,
-              "fechaHora": "2026-12-13T00:00:00.000Z",
-              "local": "Manzanares Voley A",
-              "visitante": "CV Sanse",
-              "pabellon": null,
-              "esManzanares": true,
-              "esLocal": true,
-              "aplazado": false,
-              "jugado": false
+              "fechaHora": "2026-12-11T20:30:00.000Z",
+              "local": "CV Las Rozas A",
+              "visitante": "CV Collado Villalba",
+              "pabellon": "Centro Deportivo Y Cultural - La Marazuela",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
             },
             {
               "id": 57337,
               "jornada": 10,
-              "fechaHora": "2026-12-13T00:00:00.000Z",
+              "fechaHora": "2026-12-12T13:45:00.000Z",
               "local": "VP Madrid A Amarillo",
               "visitante": "Cde Parla Voley Ortopedia A",
-              "pabellon": null,
+              "pabellon": "Ceip La Rioja",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
             },
             {
-              "id": 57338,
+              "id": 57336,
               "jornada": 10,
-              "fechaHora": "2026-12-13T00:00:00.000Z",
-              "local": "Feel Alcobendas",
-              "visitante": "CV Nueva Castilla",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
+              "fechaHora": "2026-12-13T14:00:00.000Z",
+              "local": "Manzanares Voley A",
+              "visitante": "CV Sanse",
+              "pabellon": "Gallur , Cdm",
+              "esManzanares": true,
+              "esLocal": true,
+              "aplazado": false,
+              "direccion": "GALLUR 2",
+              "mapa": "https://www.google.com/maps/search/?api=1&query=GALLUR , CDM GALLUR 2, MADRID",
+              "jugado": false
             },
             {
               "id": 57339,
               "jornada": 10,
-              "fechaHora": "2026-12-13T00:00:00.000Z",
+              "fechaHora": "2026-12-13T15:00:00.000Z",
               "local": "V-Valley CValcalá G1",
               "visitante": "Cuv Alcorcón Azul",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
-              "id": 57341,
-              "jornada": 10,
-              "fechaHora": "2026-12-13T00:00:00.000Z",
-              "local": "CV Las Rozas A",
-              "visitante": "CV Collado Villalba",
-              "pabellon": null,
+              "pabellon": "La Nevera (Pabellón Demetrio Lozano)",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -27266,6 +27293,17 @@
               "local": "Cvleganes.com",
               "visitante": "Ucam Torrejón",
               "pabellon": "Emilia Pardo Bazan, Pabellon",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
+              "id": 57338,
+              "jornada": 10,
+              "fechaHora": "2026-12-13T16:30:00.000Z",
+              "local": "Feel Alcobendas",
+              "visitante": "CV Nueva Castilla",
+              "pabellon": "Luis Buñuel, Pabellon",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -28306,13 +28344,15 @@
         {
           "id": 57336,
           "jornada": 10,
-          "fechaHora": "2026-12-13T00:00:00.000Z",
+          "fechaHora": "2026-12-13T14:00:00.000Z",
           "local": "Manzanares Voley A",
           "visitante": "CV Sanse",
-          "pabellon": null,
+          "pabellon": "Gallur , Cdm",
           "esManzanares": true,
           "esLocal": true,
           "aplazado": false,
+          "direccion": "GALLUR 2",
+          "mapa": "https://www.google.com/maps/search/?api=1&query=GALLUR , CDM GALLUR 2, MADRID",
           "jugado": false
         },
         {
@@ -29470,45 +29510,23 @@
               "jugado": false
             },
             {
-              "id": 61226,
-              "jornada": 10,
-              "fechaHora": "2026-12-12T00:00:00.000Z",
-              "local": "Cde Voleibol Colmenar B",
-              "visitante": "Salesianos Estrecho Auxiliadora",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
-              "id": 61227,
-              "jornada": 10,
-              "fechaHora": "2026-12-12T00:00:00.000Z",
-              "local": "Stars Sport Madrid",
-              "visitante": "Chv1995 Arganzuela",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
-              "id": 61229,
-              "jornada": 10,
-              "fechaHora": "2026-12-12T00:00:00.000Z",
-              "local": "CV Las Rozas B",
-              "visitante": "Chv1995 B",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
               "id": 61228,
               "jornada": 10,
-              "fechaHora": "2026-12-12T16:00:00.000Z",
+              "fechaHora": "2026-12-12T11:30:00.000Z",
               "local": "CV Getafe Azul",
               "visitante": "Cde Voleibol Colmenar A",
-              "pabellon": "Cerrobuenavista, Polideportivo Municipal",
+              "pabellon": "Lorenzo Rico",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
+              "id": 61226,
+              "jornada": 10,
+              "fechaHora": "2026-12-12T13:15:00.000Z",
+              "local": "Cde Voleibol Colmenar B",
+              "visitante": "Salesianos Estrecho Auxiliadora",
+              "pabellon": "Lorenzo Rico",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -29534,6 +29552,28 @@
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
+            },
+            {
+              "id": 61229,
+              "jornada": 10,
+              "fechaHora": "2026-12-12T18:00:00.000Z",
+              "local": "CV Las Rozas B",
+              "visitante": "Chv1995 B",
+              "pabellon": "Centro Deportivo Y Cultural - La Marazuela",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
+              "id": 61227,
+              "jornada": 10,
+              "fechaHora": "2026-12-12T19:00:00.000Z",
+              "local": "Stars Sport Madrid",
+              "visitante": "Chv1995 Arganzuela",
+              "pabellon": "Colegio Zazuar",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
             }
           ]
         },
@@ -29541,17 +29581,6 @@
           "numero": 11,
           "fecha": "2026-12-13T00:00:00.000Z",
           "partidos": [
-            {
-              "id": 61235,
-              "jornada": 11,
-              "fechaHora": "2026-12-11T20:30:00.000Z",
-              "local": "B. M. 2 De Mayo",
-              "visitante": "CV Bulldogs B Junior Femenino",
-              "pabellon": "Amanecer, Colegio",
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
             {
               "id": 61236,
               "jornada": 11,
@@ -29564,46 +29593,12 @@
               "aplazado": false
             },
             {
-              "id": 61234,
-              "jornada": 11,
-              "fechaHora": "2026-12-13T00:00:00.000Z",
-              "local": "Manzanares Voley B Junior Femenino",
-              "visitante": "Cd Newman B",
-              "pabellon": null,
-              "esManzanares": true,
-              "esLocal": true,
-              "aplazado": false,
-              "jugado": false
-            },
-            {
-              "id": 61237,
-              "jornada": 11,
-              "fechaHora": "2026-12-13T00:00:00.000Z",
-              "local": "Chv1995 B",
-              "visitante": "CV Getafe Azul",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
-              "id": 61238,
-              "jornada": 11,
-              "fechaHora": "2026-12-13T00:00:00.000Z",
-              "local": "Cde Voleibol Colmenar A",
-              "visitante": "Stars Sport Madrid",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
               "id": 61239,
               "jornada": 11,
-              "fechaHora": "2026-12-13T00:00:00.000Z",
+              "fechaHora": "2026-12-13T12:30:00.000Z",
               "local": "Chv1995 Arganzuela",
               "visitante": "Salesianos Estrecho Auxiliadora",
-              "pabellon": null,
+              "pabellon": "Pab-1 Centro Integrado Arganzuela",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -29618,6 +29613,53 @@
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
+            },
+            {
+              "id": 61237,
+              "jornada": 11,
+              "fechaHora": "2026-12-13T13:30:00.000Z",
+              "local": "Chv1995 B",
+              "visitante": "CV Getafe Azul",
+              "pabellon": "Ceip Antonio Fontán",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
+              "id": 61238,
+              "jornada": 11,
+              "fechaHora": "2026-12-13T17:00:00.000Z",
+              "local": "Cde Voleibol Colmenar A",
+              "visitante": "Stars Sport Madrid",
+              "pabellon": "Lorenzo Rico",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
+              "id": 61235,
+              "jornada": 11,
+              "fechaHora": "2026-12-13T18:30:00.000Z",
+              "local": "B. M. 2 De Mayo",
+              "visitante": "CV Bulldogs B Junior Femenino",
+              "pabellon": "Amanecer, Colegio",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
+              "id": 61234,
+              "jornada": 11,
+              "fechaHora": "2026-12-13T19:00:00.000Z",
+              "local": "Manzanares Voley B Junior Femenino",
+              "visitante": "Cd Newman B",
+              "pabellon": "Colegio Nueva Castilla (Nuevo)",
+              "esManzanares": true,
+              "esLocal": true,
+              "aplazado": false,
+              "direccion": "CALLE MAZATERON, 12",
+              "mapa": "https://www.google.com/maps/search/?api=1&query=COLEGIO NUEVA CASTILLA (NUEVO) CALLE MAZATERON, 12, MADRID",
+              "jugado": false
             }
           ]
         },
@@ -31036,13 +31078,15 @@
         {
           "id": 61234,
           "jornada": 11,
-          "fechaHora": "2026-12-13T00:00:00.000Z",
+          "fechaHora": "2026-12-13T19:00:00.000Z",
           "local": "Manzanares Voley B Junior Femenino",
           "visitante": "Cd Newman B",
-          "pabellon": null,
+          "pabellon": "Colegio Nueva Castilla (Nuevo)",
           "esManzanares": true,
           "esLocal": true,
           "aplazado": false,
+          "direccion": "CALLE MAZATERON, 12",
+          "mapa": "https://www.google.com/maps/search/?api=1&query=COLEGIO NUEVA CASTILLA (NUEVO) CALLE MAZATERON, 12, MADRID",
           "jugado": false
         },
         {
@@ -32058,23 +32102,12 @@
               "aplazado": false
             },
             {
-              "id": 58126,
+              "id": 58125,
               "jornada": 9,
-              "fechaHora": "2026-12-13T00:00:00.000Z",
-              "local": "CV Madrid A",
-              "visitante": "Abv Boadilla B",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
-              "id": 58127,
-              "jornada": 9,
-              "fechaHora": "2026-12-13T00:00:00.000Z",
-              "local": "Cde Parla Voley Ortopedia",
-              "visitante": "CV Majadahonda A",
-              "pabellon": null,
+              "fechaHora": "2026-12-13T12:00:00.000Z",
+              "local": "CV Bulldogs A",
+              "visitante": "CV Sanse A",
+              "pabellon": "Universidad Camilo Jose Cela, Pabellon",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -32082,22 +32115,35 @@
             {
               "id": 58128,
               "jornada": 9,
-              "fechaHora": "2026-12-13T00:00:00.000Z",
+              "fechaHora": "2026-12-13T12:00:00.000Z",
               "local": "Salesianos San Miguel B",
               "visitante": "Manzanares Voley Senior Femenino",
-              "pabellon": null,
+              "pabellon": "San Miguel, Colegio Salesianos",
               "esManzanares": true,
               "esLocal": false,
               "aplazado": false,
+              "direccion": "CABELLO LAPIEDRA, 4",
+              "mapa": "https://www.google.com/maps/search/?api=1&query=SAN MIGUEL, COLEGIO SALESIANOS CABELLO LAPIEDRA, 4, MADRID",
               "jugado": false
             },
             {
-              "id": 58125,
+              "id": 58126,
               "jornada": 9,
-              "fechaHora": "2026-12-13T12:00:00.000Z",
-              "local": "CV Bulldogs A",
-              "visitante": "CV Sanse A",
-              "pabellon": "Universidad Camilo Jose Cela, Pabellon",
+              "fechaHora": "2026-12-13T18:00:00.000Z",
+              "local": "CV Madrid A",
+              "visitante": "Abv Boadilla B",
+              "pabellon": "Cdm Barcelo",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
+              "id": 58127,
+              "jornada": 9,
+              "fechaHora": "2026-12-13T19:00:00.000Z",
+              "local": "Cde Parla Voley Ortopedia",
+              "visitante": "CV Majadahonda A",
+              "pabellon": "Miguel Hernandez, Ceip",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -33194,13 +33240,15 @@
         {
           "id": 58128,
           "jornada": 9,
-          "fechaHora": "2026-12-13T00:00:00.000Z",
+          "fechaHora": "2026-12-13T12:00:00.000Z",
           "local": "Salesianos San Miguel B",
           "visitante": "Manzanares Voley Senior Femenino",
-          "pabellon": null,
+          "pabellon": "San Miguel, Colegio Salesianos",
           "esManzanares": true,
           "esLocal": false,
           "aplazado": false,
+          "direccion": "CABELLO LAPIEDRA, 4",
+          "mapa": "https://www.google.com/maps/search/?api=1&query=SAN MIGUEL, COLEGIO SALESIANOS CABELLO LAPIEDRA, 4, MADRID",
           "jugado": false
         },
         {
@@ -33920,10 +33968,10 @@
             {
               "id": 62204,
               "jornada": 7,
-              "fechaHora": "2026-12-13T00:00:00.000Z",
+              "fechaHora": "2026-12-13T17:00:00.000Z",
               "local": "CV Nueva Castilla Senior Masculino",
               "visitante": "Cde Parla Voley Ortopedia Parla Senior Masculino",
-              "pabellon": null,
+              "pabellon": "Pabellon Nueva Castilla",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -34906,6 +34954,21 @@
       "categoria": "Junior Femenino B"
     },
     {
+      "id": 59911,
+      "jornada": 9,
+      "fechaHora": "2026-12-12T09:45:00.000Z",
+      "local": "Cde Voleibol Colmenar A",
+      "visitante": "Manzanares Voley A",
+      "pabellon": "Lorenzo Rico",
+      "esManzanares": true,
+      "esLocal": false,
+      "aplazado": false,
+      "direccion": "HUERTAS, S/N",
+      "mapa": "https://www.google.com/maps/search/?api=1&query=LORENZO RICO HUERTAS, S/N, COLMENAR VIEJO",
+      "jugado": false,
+      "categoria": "Infantil Femenino A"
+    },
+    {
       "id": 73311,
       "jornada": 9,
       "fechaHora": "2026-12-12T12:00:00.000Z",
@@ -34919,6 +34982,51 @@
       "mapa": "https://www.google.com/maps/search/?api=1&query=PABELLON DEPORTIVO PERALES DEL RIO AVDA. FRANCISCO CHICO MENDES S/N, GETAFE",
       "jugado": false,
       "categoria": "Infantil Femenino B"
+    },
+    {
+      "id": 56802,
+      "jornada": 11,
+      "fechaHora": "2026-12-12T15:00:00.000Z",
+      "local": "Manzanares Voley A",
+      "visitante": "Baumit CV Collado Villalba",
+      "pabellon": "Gallur , Cdm",
+      "esManzanares": true,
+      "esLocal": true,
+      "aplazado": false,
+      "direccion": "GALLUR 2",
+      "mapa": "https://www.google.com/maps/search/?api=1&query=GALLUR , CDM GALLUR 2, MADRID",
+      "jugado": false,
+      "categoria": "Juvenil Femenino A"
+    },
+    {
+      "id": 75822,
+      "jornada": 6,
+      "fechaHora": "2026-12-12T16:00:00.000Z",
+      "local": "Cde Parla Voley Maxcolchon C Alevin Femenino",
+      "visitante": "Manzanares Voley Alevin",
+      "pabellon": "Miguel Hernandez, Ceip",
+      "esManzanares": true,
+      "esLocal": false,
+      "aplazado": false,
+      "direccion": "CALLE SANTANDER (ESQUINA CALLE CUENCA)",
+      "mapa": "https://www.google.com/maps/search/?api=1&query=MIGUEL HERNANDEZ, CEIP CALLE SANTANDER (ESQUINA CALLE CUENCA), PARLA",
+      "jugado": false,
+      "categoria": "Alevín Femenino"
+    },
+    {
+      "id": 72187,
+      "jornada": 9,
+      "fechaHora": "2026-12-12T16:00:00.000Z",
+      "local": "CV Getafe Verde",
+      "visitante": "Manzanares Voley C Cadete Femenino",
+      "pabellon": "Ignacio Pinedo, Pabellon",
+      "esManzanares": true,
+      "esLocal": false,
+      "aplazado": false,
+      "direccion": "C/ VELARDE S/N",
+      "mapa": "https://www.google.com/maps/search/?api=1&query=IGNACIO PINEDO, PABELLON C/ VELARDE S/N, GETAFE",
+      "jugado": false,
+      "categoria": "Cadete Femenino C"
     },
     {
       "id": 63009,
@@ -34936,160 +35044,19 @@
       "categoria": "Cadete Masculino A"
     },
     {
-      "id": 75822,
-      "jornada": 6,
-      "fechaHora": "2026-12-13T00:00:00.000Z",
-      "local": "Cde Parla Voley Maxcolchon C Alevin Femenino",
-      "visitante": "Manzanares Voley Alevin",
-      "pabellon": null,
-      "esManzanares": true,
-      "esLocal": false,
-      "aplazado": false,
-      "jugado": false,
-      "categoria": "Alevín Femenino"
-    },
-    {
-      "id": 59911,
-      "jornada": 9,
-      "fechaHora": "2026-12-13T00:00:00.000Z",
-      "local": "Cde Voleibol Colmenar A",
-      "visitante": "Manzanares Voley A",
-      "pabellon": null,
-      "esManzanares": true,
-      "esLocal": false,
-      "aplazado": false,
-      "jugado": false,
-      "categoria": "Infantil Femenino A"
-    },
-    {
-      "id": 57193,
-      "jornada": 9,
-      "fechaHora": "2026-12-13T00:00:00.000Z",
-      "local": "Manzanares Voley A",
-      "visitante": "Feel Alcobendas Negro",
-      "pabellon": null,
-      "esManzanares": true,
-      "esLocal": true,
-      "aplazado": false,
-      "jugado": false,
-      "categoria": "Cadete Femenino A"
-    },
-    {
-      "id": 72187,
-      "jornada": 9,
-      "fechaHora": "2026-12-13T00:00:00.000Z",
-      "local": "CV Getafe Verde",
-      "visitante": "Manzanares Voley C Cadete Femenino",
-      "pabellon": null,
-      "esManzanares": true,
-      "esLocal": false,
-      "aplazado": false,
-      "jugado": false,
-      "categoria": "Cadete Femenino C"
-    },
-    {
-      "id": 63264,
-      "jornada": 7,
-      "fechaHora": "2026-12-13T00:00:00.000Z",
-      "local": "Manzanares Voley B",
-      "visitante": "Santa Isabel La Asunción",
-      "pabellon": null,
-      "esManzanares": true,
-      "esLocal": true,
-      "aplazado": false,
-      "jugado": false,
-      "categoria": "Cadete Masculino B"
-    },
-    {
-      "id": 56802,
-      "jornada": 11,
-      "fechaHora": "2026-12-13T00:00:00.000Z",
-      "local": "Manzanares Voley A",
-      "visitante": "Baumit CV Collado Villalba",
-      "pabellon": null,
-      "esManzanares": true,
-      "esLocal": true,
-      "aplazado": false,
-      "jugado": false,
-      "categoria": "Juvenil Femenino A"
-    },
-    {
-      "id": 60929,
-      "jornada": 9,
-      "fechaHora": "2026-12-13T00:00:00.000Z",
-      "local": "Manzanares Voley B",
-      "visitante": "Voleibol Hispano Usera",
-      "pabellon": null,
-      "esManzanares": true,
-      "esLocal": true,
-      "aplazado": false,
-      "jugado": false,
-      "categoria": "Juvenil Femenino B"
-    },
-    {
       "id": 64709,
       "jornada": 7,
-      "fechaHora": "2026-12-13T00:00:00.000Z",
+      "fechaHora": "2026-12-12T18:30:00.000Z",
       "local": "Intervoley Fuenlabrada",
       "visitante": "Manzanares Voley C",
-      "pabellon": null,
+      "pabellon": "Juan De La Cierva, Colegio",
       "esManzanares": true,
       "esLocal": false,
       "aplazado": false,
+      "direccion": "CAMINO DEL MOLINO, 1,",
+      "mapa": "https://www.google.com/maps/search/?api=1&query=JUAN DE LA CIERVA, COLEGIO CAMINO DEL MOLINO, 1, , FUENLABRADA, MADRID",
       "jugado": false,
       "categoria": "Juvenil Femenino C"
-    },
-    {
-      "id": 62643,
-      "jornada": 9,
-      "fechaHora": "2026-12-13T00:00:00.000Z",
-      "local": "CV Getafe Azul",
-      "visitante": "Manzanares Voley",
-      "pabellon": null,
-      "esManzanares": true,
-      "esLocal": false,
-      "aplazado": false,
-      "jugado": false,
-      "categoria": "Juvenil Masculino"
-    },
-    {
-      "id": 57336,
-      "jornada": 10,
-      "fechaHora": "2026-12-13T00:00:00.000Z",
-      "local": "Manzanares Voley A",
-      "visitante": "CV Sanse",
-      "pabellon": null,
-      "esManzanares": true,
-      "esLocal": true,
-      "aplazado": false,
-      "jugado": false,
-      "categoria": "Junior Femenino A"
-    },
-    {
-      "id": 61234,
-      "jornada": 11,
-      "fechaHora": "2026-12-13T00:00:00.000Z",
-      "local": "Manzanares Voley B Junior Femenino",
-      "visitante": "Cd Newman B",
-      "pabellon": null,
-      "esManzanares": true,
-      "esLocal": true,
-      "aplazado": false,
-      "jugado": false,
-      "categoria": "Junior Femenino B"
-    },
-    {
-      "id": 58128,
-      "jornada": 9,
-      "fechaHora": "2026-12-13T00:00:00.000Z",
-      "local": "Salesianos San Miguel B",
-      "visitante": "Manzanares Voley Senior Femenino",
-      "pabellon": null,
-      "esManzanares": true,
-      "esLocal": false,
-      "aplazado": false,
-      "jugado": false,
-      "categoria": "Sénior Femenino"
     },
     {
       "id": 62203,
@@ -35105,6 +35072,96 @@
       "categoria": "Sénior Masculino"
     },
     {
+      "id": 57193,
+      "jornada": 9,
+      "fechaHora": "2026-12-13T12:00:00.000Z",
+      "local": "Manzanares Voley A",
+      "visitante": "Feel Alcobendas Negro",
+      "pabellon": "Gallur , Cdm",
+      "esManzanares": true,
+      "esLocal": true,
+      "aplazado": false,
+      "direccion": "GALLUR 2",
+      "mapa": "https://www.google.com/maps/search/?api=1&query=GALLUR , CDM GALLUR 2, MADRID",
+      "jugado": false,
+      "categoria": "Cadete Femenino A"
+    },
+    {
+      "id": 60929,
+      "jornada": 9,
+      "fechaHora": "2026-12-13T12:00:00.000Z",
+      "local": "Manzanares Voley B",
+      "visitante": "Voleibol Hispano Usera",
+      "pabellon": "Gallur , Cdm",
+      "esManzanares": true,
+      "esLocal": true,
+      "aplazado": false,
+      "direccion": "GALLUR 2",
+      "mapa": "https://www.google.com/maps/search/?api=1&query=GALLUR , CDM GALLUR 2, MADRID",
+      "jugado": false,
+      "categoria": "Juvenil Femenino B"
+    },
+    {
+      "id": 58128,
+      "jornada": 9,
+      "fechaHora": "2026-12-13T12:00:00.000Z",
+      "local": "Salesianos San Miguel B",
+      "visitante": "Manzanares Voley Senior Femenino",
+      "pabellon": "San Miguel, Colegio Salesianos",
+      "esManzanares": true,
+      "esLocal": false,
+      "aplazado": false,
+      "direccion": "CABELLO LAPIEDRA, 4",
+      "mapa": "https://www.google.com/maps/search/?api=1&query=SAN MIGUEL, COLEGIO SALESIANOS CABELLO LAPIEDRA, 4, MADRID",
+      "jugado": false,
+      "categoria": "Sénior Femenino"
+    },
+    {
+      "id": 62643,
+      "jornada": 9,
+      "fechaHora": "2026-12-13T13:00:00.000Z",
+      "local": "CV Getafe Azul",
+      "visitante": "Manzanares Voley",
+      "pabellon": "Ignacio Pinedo, Pabellon",
+      "esManzanares": true,
+      "esLocal": false,
+      "aplazado": false,
+      "direccion": "C/ VELARDE S/N",
+      "mapa": "https://www.google.com/maps/search/?api=1&query=IGNACIO PINEDO, PABELLON C/ VELARDE S/N, GETAFE",
+      "jugado": false,
+      "categoria": "Juvenil Masculino"
+    },
+    {
+      "id": 63264,
+      "jornada": 7,
+      "fechaHora": "2026-12-13T14:00:00.000Z",
+      "local": "Manzanares Voley B",
+      "visitante": "Santa Isabel La Asunción",
+      "pabellon": "Gallur , Cdm",
+      "esManzanares": true,
+      "esLocal": true,
+      "aplazado": false,
+      "direccion": "GALLUR 2",
+      "mapa": "https://www.google.com/maps/search/?api=1&query=GALLUR , CDM GALLUR 2, MADRID",
+      "jugado": false,
+      "categoria": "Cadete Masculino B"
+    },
+    {
+      "id": 57336,
+      "jornada": 10,
+      "fechaHora": "2026-12-13T14:00:00.000Z",
+      "local": "Manzanares Voley A",
+      "visitante": "CV Sanse",
+      "pabellon": "Gallur , Cdm",
+      "esManzanares": true,
+      "esLocal": true,
+      "aplazado": false,
+      "direccion": "GALLUR 2",
+      "mapa": "https://www.google.com/maps/search/?api=1&query=GALLUR , CDM GALLUR 2, MADRID",
+      "jugado": false,
+      "categoria": "Junior Femenino A"
+    },
+    {
       "id": 59637,
       "jornada": 9,
       "fechaHora": "2026-12-13T17:00:00.000Z",
@@ -35118,6 +35175,21 @@
       "mapa": "https://www.google.com/maps/search/?api=1&query=COLEGIO NUEVA CASTILLA (NUEVO) CALLE MAZATERON, 12, MADRID",
       "jugado": false,
       "categoria": "Infantil Masculino"
+    },
+    {
+      "id": 61234,
+      "jornada": 11,
+      "fechaHora": "2026-12-13T19:00:00.000Z",
+      "local": "Manzanares Voley B Junior Femenino",
+      "visitante": "Cd Newman B",
+      "pabellon": "Colegio Nueva Castilla (Nuevo)",
+      "esManzanares": true,
+      "esLocal": true,
+      "aplazado": false,
+      "direccion": "CALLE MAZATERON, 12",
+      "mapa": "https://www.google.com/maps/search/?api=1&query=COLEGIO NUEVA CASTILLA (NUEVO) CALLE MAZATERON, 12, MADRID",
+      "jugado": false,
+      "categoria": "Junior Femenino B"
     },
     {
       "id": 61218,
