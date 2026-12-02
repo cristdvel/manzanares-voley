@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01T14:42:01.721Z",
+  "actualizado": "2026-12-02T13:37:00.046Z",
   "temporada": "2026/2027",
   "grupos": [
     {
@@ -2961,6 +2961,17 @@
           "fecha": "2026-12-20T00:00:00.000Z",
           "partidos": [
             {
+              "id": 59919,
+              "jornada": 10,
+              "fechaHora": "2026-12-19T09:30:00.000Z",
+              "local": "Cd Newman A",
+              "visitante": "CV Madrid A",
+              "pabellon": "Club Deportivo Newman",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
               "id": 59914,
               "jornada": 10,
               "fechaHora": "2026-12-19T16:00:00.000Z",
@@ -3011,17 +3022,6 @@
               "fechaHora": "2026-12-20T00:00:00.000Z",
               "local": "Dragons Voleibol Moralzarzal Blanco B",
               "visitante": "Club Voleibol Torrelodones A",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
-              "id": 59919,
-              "jornada": 10,
-              "fechaHora": "2026-12-20T00:00:00.000Z",
-              "local": "Cd Newman A",
-              "visitante": "CV Madrid A",
               "pabellon": null,
               "esManzanares": false,
               "esLocal": false,
@@ -5158,6 +5158,17 @@
           "fecha": "2027-01-10T00:00:00.000Z",
           "partidos": [
             {
+              "id": 73326,
+              "jornada": 11,
+              "fechaHora": "2027-01-09T16:00:00.000Z",
+              "local": "Salesianos Estrecho Bosco B",
+              "visitante": "Cde Parla Voley Multiopticas B",
+              "pabellon": "Salesianos Estrecho",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
               "id": 73325,
               "jornada": 11,
               "fechaHora": "2027-01-09T17:30:00.000Z",
@@ -5203,17 +5214,6 @@
               "jugado": false
             },
             {
-              "id": 73326,
-              "jornada": 11,
-              "fechaHora": "2027-01-10T00:00:00.000Z",
-              "local": "Salesianos Estrecho Bosco B",
-              "visitante": "Cde Parla Voley Multiopticas B",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
               "id": 73327,
               "jornada": 11,
               "fechaHora": "2027-01-10T00:00:00.000Z",
@@ -5230,6 +5230,17 @@
           "numero": 12,
           "fecha": "2027-01-17T00:00:00.000Z",
           "partidos": [
+            {
+              "id": 73330,
+              "jornada": 12,
+              "fechaHora": "2027-01-16T16:00:00.000Z",
+              "local": "Salesianos Estrecho Bosco B",
+              "visitante": "Avp A Rasán",
+              "pabellon": "Salesianos Estrecho",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
             {
               "id": 73331,
               "jornada": 12,
@@ -5261,17 +5272,6 @@
               "fechaHora": "2027-01-17T00:00:00.000Z",
               "local": "Cde Parla Voley Folder C",
               "visitante": "Cde Parla Voley Multiopticas B",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
-              "id": 73330,
-              "jornada": 12,
-              "fechaHora": "2027-01-17T00:00:00.000Z",
-              "local": "Salesianos Estrecho Bosco B",
-              "visitante": "Avp A Rasán",
               "pabellon": null,
               "esManzanares": false,
               "esLocal": false,
@@ -25191,6 +25191,17 @@
           "fecha": "2027-01-10T00:00:00.000Z",
           "partidos": [
             {
+              "id": 62657,
+              "jornada": 11,
+              "fechaHora": "2027-01-09T16:00:00.000Z",
+              "local": "Salesianos Estrecho Bosco",
+              "visitante": "Chv1995 A",
+              "pabellon": "Salesianos Estrecho",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
               "id": 62652,
               "jornada": 11,
               "fechaHora": "2027-01-10T00:00:00.000Z",
@@ -25245,17 +25256,6 @@
               "esLocal": false,
               "aplazado": false,
               "jugado": false
-            },
-            {
-              "id": 62657,
-              "jornada": 11,
-              "fechaHora": "2027-01-10T00:00:00.000Z",
-              "local": "Salesianos Estrecho Bosco",
-              "visitante": "Chv1995 A",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
             }
           ]
         },
@@ -25263,6 +25263,20 @@
           "numero": 12,
           "fecha": "2027-01-17T00:00:00.000Z",
           "partidos": [
+            {
+              "id": 62659,
+              "jornada": 12,
+              "fechaHora": "2027-01-16T18:00:00.000Z",
+              "local": "Salesianos Estrecho Bosco",
+              "visitante": "Manzanares Voley",
+              "pabellon": "Salesianos Estrecho",
+              "esManzanares": true,
+              "esLocal": false,
+              "aplazado": false,
+              "direccion": "FRANCOS RODRÍGUEZ, 5 (SÁBADOS POR LA TARDE Y DOMINGOS ENTRADA POR C/ PAMPLONA 12)",
+              "mapa": "https://www.google.com/maps/search/?api=1&query=SALESIANOS ESTRECHO FRANCOS RODRÍGUEZ, 5 (SÁBADOS POR LA TARDE Y DOMINGOS ENTRADA POR C/ PAMPLONA 12) , MADRID",
+              "jugado": false
+            },
             {
               "id": 62658,
               "jornada": 12,
@@ -25273,18 +25287,6 @@
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
-            },
-            {
-              "id": 62659,
-              "jornada": 12,
-              "fechaHora": "2027-01-17T00:00:00.000Z",
-              "local": "Salesianos Estrecho Bosco",
-              "visitante": "Manzanares Voley",
-              "pabellon": null,
-              "esManzanares": true,
-              "esLocal": false,
-              "aplazado": false,
-              "jugado": false
             },
             {
               "id": 62660,
@@ -26236,13 +26238,15 @@
         {
           "id": 62659,
           "jornada": 12,
-          "fechaHora": "2027-01-17T00:00:00.000Z",
+          "fechaHora": "2027-01-16T18:00:00.000Z",
           "local": "Salesianos Estrecho Bosco",
           "visitante": "Manzanares Voley",
-          "pabellon": null,
+          "pabellon": "Salesianos Estrecho",
           "esManzanares": true,
           "esLocal": false,
           "aplazado": false,
+          "direccion": "FRANCOS RODRÍGUEZ, 5 (SÁBADOS POR LA TARDE Y DOMINGOS ENTRADA POR C/ PAMPLONA 12)",
+          "mapa": "https://www.google.com/maps/search/?api=1&query=SALESIANOS ESTRECHO FRANCOS RODRÍGUEZ, 5 (SÁBADOS POR LA TARDE Y DOMINGOS ENTRADA POR C/ PAMPLONA 12) , MADRID",
           "jugado": false
         },
         {
