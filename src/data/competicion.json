@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02T13:37:00.046Z",
+  "actualizado": "2026-12-03T17:54:40.979Z",
   "temporada": "2026/2027",
   "grupos": [
     {
@@ -2924,7 +2924,7 @@
             {
               "id": 59910,
               "jornada": 9,
-              "fechaHora": "2026-12-12T11:00:00.000Z",
+              "fechaHora": "2026-12-12T11:45:00.000Z",
               "local": "Club Voleibol Torrelodones A",
               "visitante": "Grupo Egido Pinto A",
               "pabellon": "Torrelodones, Polideportivo Municipal",
@@ -5010,6 +5010,17 @@
           "fecha": "2026-12-13T00:00:00.000Z",
           "partidos": [
             {
+              "id": 73315,
+              "jornada": 9,
+              "fechaHora": "2026-12-12T09:30:00.000Z",
+              "local": "Salesianos Estrecho Bosco B",
+              "visitante": "Cde Parla Voley Folder C",
+              "pabellon": "Salesianos Estrecho",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
               "id": 73312,
               "jornada": 9,
               "fechaHora": "2026-12-12T10:00:00.000Z",
@@ -5044,17 +5055,6 @@
               "direccion": "AVDA. FRANCISCO CHICO MENDES S/N",
               "mapa": "https://www.google.com/maps/search/?api=1&query=PABELLON DEPORTIVO PERALES DEL RIO AVDA. FRANCISCO CHICO MENDES S/N, GETAFE",
               "jugado": false
-            },
-            {
-              "id": 73315,
-              "jornada": 9,
-              "fechaHora": "2026-12-12T16:00:00.000Z",
-              "local": "Salesianos Estrecho Bosco B",
-              "visitante": "Cde Parla Voley Folder C",
-              "pabellon": "Salesianos Estrecho",
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
             },
             {
               "id": 73314,
@@ -13578,6 +13578,17 @@
           "fecha": "2026-12-20T00:00:00.000Z",
           "partidos": [
             {
+              "id": 72192,
+              "jornada": 10,
+              "fechaHora": "2026-12-19T12:00:00.000Z",
+              "local": "A.D.perales Blanco",
+              "visitante": "C.d.b.colegio Aquila 2",
+              "pabellon": "Pabellon Deportivo Perales Del Rio",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
               "id": 72189,
               "jornada": 10,
               "fechaHora": "2026-12-19T15:00:00.000Z",
@@ -13628,17 +13639,6 @@
               "fechaHora": "2026-12-20T00:00:00.000Z",
               "local": "CV Aranjuez",
               "visitante": "Mirasur School Cadete Femenino",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
-              "id": 72192,
-              "jornada": 10,
-              "fechaHora": "2026-12-20T00:00:00.000Z",
-              "local": "A.D.perales Blanco",
-              "visitante": "C.d.b.colegio Aquila 2",
               "pabellon": null,
               "esManzanares": false,
               "esLocal": false,
@@ -25118,6 +25118,17 @@
           "fecha": "2026-12-20T00:00:00.000Z",
           "partidos": [
             {
+              "id": 62650,
+              "jornada": 10,
+              "fechaHora": "2026-12-19T15:00:00.000Z",
+              "local": "A.D.perales",
+              "visitante": "Club Voleibol Plaza Castilla",
+              "pabellon": "Pabellon Deportivo Perales Del Rio",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
               "id": 62646,
               "jornada": 10,
               "fechaHora": "2026-12-20T00:00:00.000Z",
@@ -25157,17 +25168,6 @@
               "fechaHora": "2026-12-20T00:00:00.000Z",
               "local": "Cuv Alcorcón B",
               "visitante": "CV Getafe Azul",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
-              "id": 62650,
-              "jornada": 10,
-              "fechaHora": "2026-12-20T00:00:00.000Z",
-              "local": "A.D.perales",
-              "visitante": "Club Voleibol Plaza Castilla",
               "pabellon": null,
               "esManzanares": false,
               "esLocal": false,
@@ -26485,6 +26485,19 @@
         },
         {
           "pos": 9,
+          "equipo": "Cde Parla Voley Ortopedia A",
+          "esManzanares": false,
+          "pts": 9,
+          "pj": 9,
+          "pg": 3,
+          "pp": 6,
+          "setsFavor": 10,
+          "setsContra": 20,
+          "puntosFavor": 648,
+          "puntosContra": 688
+        },
+        {
+          "pos": 10,
           "equipo": "Cuv Alcorcón Azul",
           "esManzanares": false,
           "pts": 6,
@@ -26495,19 +26508,6 @@
           "setsContra": 24,
           "puntosFavor": 641,
           "puntosContra": 757
-        },
-        {
-          "pos": 10,
-          "equipo": "Cde Parla Voley Ortopedia A",
-          "esManzanares": false,
-          "pts": 6,
-          "pj": 8,
-          "pg": 2,
-          "pp": 6,
-          "setsFavor": 7,
-          "setsContra": 19,
-          "puntosFavor": 552,
-          "puntosContra": 601
         },
         {
           "pos": 11,
@@ -26527,13 +26527,13 @@
           "equipo": "CV Sanse",
           "esManzanares": false,
           "pts": 0,
-          "pj": 8,
+          "pj": 9,
           "pg": 0,
-          "pp": 8,
-          "setsFavor": 3,
-          "setsContra": 24,
-          "puntosFavor": 482,
-          "puntosContra": 665
+          "pp": 9,
+          "setsFavor": 4,
+          "setsContra": 27,
+          "puntosFavor": 569,
+          "puntosContra": 761
         }
       ],
       "jornadas": [
@@ -27244,17 +27244,6 @@
           "fecha": "2026-12-13T00:00:00.000Z",
           "partidos": [
             {
-              "id": 57341,
-              "jornada": 10,
-              "fechaHora": "2026-12-11T20:30:00.000Z",
-              "local": "CV Las Rozas A",
-              "visitante": "CV Collado Villalba",
-              "pabellon": "Centro Deportivo Y Cultural - La Marazuela",
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
               "id": 57337,
               "jornada": 10,
               "fechaHora": "2026-12-12T13:45:00.000Z",
@@ -27308,6 +27297,17 @@
               "local": "Feel Alcobendas",
               "visitante": "CV Nueva Castilla",
               "pabellon": "Luis Buñuel, Pabellon",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
+              "id": 57341,
+              "jornada": 10,
+              "fechaHora": "2026-12-13T18:00:00.000Z",
+              "local": "CV Las Rozas A",
+              "visitante": "CV Collado Villalba",
+              "pabellon": "Entremontes, Polideportivo",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
