@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-03T17:54:40.979Z",
+  "actualizado": "2026-12-04T10:07:18.963Z",
   "temporada": "2026/2027",
   "grupos": [
     {
@@ -25120,10 +25120,10 @@
             {
               "id": 62650,
               "jornada": 10,
-              "fechaHora": "2026-12-19T15:00:00.000Z",
+              "fechaHora": "2026-12-19T19:30:00.000Z",
               "local": "A.D.perales",
               "visitante": "Club Voleibol Plaza Castilla",
-              "pabellon": "Pabellon Deportivo Perales Del Rio",
+              "pabellon": "Cerrobuenavista, Polideportivo Municipal",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
