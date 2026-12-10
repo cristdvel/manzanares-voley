@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09T08:26:59.347Z",
+  "actualizado": "2026-12-10T02:32:16.751Z",
   "temporada": "2026/2027",
   "grupos": [
     {
@@ -647,6 +647,17 @@
               "aplazado": false
             },
             {
+              "id": 75833,
+              "jornada": 7,
+              "fechaHora": "2026-12-19T10:15:00.000Z",
+              "local": "CV Madrid B Alevin Femenino",
+              "visitante": "Cde Parla Voley Folder B",
+              "pabellon": "Liceo Italiano",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
               "id": 75832,
               "jornada": 7,
               "fechaHora": "2026-12-19T11:15:00.000Z",
@@ -668,17 +679,6 @@
               "esLocal": true,
               "aplazado": false,
               "jugado": false
-            },
-            {
-              "id": 75833,
-              "jornada": 7,
-              "fechaHora": "2026-12-20T00:00:00.000Z",
-              "local": "CV Madrid B Alevin Femenino",
-              "visitante": "Cde Parla Voley Folder B",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
             },
             {
               "id": 75829,
@@ -6538,7 +6538,7 @@
               "fechaHora": "2026-10-03T11:00:00.000Z",
               "local": "Club Voleibol Móstoles",
               "visitante": "CV Sanse",
-              "pabellon": "Pau 4, Polideportivo",
+              "pabellon": "Polideportivo Paco Sedano",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -6633,7 +6633,7 @@
               "fechaHora": "2026-10-10T11:30:00.000Z",
               "local": "Club Voleibol Móstoles",
               "visitante": "Cvleganes.com B",
-              "pabellon": "Pau 4, Polideportivo",
+              "pabellon": "Polideportivo Paco Sedano",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -6772,7 +6772,7 @@
               "fechaHora": "2026-10-24T11:00:00.000Z",
               "local": "Club Voleibol Móstoles",
               "visitante": "CV Collado Villalba A",
-              "pabellon": "Pau 4, Polideportivo",
+              "pabellon": "Polideportivo Paco Sedano",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -6917,7 +6917,7 @@
               "fechaHora": "2026-11-14T11:30:00.000Z",
               "local": "Club Voleibol Móstoles",
               "visitante": "VP Madrid A Amarillo",
-              "pabellon": "Pau 4, Polideportivo",
+              "pabellon": "Polideportivo Paco Sedano",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -7123,7 +7123,7 @@
               "fechaHora": "2026-11-29T09:15:00.000Z",
               "local": "Club Voleibol Móstoles",
               "visitante": "Chv1995 A",
-              "pabellon": "Pau 4, Polideportivo",
+              "pabellon": "Polideportivo Paco Sedano",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -7273,7 +7273,7 @@
               "fechaHora": "2026-12-20T18:00:00.000Z",
               "local": "Club Voleibol Móstoles",
               "visitante": "CV Tres Cantos",
-              "pabellon": "Pau 4, Polideportivo",
+              "pabellon": "Polideportivo Paco Sedano",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -8755,12 +8755,12 @@
               "fechaHora": "2026-10-10T11:00:00.000Z",
               "local": "Club Voleibol Móstoles A",
               "visitante": "Manzanares Voley A",
-              "pabellon": "Pau 4, Polideportivo",
+              "pabellon": "Polideportivo Paco Sedano",
               "esManzanares": true,
               "esLocal": false,
               "aplazado": false,
               "direccion": "C/ PERSEO 95",
-              "mapa": "https://www.google.com/maps/search/?api=1&query=PAU 4, POLIDEPORTIVO C/ PERSEO 95, MOSTOLES",
+              "mapa": "https://www.google.com/maps/search/?api=1&query=POLIDEPORTIVO PACO SEDANO C/ PERSEO 95, MOSTOLES",
               "jugado": true,
               "setsLocal": 0,
               "setsVisitante": 3,
@@ -8900,7 +8900,7 @@
               "fechaHora": "2026-10-24T13:00:00.000Z",
               "local": "Club Voleibol Móstoles A",
               "visitante": "Ucam Torrejón A",
-              "pabellon": "Pau 4, Polideportivo",
+              "pabellon": "Polideportivo Paco Sedano",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -9095,7 +9095,7 @@
               "fechaHora": "2026-11-15T11:00:00.000Z",
               "local": "Club Voleibol Móstoles A",
               "visitante": "Dragons Voleibol Moralzarzal A",
-              "pabellon": "Pau 4, Polideportivo",
+              "pabellon": "Polideportivo Paco Sedano",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -9234,7 +9234,7 @@
               "fechaHora": "2026-11-29T09:15:00.000Z",
               "local": "Club Voleibol Móstoles A",
               "visitante": "A. D. Voleibol Rivas Verde",
-              "pabellon": "Pau 4, Polideportivo",
+              "pabellon": "Polideportivo Paco Sedano",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -9301,7 +9301,7 @@
               "fechaHora": "2026-12-12T15:30:00.000Z",
               "local": "VP Madrid A Amarillo",
               "visitante": "Club Voleibol Móstoles A",
-              "pabellon": "Pau 4, Polideportivo",
+              "pabellon": "Polideportivo Paco Sedano",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -9412,7 +9412,7 @@
               "fechaHora": "2026-12-20T17:45:00.000Z",
               "local": "Club Voleibol Móstoles A",
               "visitante": "Cvleganes.com B",
-              "pabellon": "Pau 4, Polideportivo",
+              "pabellon": "Polideportivo Paco Sedano",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -10320,12 +10320,12 @@
           "fechaHora": "2026-10-10T11:00:00.000Z",
           "local": "Club Voleibol Móstoles A",
           "visitante": "Manzanares Voley A",
-          "pabellon": "Pau 4, Polideportivo",
+          "pabellon": "Polideportivo Paco Sedano",
           "esManzanares": true,
           "esLocal": false,
           "aplazado": false,
           "direccion": "C/ PERSEO 95",
-          "mapa": "https://www.google.com/maps/search/?api=1&query=PAU 4, POLIDEPORTIVO C/ PERSEO 95, MOSTOLES",
+          "mapa": "https://www.google.com/maps/search/?api=1&query=POLIDEPORTIVO PACO SEDANO C/ PERSEO 95, MOSTOLES",
           "jugado": true,
           "setsLocal": 0,
           "setsVisitante": 3,
@@ -15101,7 +15101,7 @@
               "fechaHora": "2026-10-03T13:15:00.000Z",
               "local": "Club Voleibol Móstoles B",
               "visitante": "Club Voleibol Plaza Castilla A",
-              "pabellon": "Pau 4, Polideportivo",
+              "pabellon": "Polideportivo Paco Sedano",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -15268,12 +15268,12 @@
               "fechaHora": "2026-10-24T11:00:00.000Z",
               "local": "Club Voleibol Móstoles B",
               "visitante": "Manzanares Voley A",
-              "pabellon": "Pau 4, Polideportivo",
+              "pabellon": "Polideportivo Paco Sedano",
               "esManzanares": true,
               "esLocal": false,
               "aplazado": false,
               "direccion": "C/ PERSEO 95",
-              "mapa": "https://www.google.com/maps/search/?api=1&query=PAU 4, POLIDEPORTIVO C/ PERSEO 95, MOSTOLES",
+              "mapa": "https://www.google.com/maps/search/?api=1&query=POLIDEPORTIVO PACO SEDANO C/ PERSEO 95, MOSTOLES",
               "jugado": true,
               "setsLocal": 0,
               "setsVisitante": 3,
@@ -15413,7 +15413,7 @@
               "fechaHora": "2026-11-14T13:30:00.000Z",
               "local": "Club Voleibol Móstoles B",
               "visitante": "Cvleganes.com B",
-              "pabellon": "Pau 4, Polideportivo",
+              "pabellon": "Polideportivo Paco Sedano",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -15547,7 +15547,7 @@
               "fechaHora": "2026-11-22T18:00:00.000Z",
               "local": "VP Madrid B Negro B",
               "visitante": "Club Voleibol Móstoles B",
-              "pabellon": "Pau 4, Polideportivo",
+              "pabellon": "Polideportivo Paco Sedano",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -15581,7 +15581,7 @@
               "fechaHora": "2026-11-28T13:30:00.000Z",
               "local": "Club Voleibol Móstoles B",
               "visitante": "Cuv Alcorcón B",
-              "pabellon": "Pau 4, Polideportivo",
+              "pabellon": "Polideportivo Paco Sedano",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -15775,7 +15775,7 @@
               "fechaHora": "2026-12-20T11:00:00.000Z",
               "local": "Club Voleibol Móstoles B",
               "visitante": "Dragons Voleibol Moralzarzal",
-              "pabellon": "Pau 4, Polideportivo",
+              "pabellon": "Polideportivo Paco Sedano",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -16717,12 +16717,12 @@
           "fechaHora": "2026-10-24T11:00:00.000Z",
           "local": "Club Voleibol Móstoles B",
           "visitante": "Manzanares Voley A",
-          "pabellon": "Pau 4, Polideportivo",
+          "pabellon": "Polideportivo Paco Sedano",
           "esManzanares": true,
           "esLocal": false,
           "aplazado": false,
           "direccion": "C/ PERSEO 95",
-          "mapa": "https://www.google.com/maps/search/?api=1&query=PAU 4, POLIDEPORTIVO C/ PERSEO 95, MOSTOLES",
+          "mapa": "https://www.google.com/maps/search/?api=1&query=POLIDEPORTIVO PACO SEDANO C/ PERSEO 95, MOSTOLES",
           "jugado": true,
           "setsLocal": 0,
           "setsVisitante": 3,
@@ -18785,7 +18785,7 @@
               "fechaHora": "2026-10-04T11:00:00.000Z",
               "local": "Club Voleibol Móstoles A",
               "visitante": "Baumit CV Collado Villalba",
-              "pabellon": "Pau 4, Polideportivo",
+              "pabellon": "Polideportivo Paco Sedano",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -18930,7 +18930,7 @@
               "fechaHora": "2026-10-18T09:15:00.000Z",
               "local": "Club Voleibol Móstoles A",
               "visitante": "CV Las Rozas A",
-              "pabellon": "Pau 4, Polideportivo",
+              "pabellon": "Polideportivo Paco Sedano",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -19119,12 +19119,12 @@
               "fechaHora": "2026-11-01T16:00:00.000Z",
               "local": "Club Voleibol Móstoles A",
               "visitante": "Manzanares Voley A",
-              "pabellon": "Pau 4, Polideportivo",
+              "pabellon": "Polideportivo Paco Sedano",
               "esManzanares": true,
               "esLocal": false,
               "aplazado": false,
               "direccion": "C/ PERSEO 95",
-              "mapa": "https://www.google.com/maps/search/?api=1&query=PAU 4, POLIDEPORTIVO C/ PERSEO 95, MOSTOLES",
+              "mapa": "https://www.google.com/maps/search/?api=1&query=POLIDEPORTIVO PACO SEDANO C/ PERSEO 95, MOSTOLES",
               "jugado": true,
               "setsLocal": 3,
               "setsVisitante": 0,
@@ -19331,7 +19331,7 @@
               "fechaHora": "2026-11-22T11:00:00.000Z",
               "local": "Club Voleibol Móstoles A",
               "visitante": "CV Bulldogs A",
-              "pabellon": "Pau 4, Polideportivo",
+              "pabellon": "Polideportivo Paco Sedano",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -19523,7 +19523,7 @@
               "fechaHora": "2026-12-13T19:00:00.000Z",
               "local": "Club Voleibol Móstoles A",
               "visitante": "Feel Alcobendas Negro",
-              "pabellon": "Pau 4, Polideportivo",
+              "pabellon": "Polideportivo Paco Sedano",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -19584,7 +19584,7 @@
               "fechaHora": "2026-12-20T09:15:00.000Z",
               "local": "Club Voleibol Móstoles A",
               "visitante": "Cvleganes.com A",
-              "pabellon": "Pau 4, Polideportivo",
+              "pabellon": "Polideportivo Paco Sedano",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -20428,12 +20428,12 @@
           "fechaHora": "2026-11-01T16:00:00.000Z",
           "local": "Club Voleibol Móstoles A",
           "visitante": "Manzanares Voley A",
-          "pabellon": "Pau 4, Polideportivo",
+          "pabellon": "Polideportivo Paco Sedano",
           "esManzanares": true,
           "esLocal": false,
           "aplazado": false,
           "direccion": "C/ PERSEO 95",
-          "mapa": "https://www.google.com/maps/search/?api=1&query=PAU 4, POLIDEPORTIVO C/ PERSEO 95, MOSTOLES",
+          "mapa": "https://www.google.com/maps/search/?api=1&query=POLIDEPORTIVO PACO SEDANO C/ PERSEO 95, MOSTOLES",
           "jugado": true,
           "setsLocal": 3,
           "setsVisitante": 0,
@@ -20866,7 +20866,7 @@
               "fechaHora": "2026-10-04T10:00:00.000Z",
               "local": "Club Voleibol Móstoles B",
               "visitante": "Abv Boadilla B",
-              "pabellon": "Pau 4, Polideportivo",
+              "pabellon": "Polideportivo Paco Sedano",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -21011,7 +21011,7 @@
               "fechaHora": "2026-10-18T10:00:00.000Z",
               "local": "Club Voleibol Móstoles B",
               "visitante": "VP Madrid C Blanco",
-              "pabellon": "Pau 4, Polideportivo",
+              "pabellon": "Polideportivo Paco Sedano",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -21195,7 +21195,7 @@
               "fechaHora": "2026-11-08T13:30:00.000Z",
               "local": "Club Voleibol Móstoles B",
               "visitante": "Cde Parla Voley Folder",
-              "pabellon": "Pau 4, Polideportivo",
+              "pabellon": "Polideportivo Paco Sedano",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -21323,7 +21323,7 @@
               "fechaHora": "2026-11-22T10:00:00.000Z",
               "local": "Club Voleibol Móstoles B",
               "visitante": "Cuv Alcorcón Blanco",
-              "pabellon": "Pau 4, Polideportivo",
+              "pabellon": "Polideportivo Paco Sedano",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -21457,7 +21457,7 @@
               "fechaHora": "2026-12-12T17:30:00.000Z",
               "local": "Club Voleibol Móstoles B",
               "visitante": "Cvfuenlabrada",
-              "pabellon": "Pau 4, Polideportivo",
+              "pabellon": "Polideportivo Paco Sedano",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -27363,23 +27363,23 @@
           "fecha": "2026-12-20T00:00:00.000Z",
           "partidos": [
             {
-              "id": 57344,
-              "jornada": 11,
-              "fechaHora": "2026-12-20T10:00:00.000Z",
-              "local": "Cuv Alcorcón Azul",
-              "visitante": "Cvleganes.com",
-              "pabellon": "Los Cantos, Polideportivo",
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
               "id": 57343,
               "jornada": 11,
               "fechaHora": "2026-12-20T14:00:00.000Z",
               "local": "Ucam Torrejón",
               "visitante": "CV Las Rozas A",
               "pabellon": "M-4 (Sonia Abejón), Pabellón Municipal",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
+              "id": 57344,
+              "jornada": 11,
+              "fechaHora": "2026-12-20T16:30:00.000Z",
+              "local": "Cuv Alcorcón Azul",
+              "visitante": "Cvleganes.com",
+              "pabellon": "Los Cantos, Polideportivo",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
