@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T02:32:16.751Z",
+  "actualizado": "2026-12-10T19:18:01.130Z",
   "temporada": "2026/2027",
   "grupos": [
     {
@@ -7221,6 +7221,17 @@
           "fecha": "2026-12-20T00:00:00.000Z",
           "partidos": [
             {
+              "id": 59646,
+              "jornada": 10,
+              "fechaHora": "2026-12-19T11:30:00.000Z",
+              "local": "CV Alcalá Scolatrip",
+              "visitante": "Chv1995 A",
+              "pabellon": "El Juncal, Polideportivo",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
               "id": 59648,
               "jornada": 10,
               "fechaHora": "2026-12-19T15:00:00.000Z",
@@ -7241,17 +7252,6 @@
               "local": "CV Collado Villalba A",
               "visitante": "Cuv Alcorcón A",
               "pabellon": "Antonio Machado, Colegio",
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
-              "id": 59646,
-              "jornada": 10,
-              "fechaHora": "2026-12-20T11:30:00.000Z",
-              "local": "CV Alcalá Scolatrip",
-              "visitante": "Chv1995 A",
-              "pabellon": "La Nevera (Pabellón Demetrio Lozano)",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -17590,17 +17590,6 @@
               "jugado": false
             },
             {
-              "id": 63270,
-              "jornada": 8,
-              "fechaHora": "2026-12-19T16:00:00.000Z",
-              "local": "Avengers Lfimolière Vva. Cañada",
-              "visitante": "Cvfuenlabrada",
-              "pabellon": "Santiago Apostol, Complejo Deportivo",
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
               "id": 63268,
               "jornada": 8,
               "fechaHora": "2026-12-19T18:00:00.000Z",
@@ -17629,6 +17618,17 @@
               "local": "CV Getafe Azul",
               "visitante": "CV Majadahonda",
               "pabellon": "Ignacio Pinedo, Pabellon",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
+              "id": 63270,
+              "jornada": 8,
+              "fechaHora": "2027-01-09T16:15:00.000Z",
+              "local": "Avengers Lfimolière Vva. Cañada",
+              "visitante": "Cvfuenlabrada",
+              "pabellon": "Santiago Apostol, Complejo Deportivo",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -19546,6 +19546,17 @@
               "aplazado": false
             },
             {
+              "id": 56811,
+              "jornada": 12,
+              "fechaHora": "2026-12-19T11:30:00.000Z",
+              "local": "V-Valley CValcalá G1",
+              "visitante": "CV Las Rozas A",
+              "pabellon": "La Nevera (Pabellón Demetrio Lozano)",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
               "id": 56807,
               "jornada": 12,
               "fechaHora": "2026-12-19T17:00:00.000Z",
@@ -19563,17 +19574,6 @@
               "local": "Assa Abloy Sanse",
               "visitante": "Baumit CV Collado Villalba",
               "pabellon": "Centro Velodromo, Polid (Eduardo Lopez Mateo)",
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
-              "id": 56811,
-              "jornada": 12,
-              "fechaHora": "2026-12-20T00:00:00.000Z",
-              "local": "V-Valley CValcalá G1",
-              "visitante": "CV Las Rozas A",
-              "pabellon": null,
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -27363,6 +27363,17 @@
           "fecha": "2026-12-20T00:00:00.000Z",
           "partidos": [
             {
+              "id": 57347,
+              "jornada": 11,
+              "fechaHora": "2026-12-16T20:00:00.000Z",
+              "local": "CV Sanse",
+              "visitante": "VP Madrid A Amarillo",
+              "pabellon": "Ies Atenea",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
               "id": 57343,
               "jornada": 11,
               "fechaHora": "2026-12-20T14:00:00.000Z",
@@ -27380,17 +27391,6 @@
               "local": "Cuv Alcorcón Azul",
               "visitante": "Cvleganes.com",
               "pabellon": "Los Cantos, Polideportivo",
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
-              "id": 57347,
-              "jornada": 11,
-              "fechaHora": "2026-12-20T17:00:00.000Z",
-              "local": "CV Sanse",
-              "visitante": "VP Madrid A Amarillo",
-              "pabellon": "Centro Velodromo, Polid (Eduardo Lopez Mateo)",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -29533,7 +29533,7 @@
             {
               "id": 61225,
               "jornada": 9,
-              "fechaHora": "2026-12-19T20:00:00.000Z",
+              "fechaHora": "2026-12-19T18:00:00.000Z",
               "local": "Salesianos Estrecho Auxiliadora",
               "visitante": "Stars Sport Madrid",
               "pabellon": "Salesianos Estrecho",
@@ -29634,17 +29634,6 @@
           "fecha": "2026-12-13T00:00:00.000Z",
           "partidos": [
             {
-              "id": 61236,
-              "jornada": 11,
-              "fechaHora": "2026-12-12T18:00:00.000Z",
-              "local": "CV Yma Majadahonda Junior Femenino",
-              "visitante": "CV Las Rozas B",
-              "pabellon": "Principe Felipe, Polideportivo",
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
               "id": 61239,
               "jornada": 11,
               "fechaHora": "2026-12-13T12:30:00.000Z",
@@ -29712,6 +29701,17 @@
               "direccion": "CALLE MAZATERON, 12",
               "mapa": "https://www.google.com/maps/search/?api=1&query=COLEGIO NUEVA CASTILLA (NUEVO) CALLE MAZATERON, 12, MADRID",
               "jugado": false
+            },
+            {
+              "id": 61236,
+              "jornada": 11,
+              "fechaHora": "2026-12-14T20:30:00.000Z",
+              "local": "CV Yma Majadahonda Junior Femenino",
+              "visitante": "CV Las Rozas B",
+              "pabellon": "Principe Felipe, Polideportivo",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
             }
           ]
         },
