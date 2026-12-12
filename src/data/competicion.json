@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T19:18:01.130Z",
+  "actualizado": "2026-12-12T05:17:29.506Z",
   "temporada": "2026/2027",
   "grupos": [
     {
@@ -28565,14 +28565,14 @@
           "pos": 1,
           "equipo": "Saint Louis Morillon",
           "esManzanares": false,
-          "pts": 27,
-          "pj": 9,
-          "pg": 9,
+          "pts": 30,
+          "pj": 10,
+          "pg": 10,
           "pp": 0,
-          "setsFavor": 27,
+          "setsFavor": 30,
           "setsContra": 2,
-          "puntosFavor": 710,
-          "puntosContra": 429
+          "puntosFavor": 785,
+          "puntosContra": 479
         },
         {
           "pos": 2,
@@ -28618,13 +28618,13 @@
           "equipo": "Manzanares Voley B Junior Femenino",
           "esManzanares": true,
           "pts": 20,
-          "pj": 8,
+          "pj": 9,
           "pg": 7,
-          "pp": 1,
+          "pp": 2,
           "setsFavor": 21,
-          "setsContra": 7,
-          "puntosFavor": 667,
-          "puntosContra": 506
+          "setsContra": 10,
+          "puntosFavor": 717,
+          "puntosContra": 581
         },
         {
           "pos": 6,
@@ -29559,7 +29559,10 @@
               "aplazado": false,
               "direccion": "CALLE PORTUGALETE 1",
               "mapa": "https://www.google.com/maps/search/?api=1&query=COLEGIO SAINT LOUIS DES FRANCAIS CALLE PORTUGALETE 1, POZUELO DE ALARCÓN",
-              "jugado": false
+              "jugado": true,
+              "setsLocal": 3,
+              "setsVisitante": 0,
+              "resultado": "3-0"
             },
             {
               "id": 61228,
@@ -31127,7 +31130,10 @@
           "aplazado": false,
           "direccion": "CALLE PORTUGALETE 1",
           "mapa": "https://www.google.com/maps/search/?api=1&query=COLEGIO SAINT LOUIS DES FRANCAIS CALLE PORTUGALETE 1, POZUELO DE ALARCÓN",
-          "jugado": false
+          "jugado": true,
+          "setsLocal": 3,
+          "setsVisitante": 0,
+          "resultado": "3-0"
         },
         {
           "id": 61234,
@@ -35003,21 +35009,6 @@
   ],
   "proximos": [
     {
-      "id": 61232,
-      "jornada": 10,
-      "fechaHora": "2026-12-11T20:00:00.000Z",
-      "local": "Saint Louis Morillon",
-      "visitante": "Manzanares Voley B Junior Femenino",
-      "pabellon": "Colegio Saint Louis Des Francais",
-      "esManzanares": true,
-      "esLocal": false,
-      "aplazado": false,
-      "direccion": "CALLE PORTUGALETE 1",
-      "mapa": "https://www.google.com/maps/search/?api=1&query=COLEGIO SAINT LOUIS DES FRANCAIS CALLE PORTUGALETE 1, POZUELO DE ALARCÓN",
-      "jugado": false,
-      "categoria": "Junior Femenino B"
-    },
-    {
       "id": 59911,
       "jornada": 9,
       "fechaHora": "2026-12-12T09:45:00.000Z",
@@ -35445,9 +35436,42 @@
       "mapa": "https://www.google.com/maps/search/?api=1&query=GALLUR , CDM GALLUR 2, MADRID",
       "jugado": false,
       "categoria": "Cadete Femenino B"
+    },
+    {
+      "id": 61245,
+      "jornada": 12,
+      "fechaHora": "2026-12-20T12:15:00.000Z",
+      "local": "CV Bulldogs B Junior Femenino",
+      "visitante": "Manzanares Voley B Junior Femenino",
+      "pabellon": "Universidad Camilo Jose Cela, Pabellon",
+      "esManzanares": true,
+      "esLocal": false,
+      "aplazado": false,
+      "direccion": "C/ CASTILLO DE ALARCON 47, URB VILLAFRANCA DEL CAS",
+      "mapa": "https://www.google.com/maps/search/?api=1&query=UNIVERSIDAD CAMILO JOSE CELA, PABELLON C/ CASTILLO DE ALARCON 47, URB VILLAFRANCA DEL CAS, VILLAFRANCA DEL CASTILLO",
+      "jugado": false,
+      "categoria": "Junior Femenino B"
     }
   ],
   "ultimos": [
+    {
+      "id": 61232,
+      "jornada": 10,
+      "fechaHora": "2026-12-11T20:00:00.000Z",
+      "local": "Saint Louis Morillon",
+      "visitante": "Manzanares Voley B Junior Femenino",
+      "pabellon": "Colegio Saint Louis Des Francais",
+      "esManzanares": true,
+      "esLocal": false,
+      "aplazado": false,
+      "direccion": "CALLE PORTUGALETE 1",
+      "mapa": "https://www.google.com/maps/search/?api=1&query=COLEGIO SAINT LOUIS DES FRANCAIS CALLE PORTUGALETE 1, POZUELO DE ALARCÓN",
+      "jugado": true,
+      "setsLocal": 3,
+      "setsVisitante": 0,
+      "resultado": "3-0",
+      "categoria": "Junior Femenino B"
+    },
     {
       "id": 56797,
       "jornada": 10,
@@ -35573,24 +35597,6 @@
       "setsVisitante": 3,
       "resultado": "2-3",
       "categoria": "Cadete Femenino C"
-    },
-    {
-      "id": 67196,
-      "jornada": 8,
-      "fechaHora": "2026-11-28T16:00:00.000Z",
-      "local": "Manzanares Voley B Cadete Femenino",
-      "visitante": "Gsd Las Suertes",
-      "pabellon": "Gsd Las Suertes",
-      "esManzanares": true,
-      "esLocal": true,
-      "aplazado": false,
-      "direccion": "C/ DE JOSE GUTIERREZ MAROTO",
-      "mapa": "https://www.google.com/maps/search/?api=1&query=GSD LAS SUERTES C/ DE JOSE GUTIERREZ MAROTO, MADRID",
-      "jugado": true,
-      "setsLocal": 1,
-      "setsVisitante": 3,
-      "resultado": "1-3",
-      "categoria": "Cadete Femenino B"
     }
   ]
 }
