@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12T23:44:39.650Z",
+  "actualizado": "2026-12-13T11:59:11.549Z",
   "temporada": "2026/2027",
   "grupos": [
     {
@@ -12,29 +12,29 @@
       "clasificacion": [
         {
           "pos": 1,
-          "equipo": "Mirasur School Alevin Femenino",
+          "equipo": "Arganvoley",
           "esManzanares": false,
           "pts": 15,
           "pj": 5,
           "pg": 5,
           "pp": 0,
           "setsFavor": 15,
-          "setsContra": 0,
-          "puntosFavor": 380,
-          "puntosContra": 181
+          "setsContra": 1,
+          "puntosFavor": 396,
+          "puntosContra": 269
         },
         {
           "pos": 2,
-          "equipo": "Arganvoley",
+          "equipo": "Mirasur School Alevin Femenino",
           "esManzanares": false,
-          "pts": 12,
-          "pj": 4,
-          "pg": 4,
-          "pp": 0,
-          "setsFavor": 12,
-          "setsContra": 1,
-          "puntosFavor": 320,
-          "puntosContra": 200
+          "pts": 15,
+          "pj": 6,
+          "pg": 5,
+          "pp": 1,
+          "setsFavor": 15,
+          "setsContra": 3,
+          "puntosFavor": 449,
+          "puntosContra": 257
         },
         {
           "pos": 3,
@@ -51,6 +51,19 @@
         },
         {
           "pos": 4,
+          "equipo": "C.d.b.colegio Aquila",
+          "esManzanares": false,
+          "pts": 11,
+          "pj": 6,
+          "pg": 4,
+          "pp": 2,
+          "setsFavor": 12,
+          "setsContra": 7,
+          "puntosFavor": 419,
+          "puntosContra": 454
+        },
+        {
+          "pos": 5,
           "equipo": "CV Nueva Castilla Alevin Femenino",
           "esManzanares": false,
           "pts": 10,
@@ -61,19 +74,6 @@
           "setsContra": 8,
           "puntosFavor": 384,
           "puntosContra": 330
-        },
-        {
-          "pos": 5,
-          "equipo": "C.d.b.colegio Aquila",
-          "esManzanares": false,
-          "pts": 8,
-          "pj": 5,
-          "pg": 3,
-          "pp": 2,
-          "setsFavor": 9,
-          "setsContra": 7,
-          "puntosFavor": 344,
-          "puntosContra": 414
         },
         {
           "pos": 6,
@@ -145,13 +145,13 @@
           "equipo": "Avp B Yagüe",
           "esManzanares": false,
           "pts": 0,
-          "pj": 4,
+          "pj": 5,
           "pg": 0,
-          "pp": 4,
+          "pp": 5,
           "setsFavor": 0,
-          "setsContra": 12,
-          "puntosFavor": 129,
-          "puntosContra": 300
+          "setsContra": 15,
+          "puntosFavor": 169,
+          "puntosContra": 375
         }
       ],
       "jornadas": [
@@ -20706,27 +20706,27 @@
           "pos": 2,
           "equipo": "VP Madrid B Negro",
           "esManzanares": false,
-          "pts": 23,
-          "pj": 8,
-          "pg": 8,
+          "pts": 25,
+          "pj": 9,
+          "pg": 9,
           "pp": 0,
-          "setsFavor": 24,
-          "setsContra": 4,
-          "puntosFavor": 668,
-          "puntosContra": 524
+          "setsFavor": 27,
+          "setsContra": 6,
+          "puntosFavor": 780,
+          "puntosContra": 628
         },
         {
           "pos": 3,
           "equipo": "Cuv Alcorcón Blanco",
           "esManzanares": false,
-          "pts": 19,
-          "pj": 8,
+          "pts": 20,
+          "pj": 9,
           "pg": 7,
-          "pp": 1,
-          "setsFavor": 21,
-          "setsContra": 8,
-          "puntosFavor": 651,
-          "puntosContra": 541
+          "pp": 2,
+          "setsFavor": 23,
+          "setsContra": 11,
+          "puntosFavor": 755,
+          "puntosContra": 653
         },
         {
           "pos": 4,
@@ -22848,39 +22848,39 @@
           "equipo": "Cde Parla Voley Parlazul Juvenil Femenino",
           "esManzanares": false,
           "pts": 12,
-          "pj": 5,
+          "pj": 6,
           "pg": 4,
-          "pp": 1,
-          "setsFavor": 13,
-          "setsContra": 4,
-          "puntosFavor": 390,
-          "puntosContra": 304
+          "pp": 2,
+          "setsFavor": 14,
+          "setsContra": 7,
+          "puntosFavor": 476,
+          "puntosContra": 405
         },
         {
           "pos": 4,
           "equipo": "Cde Union Voleibol El Alamo Juvenil Femenino",
           "esManzanares": false,
-          "pts": 9,
-          "pj": 5,
-          "pg": 3,
+          "pts": 12,
+          "pj": 6,
+          "pg": 4,
           "pp": 2,
-          "setsFavor": 9,
-          "setsContra": 8,
-          "puntosFavor": 369,
-          "puntosContra": 361
+          "setsFavor": 12,
+          "setsContra": 9,
+          "puntosFavor": 470,
+          "puntosContra": 447
         },
         {
           "pos": 5,
           "equipo": "A.D.perales Blanco Juvenil Femenino",
           "esManzanares": false,
-          "pts": 8,
-          "pj": 5,
-          "pg": 2,
+          "pts": 11,
+          "pj": 6,
+          "pg": 3,
           "pp": 3,
-          "setsFavor": 11,
+          "setsFavor": 14,
           "setsContra": 9,
-          "puntosFavor": 415,
-          "puntosContra": 393
+          "puntosFavor": 490,
+          "puntosContra": 443
         },
         {
           "pos": 6,
@@ -22913,13 +22913,13 @@
           "equipo": "Arcangel Juv A",
           "esManzanares": false,
           "pts": 2,
-          "pj": 6,
+          "pj": 7,
           "pg": 1,
-          "pp": 5,
+          "pp": 6,
           "setsFavor": 7,
-          "setsContra": 17,
-          "puntosFavor": 494,
-          "puntosContra": 568
+          "setsContra": 20,
+          "puntosFavor": 544,
+          "puntosContra": 643
         },
         {
           "pos": 9,
@@ -24359,6 +24359,19 @@
         },
         {
           "pos": 2,
+          "equipo": "Club Voleibol Plaza Castilla",
+          "esManzanares": false,
+          "pts": 19,
+          "pj": 8,
+          "pg": 6,
+          "pp": 2,
+          "setsFavor": 20,
+          "setsContra": 8,
+          "puntosFavor": 654,
+          "puntosContra": 532
+        },
+        {
+          "pos": 3,
           "equipo": "A.D.perales",
           "esManzanares": false,
           "pts": 18,
@@ -24369,19 +24382,6 @@
           "setsContra": 3,
           "puntosFavor": 507,
           "puntosContra": 377
-        },
-        {
-          "pos": 3,
-          "equipo": "Club Voleibol Plaza Castilla",
-          "esManzanares": false,
-          "pts": 16,
-          "pj": 7,
-          "pg": 5,
-          "pp": 2,
-          "setsFavor": 17,
-          "setsContra": 7,
-          "puntosFavor": 558,
-          "puntosContra": 462
         },
         {
           "pos": 4,
@@ -24453,13 +24453,13 @@
           "equipo": "Cuv Alcorcón B",
           "esManzanares": false,
           "pts": 6,
-          "pj": 7,
+          "pj": 8,
           "pg": 2,
-          "pp": 5,
-          "setsFavor": 7,
-          "setsContra": 16,
-          "puntosFavor": 457,
-          "puntosContra": 519
+          "pp": 6,
+          "setsFavor": 8,
+          "setsContra": 19,
+          "puntosFavor": 527,
+          "puntosContra": 615
         },
         {
           "pos": 10,
