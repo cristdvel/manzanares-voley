@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T18:39:48.947Z",
+  "actualizado": "2026-12-16T20:51:12.406Z",
   "temporada": "2026/2027",
   "grupos": [
     {
@@ -734,17 +734,6 @@
               "aplazado": false
             },
             {
-              "id": 75836,
-              "jornada": 8,
-              "fechaHora": "2027-01-10T00:00:00.000Z",
-              "local": "Arganvoley",
-              "visitante": "Grupo Egido Pinto B Alevin Femenino",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
               "id": 75838,
               "jornada": 8,
               "fechaHora": "2027-01-10T00:00:00.000Z",
@@ -766,6 +755,17 @@
               "esLocal": true,
               "aplazado": false,
               "jugado": false
+            },
+            {
+              "id": 75836,
+              "jornada": 8,
+              "fechaHora": "2027-01-10T09:30:00.000Z",
+              "local": "Arganvoley",
+              "visitante": "Grupo Egido Pinto B Alevin Femenino",
+              "pabellon": "Centro Dotacional Integrado, Arganzuela",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
             }
           ]
         },
@@ -858,22 +858,22 @@
               "aplazado": false
             },
             {
-              "id": 75846,
+              "id": 75847,
               "jornada": 10,
-              "fechaHora": "2027-01-24T00:00:00.000Z",
-              "local": "Descansa...",
-              "visitante": "Avp A Pozo Red",
-              "pabellon": null,
+              "fechaHora": "2027-01-23T18:00:00.000Z",
+              "local": "Arganvoley",
+              "visitante": "Cde Parla Voley Folder B",
+              "pabellon": "Centro Dotacional Integrado, Arganzuela",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
             },
             {
-              "id": 75847,
+              "id": 75846,
               "jornada": 10,
               "fechaHora": "2027-01-24T00:00:00.000Z",
-              "local": "Arganvoley",
-              "visitante": "Cde Parla Voley Folder B",
+              "local": "Descansa...",
+              "visitante": "Avp A Pozo Red",
               "pabellon": null,
               "esManzanares": false,
               "esLocal": false,
@@ -17749,10 +17749,10 @@
             {
               "id": 63278,
               "jornada": 10,
-              "fechaHora": "2027-01-24T00:00:00.000Z",
+              "fechaHora": "2027-01-23T16:00:00.000Z",
               "local": "Salesianos Estrecho Bosco Cadete Masculino",
               "visitante": "CV Majadahonda",
-              "pabellon": null,
+              "pabellon": "Salesianos Estrecho",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -21889,17 +21889,6 @@
               "aplazado": false
             },
             {
-              "id": 60960,
-              "jornada": 14,
-              "fechaHora": "2027-01-31T00:00:00.000Z",
-              "local": "Arganvoley",
-              "visitante": "CV Valdemoro Las Aguas Juvenil Femenino",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
               "id": 60961,
               "jornada": 14,
               "fechaHora": "2027-01-31T00:00:00.000Z",
@@ -21940,6 +21929,17 @@
               "local": "VP Madrid B Negro",
               "visitante": "Abv Boadilla B",
               "pabellon": null,
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
+              "id": 60960,
+              "jornada": 14,
+              "fechaHora": "2027-01-31T09:30:00.000Z",
+              "local": "Arganvoley",
+              "visitante": "CV Valdemoro Las Aguas Juvenil Femenino",
+              "pabellon": "Centro Dotacional Integrado, Arganzuela",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -30058,6 +30058,17 @@
           "fecha": "2027-01-24T00:00:00.000Z",
           "partidos": [
             {
+              "id": 61265,
+              "jornada": 15,
+              "fechaHora": "2027-01-23T16:00:00.000Z",
+              "local": "Salesianos Estrecho Auxiliadora",
+              "visitante": "B. M. 2 De Mayo",
+              "pabellon": "Salesianos Estrecho",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
               "id": 61261,
               "jornada": 15,
               "fechaHora": "2027-01-24T00:00:00.000Z",
@@ -30101,17 +30112,6 @@
               "esLocal": false,
               "aplazado": false,
               "jugado": false
-            },
-            {
-              "id": 61265,
-              "jornada": 15,
-              "fechaHora": "2027-01-24T00:00:00.000Z",
-              "local": "Salesianos Estrecho Auxiliadora",
-              "visitante": "B. M. 2 De Mayo",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
             },
             {
               "id": 61266,
