@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T04:54:23.834Z",
+  "actualizado": "2026-12-17T14:54:55.053Z",
   "temporada": "2026/2027",
   "grupos": [
     {
@@ -9436,7 +9436,7 @@
             {
               "id": 57197,
               "jornada": 10,
-              "fechaHora": "2026-12-20T17:45:00.000Z",
+              "fechaHora": "2027-01-31T11:00:00.000Z",
               "local": "Club Voleibol Móstoles A",
               "visitante": "Cvleganes.com B",
               "pabellon": "Polideportivo Paco Sedano",
@@ -17017,6 +17017,19 @@
       "clasificacion": [
         {
           "pos": 1,
+          "equipo": "CV Guadarrama",
+          "esManzanares": false,
+          "pts": 20,
+          "pj": 7,
+          "pg": 7,
+          "pp": 0,
+          "setsFavor": 21,
+          "setsContra": 2,
+          "puntosFavor": 565,
+          "puntosContra": 417
+        },
+        {
+          "pos": 2,
           "equipo": "CV Getafe Azul",
           "esManzanares": false,
           "pts": 19,
@@ -17027,19 +17040,6 @@
           "setsContra": 5,
           "puntosFavor": 596,
           "puntosContra": 462
-        },
-        {
-          "pos": 2,
-          "equipo": "CV Guadarrama",
-          "esManzanares": false,
-          "pts": 17,
-          "pj": 6,
-          "pg": 6,
-          "pp": 0,
-          "setsFavor": 18,
-          "setsContra": 2,
-          "puntosFavor": 490,
-          "puntosContra": 390
         },
         {
           "pos": 3,
@@ -17137,13 +17137,13 @@
           "equipo": "Salesianos Estrecho Bosco Cadete Masculino",
           "esManzanares": false,
           "pts": 0,
-          "pj": 6,
+          "pj": 7,
           "pg": 0,
-          "pp": 6,
+          "pp": 7,
           "setsFavor": 0,
-          "setsContra": 18,
-          "puntosFavor": 260,
-          "puntosContra": 450
+          "setsContra": 21,
+          "puntosFavor": 287,
+          "puntosContra": 525
         }
       ],
       "jornadas": [
@@ -24395,6 +24395,19 @@
         },
         {
           "pos": 2,
+          "equipo": "A.D.perales",
+          "esManzanares": false,
+          "pts": 19,
+          "pj": 8,
+          "pg": 6,
+          "pp": 2,
+          "setsFavor": 20,
+          "setsContra": 6,
+          "puntosFavor": 617,
+          "puntosContra": 492
+        },
+        {
+          "pos": 3,
           "equipo": "Club Voleibol Plaza Castilla",
           "esManzanares": false,
           "pts": 19,
@@ -24405,19 +24418,6 @@
           "setsContra": 8,
           "puntosFavor": 654,
           "puntosContra": 532
-        },
-        {
-          "pos": 3,
-          "equipo": "A.D.perales",
-          "esManzanares": false,
-          "pts": 18,
-          "pj": 7,
-          "pg": 6,
-          "pp": 1,
-          "setsFavor": 18,
-          "setsContra": 3,
-          "puntosFavor": 507,
-          "puntosContra": 377
         },
         {
           "pos": 4,
@@ -24436,14 +24436,14 @@
           "pos": 5,
           "equipo": "CV Guadarrama",
           "esManzanares": false,
-          "pts": 15,
-          "pj": 8,
-          "pg": 5,
+          "pts": 17,
+          "pj": 9,
+          "pg": 6,
           "pp": 3,
-          "setsFavor": 17,
-          "setsContra": 12,
-          "puntosFavor": 664,
-          "puntosContra": 587
+          "setsFavor": 20,
+          "setsContra": 14,
+          "puntosFavor": 779,
+          "puntosContra": 697
         },
         {
           "pos": 6,
