@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T20:51:12.406Z",
+  "actualizado": "2026-12-17T04:54:23.834Z",
   "temporada": "2026/2027",
   "grupos": [
     {
@@ -26564,14 +26564,14 @@
           "pos": 6,
           "equipo": "VP Madrid A Amarillo",
           "esManzanares": false,
-          "pts": 14,
-          "pj": 10,
-          "pg": 5,
+          "pts": 17,
+          "pj": 11,
+          "pg": 6,
           "pp": 5,
-          "setsFavor": 18,
-          "setsContra": 19,
-          "puntosFavor": 767,
-          "puntosContra": 799
+          "setsFavor": 21,
+          "setsContra": 20,
+          "puntosFavor": 866,
+          "puntosContra": 883
         },
         {
           "pos": 7,
@@ -26643,13 +26643,13 @@
           "equipo": "CV Sanse",
           "esManzanares": false,
           "pts": 0,
-          "pj": 10,
+          "pj": 11,
           "pg": 0,
-          "pp": 10,
-          "setsFavor": 5,
-          "setsContra": 30,
-          "puntosFavor": 650,
-          "puntosContra": 862
+          "pp": 11,
+          "setsFavor": 6,
+          "setsContra": 33,
+          "puntosFavor": 734,
+          "puntosContra": 961
         }
       ],
       "jornadas": [
