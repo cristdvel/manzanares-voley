@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T14:44:51.432Z",
+  "actualizado": "2026-12-18T20:21:13.445Z",
   "temporada": "2026/2027",
   "grupos": [
     {
@@ -28680,6 +28680,19 @@
         },
         {
           "pos": 4,
+          "equipo": "Manzanares Voley B Junior Femenino",
+          "esManzanares": true,
+          "pts": 25,
+          "pj": 11,
+          "pg": 9,
+          "pp": 2,
+          "setsFavor": 27,
+          "setsContra": 12,
+          "puntosFavor": 897,
+          "puntosContra": 732
+        },
+        {
+          "pos": 5,
           "equipo": "CV Las Rozas B",
           "esManzanares": false,
           "pts": 23,
@@ -28690,19 +28703,6 @@
           "setsContra": 12,
           "puntosFavor": 839,
           "puntosContra": 751
-        },
-        {
-          "pos": 5,
-          "equipo": "Manzanares Voley B Junior Femenino",
-          "esManzanares": true,
-          "pts": 22,
-          "pj": 10,
-          "pg": 8,
-          "pp": 2,
-          "setsFavor": 24,
-          "setsContra": 12,
-          "puntosFavor": 822,
-          "puntosContra": 690
         },
         {
           "pos": 6,
@@ -28800,13 +28800,13 @@
           "equipo": "B. M. 2 De Mayo",
           "esManzanares": false,
           "pts": 3,
-          "pj": 10,
+          "pj": 11,
           "pg": 1,
-          "pp": 9,
+          "pp": 10,
           "setsFavor": 4,
-          "setsContra": 27,
-          "puntosFavor": 531,
-          "puntosContra": 762
+          "setsContra": 30,
+          "puntosFavor": 573,
+          "puntosContra": 837
         },
         {
           "pos": 14,
@@ -29528,7 +29528,10 @@
               "aplazado": false,
               "direccion": "CARR. DE CARABANCHEL A VILLAVERDE, 82, VILLAVERDE",
               "mapa": "https://www.google.com/maps/search/?api=1&query=COLEGIO GREENFIELD   CARR. DE CARABANCHEL A VILLAVERDE, 82, VILLAVERDE, MADRID",
-              "jugado": false
+              "jugado": true,
+              "setsLocal": 3,
+              "setsVisitante": 0,
+              "resultado": "3-0"
             }
           ]
         },
@@ -31245,7 +31248,10 @@
           "aplazado": false,
           "direccion": "CARR. DE CARABANCHEL A VILLAVERDE, 82, VILLAVERDE",
           "mapa": "https://www.google.com/maps/search/?api=1&query=COLEGIO GREENFIELD   CARR. DE CARABANCHEL A VILLAVERDE, 82, VILLAVERDE, MADRID",
-          "jugado": false
+          "jugado": true,
+          "setsLocal": 3,
+          "setsVisitante": 0,
+          "resultado": "3-0"
         },
         {
           "id": 61245,
@@ -35099,21 +35105,6 @@
   ],
   "proximos": [
     {
-      "id": 61218,
-      "jornada": 8,
-      "fechaHora": "2026-12-18T20:00:00.000Z",
-      "local": "Manzanares Voley B Junior Femenino",
-      "visitante": "B. M. 2 De Mayo",
-      "pabellon": "Colegio Greenfield",
-      "esManzanares": true,
-      "esLocal": true,
-      "aplazado": false,
-      "direccion": "CARR. DE CARABANCHEL A VILLAVERDE, 82, VILLAVERDE",
-      "mapa": "https://www.google.com/maps/search/?api=1&query=COLEGIO GREENFIELD   CARR. DE CARABANCHEL A VILLAVERDE, 82, VILLAVERDE, MADRID",
-      "jugado": false,
-      "categoria": "Junior Femenino B"
-    },
-    {
       "id": 63271,
       "jornada": 8,
       "fechaHora": "2026-12-19T09:30:00.000Z",
@@ -35519,9 +35510,40 @@
       "aplazado": false,
       "jugado": false,
       "categoria": "Junior Femenino A"
+    },
+    {
+      "id": 61249,
+      "jornada": 13,
+      "fechaHora": "2027-01-10T00:00:00.000Z",
+      "local": "Manzanares Voley B Junior Femenino",
+      "visitante": "CV Las Rozas B",
+      "pabellon": null,
+      "esManzanares": true,
+      "esLocal": true,
+      "aplazado": false,
+      "jugado": false,
+      "categoria": "Junior Femenino B"
     }
   ],
   "ultimos": [
+    {
+      "id": 61218,
+      "jornada": 8,
+      "fechaHora": "2026-12-18T20:00:00.000Z",
+      "local": "Manzanares Voley B Junior Femenino",
+      "visitante": "B. M. 2 De Mayo",
+      "pabellon": "Colegio Greenfield",
+      "esManzanares": true,
+      "esLocal": true,
+      "aplazado": false,
+      "direccion": "CARR. DE CARABANCHEL A VILLAVERDE, 82, VILLAVERDE",
+      "mapa": "https://www.google.com/maps/search/?api=1&query=COLEGIO GREENFIELD   CARR. DE CARABANCHEL A VILLAVERDE, 82, VILLAVERDE, MADRID",
+      "jugado": true,
+      "setsLocal": 3,
+      "setsVisitante": 0,
+      "resultado": "3-0",
+      "categoria": "Junior Femenino B"
+    },
     {
       "id": 61234,
       "jornada": 11,
@@ -35647,24 +35669,6 @@
       "setsVisitante": 3,
       "resultado": "0-3",
       "categoria": "Juvenil Femenino B"
-    },
-    {
-      "id": 58128,
-      "jornada": 9,
-      "fechaHora": "2026-12-13T12:00:00.000Z",
-      "local": "Salesianos San Miguel B",
-      "visitante": "Manzanares Voley Senior Femenino",
-      "pabellon": "San Miguel, Colegio Salesianos",
-      "esManzanares": true,
-      "esLocal": false,
-      "aplazado": false,
-      "direccion": "CABELLO LAPIEDRA, 4",
-      "mapa": "https://www.google.com/maps/search/?api=1&query=SAN MIGUEL, COLEGIO SALESIANOS CABELLO LAPIEDRA, 4, MADRID",
-      "jugado": true,
-      "setsLocal": 3,
-      "setsVisitante": 1,
-      "resultado": "3-1",
-      "categoria": "Sénior Femenino"
     }
   ]
 }
