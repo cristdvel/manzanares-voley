@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T22:49:26.376Z",
+  "actualizado": "2026-12-20T03:54:50.135Z",
   "temporada": "2026/2027",
   "grupos": [
     {
@@ -5182,23 +5182,23 @@
           "fecha": "2027-01-10T00:00:00.000Z",
           "partidos": [
             {
+              "id": 73322,
+              "jornada": 11,
+              "fechaHora": "2027-01-09T10:00:00.000Z",
+              "local": "A.D.perales",
+              "visitante": "Cuv Alcorcón Naranja C",
+              "pabellon": "Pabellon Deportivo Perales Del Rio",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
               "id": 73326,
               "jornada": 11,
               "fechaHora": "2027-01-09T16:00:00.000Z",
               "local": "Salesianos Estrecho Bosco B",
               "visitante": "Cde Parla Voley Multiopticas B",
               "pabellon": "Salesianos Estrecho",
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
-              "id": 73322,
-              "jornada": 11,
-              "fechaHora": "2027-01-10T00:00:00.000Z",
-              "local": "A.D.perales",
-              "visitante": "Cuv Alcorcón Naranja C",
-              "pabellon": null,
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -15847,6 +15847,17 @@
           "fecha": "2027-01-10T00:00:00.000Z",
           "partidos": [
             {
+              "id": 63023,
+              "jornada": 11,
+              "fechaHora": "2027-01-09T12:00:00.000Z",
+              "local": "A.D.perales",
+              "visitante": "A. D. Voleibol Rivas",
+              "pabellon": "Pabellon Deportivo Perales Del Rio",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
               "id": 63020,
               "jornada": 11,
               "fechaHora": "2027-01-10T00:00:00.000Z",
@@ -15881,17 +15892,6 @@
               "jugado": false
             },
             {
-              "id": 63023,
-              "jornada": 11,
-              "fechaHora": "2027-01-10T00:00:00.000Z",
-              "local": "A.D.perales",
-              "visitante": "A. D. Voleibol Rivas",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
               "id": 63024,
               "jornada": 11,
               "fechaHora": "2027-01-10T00:00:00.000Z",
@@ -15919,6 +15919,20 @@
           "numero": 12,
           "fecha": "2027-01-17T00:00:00.000Z",
           "partidos": [
+            {
+              "id": 63029,
+              "jornada": 12,
+              "fechaHora": "2027-01-16T10:00:00.000Z",
+              "local": "A.D.perales",
+              "visitante": "Manzanares Voley A",
+              "pabellon": "Pabellon Deportivo Perales Del Rio",
+              "esManzanares": true,
+              "esLocal": false,
+              "aplazado": false,
+              "direccion": "AVDA. FRANCISCO CHICO MENDES S/N",
+              "mapa": "https://www.google.com/maps/search/?api=1&query=PABELLON DEPORTIVO PERALES DEL RIO AVDA. FRANCISCO CHICO MENDES S/N, GETAFE",
+              "jugado": false
+            },
             {
               "id": 63026,
               "jornada": 12,
@@ -15951,18 +15965,6 @@
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
-            },
-            {
-              "id": 63029,
-              "jornada": 12,
-              "fechaHora": "2027-01-17T00:00:00.000Z",
-              "local": "A.D.perales",
-              "visitante": "Manzanares Voley A",
-              "pabellon": null,
-              "esManzanares": true,
-              "esLocal": false,
-              "aplazado": false,
-              "jugado": false
             },
             {
               "id": 63030,
@@ -16900,13 +16902,15 @@
         {
           "id": 63029,
           "jornada": 12,
-          "fechaHora": "2027-01-17T00:00:00.000Z",
+          "fechaHora": "2027-01-16T10:00:00.000Z",
           "local": "A.D.perales",
           "visitante": "Manzanares Voley A",
-          "pabellon": null,
+          "pabellon": "Pabellon Deportivo Perales Del Rio",
           "esManzanares": true,
           "esLocal": false,
           "aplazado": false,
+          "direccion": "AVDA. FRANCISCO CHICO MENDES S/N",
+          "mapa": "https://www.google.com/maps/search/?api=1&query=PABELLON DEPORTIVO PERALES DEL RIO AVDA. FRANCISCO CHICO MENDES S/N, GETAFE",
           "jugado": false
         },
         {
@@ -23550,17 +23554,6 @@
               "jugado": false
             },
             {
-              "id": 64719,
-              "jornada": 9,
-              "fechaHora": "2027-01-17T00:00:00.000Z",
-              "local": "A.D.perales Blanco Juvenil Femenino",
-              "visitante": "Cde Parla Voley Parlazul Juvenil Femenino",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
               "id": 64720,
               "jornada": 9,
               "fechaHora": "2027-01-17T00:00:00.000Z",
@@ -23578,6 +23571,17 @@
               "local": "Avp B Rafranjo",
               "visitante": "Descansa...",
               "pabellon": null,
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
+              "id": 64719,
+              "jornada": 9,
+              "fechaHora": "2027-01-17T10:00:00.000Z",
+              "local": "A.D.perales Blanco Juvenil Femenino",
+              "visitante": "Cde Parla Voley Parlazul Juvenil Femenino",
+              "pabellon": "Cerrobuenavista, Polideportivo Municipal",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -35466,6 +35470,21 @@
       "categoria": "Sénior Femenino"
     },
     {
+      "id": 63029,
+      "jornada": 12,
+      "fechaHora": "2027-01-16T10:00:00.000Z",
+      "local": "A.D.perales",
+      "visitante": "Manzanares Voley A",
+      "pabellon": "Pabellon Deportivo Perales Del Rio",
+      "esManzanares": true,
+      "esLocal": false,
+      "aplazado": false,
+      "direccion": "AVDA. FRANCISCO CHICO MENDES S/N",
+      "mapa": "https://www.google.com/maps/search/?api=1&query=PABELLON DEPORTIVO PERALES DEL RIO AVDA. FRANCISCO CHICO MENDES S/N, GETAFE",
+      "jugado": false,
+      "categoria": "Cadete Masculino A"
+    },
+    {
       "id": 73331,
       "jornada": 12,
       "fechaHora": "2027-01-16T17:30:00.000Z",
@@ -35546,19 +35565,6 @@
       "aplazado": false,
       "jugado": false,
       "categoria": "Cadete Femenino A"
-    },
-    {
-      "id": 67218,
-      "jornada": 12,
-      "fechaHora": "2027-01-17T00:00:00.000Z",
-      "local": "CV Nueva Castilla A",
-      "visitante": "Manzanares Voley B Cadete Femenino",
-      "pabellon": null,
-      "esManzanares": true,
-      "esLocal": false,
-      "aplazado": false,
-      "jugado": false,
-      "categoria": "Cadete Femenino B"
     }
   ],
   "ultimos": [
