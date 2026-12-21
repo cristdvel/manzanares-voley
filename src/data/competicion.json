@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T12:34:27.629Z",
+  "actualizado": "2026-12-21T17:38:55.241Z",
   "temporada": "2026/2027",
   "grupos": [
     {
@@ -14966,19 +14966,32 @@
         },
         {
           "pos": 3,
-          "equipo": "Dragons Voleibol Moralzarzal",
+          "equipo": "Club Voleibol Móstoles B",
           "esManzanares": false,
           "pts": 17,
           "pj": 8,
           "pg": 6,
           "pp": 2,
-          "setsFavor": 20,
-          "setsContra": 9,
-          "puntosFavor": 660,
-          "puntosContra": 547
+          "setsFavor": 19,
+          "setsContra": 8,
+          "puntosFavor": 640,
+          "puntosContra": 536
         },
         {
           "pos": 4,
+          "equipo": "Dragons Voleibol Moralzarzal",
+          "esManzanares": false,
+          "pts": 17,
+          "pj": 9,
+          "pg": 6,
+          "pp": 3,
+          "setsFavor": 20,
+          "setsContra": 12,
+          "puntosFavor": 724,
+          "puntosContra": 623
+        },
+        {
+          "pos": 5,
           "equipo": "Cuv Alcorcón B",
           "esManzanares": false,
           "pts": 16,
@@ -14991,7 +15004,7 @@
           "puntosContra": 755
         },
         {
-          "pos": 5,
+          "pos": 6,
           "equipo": "A. D. Voleibol Rivas",
           "esManzanares": false,
           "pts": 15,
@@ -15002,19 +15015,6 @@
           "setsContra": 16,
           "puntosFavor": 736,
           "puntosContra": 675
-        },
-        {
-          "pos": 6,
-          "equipo": "Club Voleibol Móstoles B",
-          "esManzanares": false,
-          "pts": 14,
-          "pj": 7,
-          "pg": 5,
-          "pp": 2,
-          "setsFavor": 16,
-          "setsContra": 8,
-          "puntosFavor": 564,
-          "puntosContra": 472
         },
         {
           "pos": 7,
@@ -15132,7 +15132,7 @@
               "fechaHora": "2026-10-04T13:00:00.000Z",
               "local": "Club Voleibol Plaza Castilla A",
               "visitante": "Mintonette CV Pozuelo",
-              "pabellon": "Colegio Mater Immaculada",
+              "pabellon": "Pabellón Deportivo Mater Immaculata",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -17805,6 +17805,17 @@
               "aplazado": false
             },
             {
+              "id": 63282,
+              "jornada": 10,
+              "fechaHora": "2027-01-23T19:00:00.000Z",
+              "local": "Santa Isabel La Asunción",
+              "visitante": "Parla Voley Multiopticas",
+              "pabellon": "Asunción Cuesta Blanca, Colegio",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
               "id": 63279,
               "jornada": 10,
               "fechaHora": "2027-01-24T00:00:00.000Z",
@@ -17833,17 +17844,6 @@
               "fechaHora": "2027-01-24T00:00:00.000Z",
               "local": "CV Guadarrama",
               "visitante": "Avengers Lfimolière Vva. Cañada",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
-              "id": 63282,
-              "jornada": 10,
-              "fechaHora": "2027-01-24T00:00:00.000Z",
-              "local": "Santa Isabel La Asunción",
-              "visitante": "Parla Voley Multiopticas",
               "pabellon": null,
               "esManzanares": false,
               "esLocal": false,
@@ -17918,6 +17918,17 @@
           "fecha": "2027-02-21T00:00:00.000Z",
           "partidos": [
             {
+              "id": 63291,
+              "jornada": 12,
+              "fechaHora": "2027-02-20T20:00:00.000Z",
+              "local": "Santa Isabel La Asunción",
+              "visitante": "CV Getafe Azul",
+              "pabellon": "Asunción Cuesta Blanca, Colegio",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
               "id": 63288,
               "jornada": 12,
               "fechaHora": "2027-02-21T00:00:00.000Z",
@@ -17946,17 +17957,6 @@
               "fechaHora": "2027-02-21T00:00:00.000Z",
               "local": "CV Guadarrama",
               "visitante": "Voleibol Hispano Usera",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
-              "id": 63291,
-              "jornada": 12,
-              "fechaHora": "2027-02-21T00:00:00.000Z",
-              "local": "Santa Isabel La Asunción",
-              "visitante": "CV Getafe Azul",
               "pabellon": null,
               "esManzanares": false,
               "esLocal": false,
@@ -25066,7 +25066,7 @@
               "fechaHora": "2026-11-20T18:30:00.000Z",
               "local": "Club Voleibol Plaza Castilla",
               "visitante": "Chv1995 A",
-              "pabellon": "Colegio Mater Immaculada",
+              "pabellon": "Pabellón Deportivo Mater Immaculata",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -25233,7 +25233,7 @@
               "fechaHora": "2026-12-13T09:30:00.000Z",
               "local": "Club Voleibol Plaza Castilla",
               "visitante": "Cuv Alcorcón B",
-              "pabellon": "Colegio Mater Immaculada",
+              "pabellon": "Pabellón Deportivo Mater Immaculata",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -28866,14 +28866,14 @@
           "pos": 12,
           "equipo": "Chv1995 Arganzuela",
           "esManzanares": false,
-          "pts": 3,
-          "pj": 11,
+          "pts": 4,
+          "pj": 12,
           "pg": 1,
-          "pp": 10,
-          "setsFavor": 5,
-          "setsContra": 30,
-          "puntosFavor": 591,
-          "puntosContra": 842
+          "pp": 11,
+          "setsFavor": 7,
+          "setsContra": 33,
+          "puntosFavor": 695,
+          "puntosContra": 947
         },
         {
           "pos": 13,
@@ -28892,14 +28892,14 @@
           "pos": 14,
           "equipo": "Cde Voleibol Colmenar B",
           "esManzanares": false,
-          "pts": 0,
-          "pj": 11,
-          "pg": 0,
+          "pts": 2,
+          "pj": 12,
+          "pg": 1,
           "pp": 11,
-          "setsFavor": 1,
-          "setsContra": 33,
-          "puntosFavor": 505,
-          "puntosContra": 851
+          "setsFavor": 4,
+          "setsContra": 35,
+          "puntosFavor": 610,
+          "puntosContra": 955
         }
       ],
       "jornadas": [
