@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T23:07:41.058Z",
+  "actualizado": "2026-12-21T04:20:38.979Z",
   "temporada": "2026/2027",
   "grupos": [
     {
@@ -35199,32 +35199,6 @@
   ],
   "proximos": [
     {
-      "id": 75828,
-      "jornada": 7,
-      "fechaHora": "2026-12-20T00:00:00.000Z",
-      "local": "Manzanares Voley Alevin",
-      "visitante": "Descansa...",
-      "pabellon": null,
-      "esManzanares": true,
-      "esLocal": true,
-      "aplazado": false,
-      "jugado": false,
-      "categoria": "Alevín Femenino"
-    },
-    {
-      "id": 72188,
-      "jornada": 10,
-      "fechaHora": "2026-12-20T00:00:00.000Z",
-      "local": "Descansa...",
-      "visitante": "Manzanares Voley C Cadete Femenino",
-      "pabellon": null,
-      "esManzanares": true,
-      "esLocal": false,
-      "aplazado": false,
-      "jugado": false,
-      "categoria": "Cadete Femenino C"
-    },
-    {
       "id": 75839,
       "jornada": 8,
       "fechaHora": "2027-01-10T00:00:00.000Z",
@@ -35593,6 +35567,32 @@
       "aplazado": false,
       "jugado": false,
       "categoria": "Junior Femenino A"
+    },
+    {
+      "id": 61258,
+      "jornada": 14,
+      "fechaHora": "2027-01-17T00:00:00.000Z",
+      "local": "Manzanares Voley B Junior Femenino",
+      "visitante": "CV Getafe Azul",
+      "pabellon": null,
+      "esManzanares": true,
+      "esLocal": true,
+      "aplazado": false,
+      "jugado": false,
+      "categoria": "Junior Femenino B"
+    },
+    {
+      "id": 58142,
+      "jornada": 12,
+      "fechaHora": "2027-01-17T00:00:00.000Z",
+      "local": "Manzanares Voley Senior Femenino",
+      "visitante": "Abv Boadilla B",
+      "pabellon": null,
+      "esManzanares": true,
+      "esLocal": true,
+      "aplazado": false,
+      "jugado": false,
+      "categoria": "Sénior Femenino"
     }
   ],
   "ultimos": [
