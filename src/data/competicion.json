@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T11:03:14.102Z",
+  "actualizado": "2026-12-22T18:51:19.121Z",
   "temporada": "2026/2027",
   "grupos": [
     {
@@ -13572,7 +13572,7 @@
             {
               "id": 72178,
               "jornada": 8,
-              "fechaHora": "2026-11-29T13:00:00.000Z",
+              "fechaHora": "2027-01-31T17:00:00.000Z",
               "local": "Avp A Pozo Red",
               "visitante": "Mirasur School Cadete Femenino",
               "pabellon": "Pabellon Ceip Jose Hierro",
@@ -13738,22 +13738,22 @@
           "fecha": "2027-01-10T00:00:00.000Z",
           "partidos": [
             {
-              "id": 72194,
+              "id": 72195,
               "jornada": 11,
-              "fechaHora": "2027-01-10T00:00:00.000Z",
-              "local": "CV Nueva Castilla B Cadete Femenino",
-              "visitante": "Descansa...",
-              "pabellon": null,
+              "fechaHora": "2027-01-09T10:00:00.000Z",
+              "local": "C.d.b.colegio Aquila 2",
+              "visitante": "Cvd Fuenlabrada Cadete Femenino",
+              "pabellon": "Colegio Aquila",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
             },
             {
-              "id": 72195,
+              "id": 72194,
               "jornada": 11,
               "fechaHora": "2027-01-10T00:00:00.000Z",
-              "local": "C.d.b.colegio Aquila 2",
-              "visitante": "Cvd Fuenlabrada Cadete Femenino",
+              "local": "CV Nueva Castilla B Cadete Femenino",
+              "visitante": "Descansa...",
               "pabellon": null,
               "esManzanares": false,
               "esLocal": false,
@@ -18695,6 +18695,19 @@
         },
         {
           "pos": 7,
+          "equipo": "Baumit CV Collado Villalba",
+          "esManzanares": false,
+          "pts": 17,
+          "pj": 12,
+          "pg": 5,
+          "pp": 7,
+          "setsFavor": 23,
+          "setsContra": 24,
+          "puntosFavor": 985,
+          "puntosContra": 995
+        },
+        {
+          "pos": 8,
           "equipo": "CV Las Rozas A",
           "esManzanares": false,
           "pts": 14,
@@ -18705,19 +18718,6 @@
           "setsContra": 27,
           "puntosFavor": 915,
           "puntosContra": 997
-        },
-        {
-          "pos": 8,
-          "equipo": "Baumit CV Collado Villalba",
-          "esManzanares": false,
-          "pts": 14,
-          "pj": 11,
-          "pg": 4,
-          "pp": 7,
-          "setsFavor": 20,
-          "setsContra": 24,
-          "puntosFavor": 910,
-          "puntosContra": 947
         },
         {
           "pos": 9,
@@ -18763,13 +18763,13 @@
           "equipo": "V-Valley CValcalá G1",
           "esManzanares": false,
           "pts": 2,
-          "pj": 11,
+          "pj": 12,
           "pg": 1,
-          "pp": 10,
+          "pp": 11,
           "setsFavor": 5,
-          "setsContra": 32,
-          "puntosFavor": 692,
-          "puntosContra": 904
+          "setsContra": 35,
+          "puntosFavor": 740,
+          "puntosContra": 979
         }
       ],
       "jornadas": [
