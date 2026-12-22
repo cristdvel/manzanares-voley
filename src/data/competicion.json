@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T01:59:07.262Z",
+  "actualizado": "2026-12-22T11:03:14.102Z",
   "temporada": "2026/2027",
   "grupos": [
     {
@@ -34450,6 +34450,17 @@
           "fecha": "2027-01-31T00:00:00.000Z",
           "partidos": [
             {
+              "id": 62227,
+              "jornada": 11,
+              "fechaHora": "2027-01-30T19:30:00.000Z",
+              "local": "Avp Servi-Cop",
+              "visitante": "Maria Rodrigo",
+              "pabellon": "Pabellón Ceip José Hierro",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
               "id": 62223,
               "jornada": 11,
               "fechaHora": "2027-01-31T00:00:00.000Z",
@@ -34490,17 +34501,6 @@
               "local": "Sad Municipal Loeches",
               "visitante": "CV Nueva Castilla Senior Masculino",
               "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
-              "id": 62227,
-              "jornada": 11,
-              "fechaHora": "2027-01-31T19:00:00.000Z",
-              "local": "Avp Servi-Cop",
-              "visitante": "Maria Rodrigo",
-              "pabellon": "Pabellón Ceip José Hierro",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
