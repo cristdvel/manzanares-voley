@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T18:51:19.121Z",
+  "actualizado": "2026-12-23T11:13:33.931Z",
   "temporada": "2026/2027",
   "grupos": [
     {
@@ -3059,6 +3059,20 @@
               "aplazado": false
             },
             {
+              "id": 59924,
+              "jornada": 11,
+              "fechaHora": "2027-01-09T12:30:00.000Z",
+              "local": "Intervoley Fuenlabrada",
+              "visitante": "Manzanares Voley A",
+              "pabellon": "Juan De La Cierva, Colegio",
+              "esManzanares": true,
+              "esLocal": false,
+              "aplazado": false,
+              "direccion": "CAMINO DEL MOLINO, 1,",
+              "mapa": "https://www.google.com/maps/search/?api=1&query=JUAN DE LA CIERVA, COLEGIO CAMINO DEL MOLINO, 1, , FUENLABRADA, MADRID",
+              "jugado": false
+            },
+            {
               "id": 59920,
               "jornada": 11,
               "fechaHora": "2027-01-10T00:00:00.000Z",
@@ -3090,18 +3104,6 @@
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
-            },
-            {
-              "id": 59924,
-              "jornada": 11,
-              "fechaHora": "2027-01-10T00:00:00.000Z",
-              "local": "Intervoley Fuenlabrada",
-              "visitante": "Manzanares Voley A",
-              "pabellon": null,
-              "esManzanares": true,
-              "esLocal": false,
-              "aplazado": false,
-              "jugado": false
             },
             {
               "id": 59925,
@@ -4096,13 +4098,15 @@
         {
           "id": 59924,
           "jornada": 11,
-          "fechaHora": "2027-01-10T00:00:00.000Z",
+          "fechaHora": "2027-01-09T12:30:00.000Z",
           "local": "Intervoley Fuenlabrada",
           "visitante": "Manzanares Voley A",
-          "pabellon": null,
+          "pabellon": "Juan De La Cierva, Colegio",
           "esManzanares": true,
           "esLocal": false,
           "aplazado": false,
+          "direccion": "CAMINO DEL MOLINO, 1,",
+          "mapa": "https://www.google.com/maps/search/?api=1&query=JUAN DE LA CIERVA, COLEGIO CAMINO DEL MOLINO, 1, , FUENLABRADA, MADRID",
           "jugado": false
         },
         {
@@ -6421,6 +6425,19 @@
         },
         {
           "pos": 3,
+          "equipo": "Cvleganes.com B",
+          "esManzanares": false,
+          "pts": 23,
+          "pj": 10,
+          "pg": 8,
+          "pp": 2,
+          "setsFavor": 25,
+          "setsContra": 12,
+          "puntosFavor": 846,
+          "puntosContra": 703
+        },
+        {
+          "pos": 4,
           "equipo": "Manzanares Voley A",
           "esManzanares": true,
           "pts": 21,
@@ -6431,19 +6448,6 @@
           "setsContra": 13,
           "puntosFavor": 810,
           "puntosContra": 700
-        },
-        {
-          "pos": 4,
-          "equipo": "Cvleganes.com B",
-          "esManzanares": false,
-          "pts": 20,
-          "pj": 9,
-          "pg": 7,
-          "pp": 2,
-          "setsFavor": 22,
-          "setsContra": 12,
-          "puntosFavor": 771,
-          "puntosContra": 671
         },
         {
           "pos": 5,
@@ -6486,19 +6490,6 @@
         },
         {
           "pos": 8,
-          "equipo": "Chv1995 A",
-          "esManzanares": false,
-          "pts": 9,
-          "pj": 9,
-          "pg": 3,
-          "pp": 6,
-          "setsFavor": 12,
-          "setsContra": 21,
-          "puntosFavor": 648,
-          "puntosContra": 759
-        },
-        {
-          "pos": 9,
           "equipo": "VP Madrid A Amarillo",
           "esManzanares": false,
           "pts": 9,
@@ -6509,6 +6500,19 @@
           "setsContra": 22,
           "puntosFavor": 670,
           "puntosContra": 796
+        },
+        {
+          "pos": 9,
+          "equipo": "Chv1995 A",
+          "esManzanares": false,
+          "pts": 9,
+          "pj": 10,
+          "pg": 3,
+          "pp": 7,
+          "setsFavor": 12,
+          "setsContra": 24,
+          "puntosFavor": 680,
+          "puntosContra": 834
         },
         {
           "pos": 10,
@@ -33984,7 +33988,7 @@
               "fechaHora": "2026-10-25T19:00:00.000Z",
               "local": "Adc Sanfermin",
               "visitante": "Cde Parla Voley Ortopedia Parla Senior Masculino",
-              "pabellon": "Centro Deportivo Municipal Fernandez Ochoa",
+              "pabellon": "Francisco Fernandez Ochoa, Cdm",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -35203,6 +35207,21 @@
   ],
   "proximos": [
     {
+      "id": 59924,
+      "jornada": 11,
+      "fechaHora": "2027-01-09T12:30:00.000Z",
+      "local": "Intervoley Fuenlabrada",
+      "visitante": "Manzanares Voley A",
+      "pabellon": "Juan De La Cierva, Colegio",
+      "esManzanares": true,
+      "esLocal": false,
+      "aplazado": false,
+      "direccion": "CAMINO DEL MOLINO, 1,",
+      "mapa": "https://www.google.com/maps/search/?api=1&query=JUAN DE LA CIERVA, COLEGIO CAMINO DEL MOLINO, 1, , FUENLABRADA, MADRID",
+      "jugado": false,
+      "categoria": "Infantil Femenino A"
+    },
+    {
       "id": 75839,
       "jornada": 8,
       "fechaHora": "2027-01-10T00:00:00.000Z",
@@ -35214,19 +35233,6 @@
       "aplazado": false,
       "jugado": false,
       "categoria": "Alevín Femenino"
-    },
-    {
-      "id": 59924,
-      "jornada": 11,
-      "fechaHora": "2027-01-10T00:00:00.000Z",
-      "local": "Intervoley Fuenlabrada",
-      "visitante": "Manzanares Voley A",
-      "pabellon": null,
-      "esManzanares": true,
-      "esLocal": false,
-      "aplazado": false,
-      "jugado": false,
-      "categoria": "Infantil Femenino A"
     },
     {
       "id": 73324,
