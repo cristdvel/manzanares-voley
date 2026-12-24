@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T18:44:54.126Z",
+  "actualizado": "2026-12-24T15:28:42.037Z",
   "temporada": "2026/2027",
   "grupos": [
     {
@@ -3417,17 +3417,6 @@
           "fecha": "2027-02-21T00:00:00.000Z",
           "partidos": [
             {
-              "id": 59950,
-              "jornada": 16,
-              "fechaHora": "2027-02-21T00:00:00.000Z",
-              "local": "Cde Vb Algete",
-              "visitante": "Grupo Egido Pinto A",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
               "id": 59951,
               "jornada": 16,
               "fechaHora": "2027-02-21T00:00:00.000Z",
@@ -3479,6 +3468,17 @@
               "local": "Feel Alcobendas B",
               "visitante": "Cde Voleibol Colmenar A",
               "pabellon": null,
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
+              "id": 59950,
+              "jornada": 16,
+              "fechaHora": "2027-02-21T15:00:00.000Z",
+              "local": "Cde Vb Algete",
+              "visitante": "Grupo Egido Pinto A",
+              "pabellon": "Pabellón Ies Al-Satt",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
