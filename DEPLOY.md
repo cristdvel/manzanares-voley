@@ -588,3 +588,20 @@ en Cloudflare ni en Google.
   Primavera, con la competición indicada en cada uno), los resultados y la
   clasificación del grupo en el que juega ahora (sets a favor-en contra y
   puntos). Las jornadas de descanso salen como "Descansa".
+
+---
+
+## 11. Copas de España (27-30 dic 2026)
+
+`/calendario#copa-espana` muestra los partidos, resultados y clasificación de
+los equipos del club en las tres sedes (Almería, Valladolid y Guadalajara). La
+home abre un popup (`src/components/PopupEvento.astro`, una vez al día) que se
+quita solo el 31 de diciembre.
+
+- **Origen:** API pública de la RFEVB (`intranet.esvoley.es/api`), la misma que
+  usa esvoley.es. `scripts/fetch-copa.mjs` escribe `src/data/copa-espana.json`.
+- **Actualización:** `.github/workflows/copa-espana.yml`, cada 30 minutos del 27
+  al 30 de diciembre (GitHub puede retrasar algo los horarios programados). Se
+  puede lanzar a mano en Actions → "Actualizar Copa de España" → *Run workflow*.
+- **Equipos:** `src/data/equipos-copa.json`. Los cruces del 29 y 30 aparecen
+  solos cuando la Federación asigna a cada equipo según sus resultados.

@@ -1,70 +1,37 @@
 ---
-// Ventana emergente con el cartel de un evento benéfico que apoya el club.
+// Ventana emergente de la home para eventos puntuales (ahora: Copas de España).
 // Usa el <dialog> nativo (foco atrapado, Esc y fondo bloqueado de serie).
-// Se abre una vez por visitante (vuelve a salir a los 3 días si no lo ha
-// aceptado) y desaparece sola cuando pasa el evento — ver "FIN".
+// Se abre una vez al día por visitante y desaparece sola cuando pasa el
+// evento — ver "fin".
 const evento = {
-  clave: "mzv-popup-zoe",
-  // El día siguiente a las 00:00 (hora de Madrid, CET en noviembre): el 22 de
-  // noviembre se muestra entero.
-  fin: "2026-11-23T00:00:00+01:00",
-  enlace: "https://www.noisolation.com/es/event/proyecto-zoe-torneo-benefico-de-padel",
-  imagen: "/img/eventos/proyecto-zoe.webp",
-  alt: "Cartel del Proyecto Zoe, torneo benéfico de pádel: domingo 22 de noviembre desde las 10:00 en Indie Padel Club (Madrid). Inscripción de 45 euros por persona, donación desgravable. El 100 % de la recaudación es para el robot AV1.",
+  clave: "mzv-popup-copa-2026",
+  // Hora de Madrid: el 30 de diciembre se muestra entero.
+  fin: "2026-12-31T00:00:00+01:00",
+  enlace: "/calendario#copa-espana",
 };
 const vigente = Date.now() < Date.parse(evento.fin);
 ---
 {vigente && (
   <dialog
     id="popup-evento"
-    class="popup-evento"
+    class="popup-evento popup-evento--texto"
     aria-labelledby="popup-evento-titulo"
     data-clave={evento.clave}
     data-fin={evento.fin}
   >
     <button type="button" class="popup-evento__close" data-popup-cerrar aria-label="Cerrar">✕</button>
-    <div class="popup-evento__grid">
-      <img
-        class="popup-evento__img"
-        src={evento.imagen}
-        alt={evento.alt}
-        width="900"
-        height="1204"
-        decoding="async"
-      />
-      <div class="popup-evento__body">
-        <span class="eyebrow">Torneo benéfico de pádel</span>
-        <h2 id="popup-evento-titulo" class="popup-evento__titulo">Apoyamos el Proyecto Zoe</h2>
-        <p>
-          Desde el Club Voleibol Manzanares apoyamos este torneo benéfico y recomendamos a toda
-          nuestra comunidad <strong>apuntarse y colaborar con la causa</strong>.
-        </p>
-        <p>
-          El 100 % de la recaudación se destina a la compra y mantenimiento de un robot AV1, que
-          permite a niños y niñas en tratamiento médico de larga duración seguir asistiendo a clase
-          y relacionándose con sus compañeros y profesores.
-        </p>
-        <ul class="popup-evento__datos">
-          <li><strong>Domingo 22 de noviembre</strong>, desde las 10:00</li>
-          <li>Indie Padel Club (Madrid)</li>
-          <li>Inscripción: 45 € por persona (donación desgravable)</li>
-        </ul>
-        <div class="popup-evento__acciones">
-          <a
-            class="btn btn--primary"
-            href={evento.enlace}
-            target="_blank"
-            rel="noopener noreferrer"
-            data-popup-cta
-          >
-            Apuntarme al torneo
-          </a>
-          <button type="button" class="btn btn--outline" data-popup-cerrar>Ahora no</button>
-        </div>
-        <p class="popup-evento__org">
-          Organizan la Fundación STEM con Zoe, No Isolation y la Federación Española de Familias de
-          Cáncer Infantil.
-        </p>
+    <div class="popup-evento__body">
+      <span class="eyebrow">27 al 30 de diciembre</span>
+      <h2 id="popup-evento-titulo" class="popup-evento__titulo">¡Estamos en las Copas de España!</h2>
+      <p>11 equipos de Manzanares Voley compiten en tres sedes. <strong>¡Mucha suerte a todos!</strong></p>
+      <ul class="popup-evento__datos">
+        <li><strong>Almería:</strong> Cadete Femenino A y B, Cadete Masculino</li>
+        <li><strong>Valladolid:</strong> Infantil Femenino A y B, Infantil Masculino</li>
+        <li><strong>Guadalajara:</strong> Máster Masculino, Juvenil Masculino, Juvenil Femenino A, B y C</li>
+      </ul>
+      <div class="popup-evento__acciones">
+        <a class="btn btn--primary" href={evento.enlace} data-popup-cta>Ver partidos y resultados</a>
+        <button type="button" class="btn btn--outline" data-popup-cerrar>Cerrar</button>
       </div>
     </div>
   </dialog>
@@ -76,18 +43,18 @@ const vigente = Date.now() < Date.parse(evento.fin);
   if (dlg && typeof dlg.showModal === "function") {
     const clave = dlg.dataset.clave || "mzv-popup";
     const fin = Date.parse(dlg.dataset.fin || "");
-    const DIAS_ENTRE_AVISOS = 3;
+    const hoy = new Date().toDateString();
 
-    const leer = (): number => {
+    const visto = (): boolean => {
       try {
-        return Number(localStorage.getItem(clave)) || 0;
+        return localStorage.getItem(clave) === hoy;
       } catch {
-        return 0;
+        return false;
       }
     };
-    const guardar = (t: number) => {
+    const marcarVisto = () => {
       try {
-        localStorage.setItem(clave, String(t));
+        localStorage.setItem(clave, hoy);
       } catch {
         /* sin localStorage: se mostrará en cada visita, no es crítico */
       }
@@ -98,16 +65,10 @@ const vigente = Date.now() < Date.parse(evento.fin);
     dlg.addEventListener("click", (e) => {
       if (e.target === dlg) dlg.close();
     });
-    dlg.addEventListener("close", () => guardar(Date.now()));
-    // Quien ya ha ido al enlace no vuelve a ver el aviso.
-    dlg.querySelector("[data-popup-cta]")?.addEventListener("click", () => {
-      guardar(Date.now() + 365 * 864e5);
-    });
+    dlg.addEventListener("close", marcarVisto);
+    dlg.querySelector("[data-popup-cta]")?.addEventListener("click", marcarVisto);
 
-    const vigente = !Number.isNaN(fin) && Date.now() < fin;
-    const visto = Date.now() - leer() < DIAS_ENTRE_AVISOS * 864e5;
-
-    if (vigente && !visto) {
+    if (!Number.isNaN(fin) && Date.now() < fin && !visto()) {
       const abrir = () => {
         if (!dlg.open) dlg.showModal();
       };

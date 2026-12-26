@@ -1,0 +1,21 @@
+{
+  "_comentario": "Equipos del club en las Copas de España 2026 (27-30 dic). 'agrupacionId' es la sede en la API de la RFEVB; 'categoria' es el nombre de la competición en la Federación y 'letra' distingue A/B/C (vacía si hay un solo equipo).",
+  "sedes": [
+    { "id": "almeria", "nombre": "Almería", "agrupacionId": 3 },
+    { "id": "valladolid", "nombre": "Valladolid", "agrupacionId": 2 },
+    { "id": "guadalajara", "nombre": "Guadalajara", "agrupacionId": 1 }
+  ],
+  "equipos": [
+    { "id": "cadete-fem-a", "sede": "almeria", "nombre": "Cadete Femenino A", "categoria": "Cadete Femenino", "letra": "A" },
+    { "id": "cadete-fem-b", "sede": "almeria", "nombre": "Cadete Femenino B", "categoria": "Cadete Femenino", "letra": "B" },
+    { "id": "cadete-masc", "sede": "almeria", "nombre": "Cadete Masculino", "categoria": "Cadete Masculino", "letra": "" },
+    { "id": "infantil-fem-a", "sede": "valladolid", "nombre": "Infantil Femenino A", "categoria": "Infantil Femenino", "letra": "A" },
+    { "id": "infantil-fem-b", "sede": "valladolid", "nombre": "Infantil Femenino B", "categoria": "Infantil Femenino", "letra": "B" },
+    { "id": "infantil-masc", "sede": "valladolid", "nombre": "Infantil Masculino", "categoria": "Infantil Masculino", "letra": "" },
+    { "id": "master-masc", "sede": "guadalajara", "nombre": "Máster Masculino", "categoria": "Veteranos Masculino", "letra": "" },
+    { "id": "juvenil-masc", "sede": "guadalajara", "nombre": "Juvenil Masculino", "categoria": "Juvenil Masculino", "letra": "" },
+    { "id": "juvenil-fem-a", "sede": "guadalajara", "nombre": "Juvenil Femenino A", "categoria": "Juvenil Femenino", "letra": "A" },
+    { "id": "juvenil-fem-b", "sede": "guadalajara", "nombre": "Juvenil Femenino B", "categoria": "Juvenil Femenino", "letra": "B" },
+    { "id": "juvenil-fem-c", "sede": "guadalajara", "nombre": "Juvenil Femenino C", "categoria": "Juvenil Femenino", "letra": "C" }
+  ]
+}

@@ -6,6 +6,7 @@ import Amistosos from "../components/Amistosos.astro";
 import Calendario from "../components/Calendario.astro";
 import Clasificacion from "../components/Clasificacion.astro";
 import Resultados from "../components/Resultados.astro";
+import CopaEspana from "../components/CopaEspana.astro";
 import { temporada, actualizadoTexto, proximos, grupos } from "../data/competicion";
 import { gruposMunicipales, datosDelTexto } from "../data/municipales";
 import { site } from "../data/site";
@@ -75,6 +76,9 @@ const pieMunicipal = datosMunicipales
           </button>
           <button type="button" class="modo-switch__btn" data-modo-btn="municipal" aria-pressed="false">
             Juegos municipales
+          </button>
+          <button type="button" class="modo-switch__btn" data-modo-btn="copa" aria-pressed="false">
+            Copa de España
           </button>
         </div>
       </div>
@@ -158,12 +162,17 @@ const pieMunicipal = datosMunicipales
         />
       </div>
     </div>
+
+    <div data-modo-panel="copa" hidden>
+      <CopaEspana />
+    </div>
   </main>
   <Footer />
 </Base>
 
 <script>
-  type Modo = "federada" | "municipal";
+  type Modo = "federada" | "municipal" | "copa";
+  const HASH: Record<Modo, string> = { federada: "", municipal: "#municipales", copa: "#copa-espana" };
   type Vista = "calendario" | "resultados" | "clasificacion";
 
   const paneles = Array.from(document.querySelectorAll<HTMLElement>("[data-modo-panel]"));
@@ -195,7 +204,7 @@ const pieMunicipal = datosMunicipales
       b.setAttribute("aria-pressed", String(activo));
     });
     if (actualizarHash) {
-      const url = window.location.pathname + window.location.search + (modo === "municipal" ? "#municipales" : "");
+      const url = window.location.pathname + window.location.search + HASH[modo];
       history.replaceState(null, "", url);
     }
   }
@@ -219,9 +228,10 @@ const pieMunicipal = datosMunicipales
   document.getElementById("hero-ver-calendario")?.addEventListener("click", () => irAlSelector("calendario"));
   document.getElementById("hero-ver-clasificacion")?.addEventListener("click", () => irAlSelector("clasificacion"));
 
-  // Enlace directo: /calendario#municipales abre los Juegos Municipales.
-  if (window.location.hash === "#municipales") {
-    mostrarModo("municipal", false);
+  // Enlace directo: /calendario#municipales o /calendario#copa-espana.
+  const enlazado = (Object.keys(HASH) as Modo[]).find((m) => HASH[m] && HASH[m] === window.location.hash);
+  if (enlazado) {
+    mostrarModo(enlazado, false);
     document.getElementById("modo-picker")?.scrollIntoView({ block: "start" });
   }
 </script>

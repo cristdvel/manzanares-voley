@@ -661,6 +661,10 @@ body:has(.popup-evento[open]){overflow:hidden}
   .popup-evento__acciones{position:static;margin:4px 0 0;padding:0;background:none;box-shadow:none}
 }
 
+/* Popup solo de texto (sin cartel) */
+.popup-evento--texto{width:min(520px,94vw)}
+@media (min-width:760px){.popup-evento--texto .popup-evento__body{padding:34px 34px 30px}}
+
 /* ---------- Preferencias de avisos push por equipo ---------- */
 .push-prefs-modal__box{max-width:400px;max-height:80vh;overflow-y:auto}
 .push-prefs__title{margin:0 0 8px;font-size:18px;color:var(--mzv-titulo)}

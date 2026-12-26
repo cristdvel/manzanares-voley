@@ -1,0 +1,89 @@
+---
+import { copa, copaActualizadaTexto } from "../data/copa";
+import { fechaCorta } from "../data/competicion";
+
+const equipos = copa.sedes.flatMap((s) => s.equipos.map((e) => ({ ...e, sede: s.nombre })));
+const hora = (iso: string | null) => (iso ? iso.slice(11, 16) : "—");
+---
+<div class="section" data-picker>
+  <div class="container">
+    <span class="eyebrow">Copa de España · 27 al 30 de diciembre</span>
+    <h2 class="section-title">Elige tu equipo</h2>
+    <select id="select-copa" class="cat-select" data-tabs="copa" aria-label="Equipos de la Copa de España">
+      {copa.sedes.map((s) => (
+        <optgroup label={s.nombre}>
+          {s.equipos.map((e) => (
+            <option value={e.id}>{e.nombre}</option>
+          ))}
+        </optgroup>
+      ))}
+    </select>
+
+    {equipos.map((e, i) => (
+      <div class={`tab-panel${i === 0 ? " active" : ""}`} data-tabgroup="copa" data-cat={e.id} role="tabpanel">
+        <p class="clasif__division">
+          Sede {e.sede}{e.division ? ` · División ${e.division}` : ""}
+        </p>
+        {e.partidos.length === 0 ? (
+          <p class="match__empty">La Federación todavía no ha publicado los partidos de este equipo.</p>
+        ) : (
+          <ol class="cal-list">
+            {e.partidos.map((p) => (
+              <li class={`cal-item${p.jugado ? " is-done" : ""}`}>
+                <span class="cal-item__j">{hora(p.fechaHora)}</span>
+                <span class="cal-item__fecha">{fechaCorta(p.fechaHora)}</span>
+                <span class="cal-item__match">
+                  <span class={p.esLocal ? "is-mzv" : ""}>{p.local}</span>
+                  <span class="cal-item__vs">{p.jugado || p.enJuego ? `${p.setsLocal}-${p.setsVisitante}` : "·"}</span>
+                  <span class={!p.esLocal ? "is-mzv" : ""}>{p.visitante}</span>
+                </span>
+                {p.enJuego && <span class="cal-item__tag">En juego</span>}
+                {p.aplazado && <span class="cal-item__tag">Aplazado</span>}
+                <span class="cal-item__sede">
+                  {p.parciales && <>{p.parciales} · </>}
+                  {p.fase}
+                  {p.pabellon && <> · 📍 {p.pabellon}{p.pista ? `, pista ${p.pista}` : ""}</>}
+                </span>
+              </li>
+            ))}
+          </ol>
+        )}
+
+        {e.clasificaciones.map((t) => (
+          <>
+            <p class="clasif__division">Clasificación · {t.fase} · {t.grupo}</p>
+            <div class="tabla-wrap">
+              <table class="tabla-clasif">
+                <thead>
+                  <tr>
+                    <th class="c">#</th>
+                    <th>Equipo</th>
+                    <th class="c">Pts</th>
+                    <th class="c">PJ</th>
+                    <th class="c">Sets</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {t.filas.map((f) => (
+                    <tr class={f.esManzanares ? "is-mzv" : ""}>
+                      <td class="c">{f.pos}</td>
+                      <td>{f.equipo}</td>
+                      <td class="c b">{f.pts}</td>
+                      <td class="c">{f.pj}</td>
+                      <td class="c">{f.setsFavor}-{f.setsContra}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </>
+        ))}
+      </div>
+    ))}
+
+    <p class="clasif__foot">
+      Datos de la Real Federación Española de Voleibol · actualizado el {copaActualizadaTexto()} ·
+      <a href="https://esvoley.es/voleibol/competiciones-de-menores/copas-de-espana" target="_blank" rel="noopener">web oficial ↗</a>
+    </p>
+  </div>
+</div>

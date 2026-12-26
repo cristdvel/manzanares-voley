@@ -1,0 +1,40 @@
+name: Actualizar Copa de España
+
+on:
+  schedule:
+    - cron: "*/30 6-23 27-30 12 *" # cada 30 min los días de competición
+    - cron: "0 7 26,31 12 *" # la víspera y el día después
+  workflow_dispatch: {} # ejecución manual
+
+permissions:
+  contents: write
+
+concurrency:
+  group: copa-espana
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Descargar partidos y resultados de la Copa de España
+        run: node scripts/fetch-copa.mjs
+
+      - name: Commit si hay cambios
+        run: |
+          if git diff --quiet -- src/data/copa-espana.json; then
+            echo "Sin cambios en la Copa de España."
+            exit 0
+          fi
+          git config user.name "manzanares-voley-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add src/data/copa-espana.json
+          git commit -m "Actualiza resultados de la Copa de España"
+          git pull --rebase origin main
+          git push
