@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T12:55:50.029Z",
+  "actualizado": "2026-12-27T18:25:15.284Z",
   "sedes": [
     {
       "id": "almeria",
@@ -21,8 +21,8 @@
               "fase": "FASE 1: GRUPOS",
               "grupo": "GRUPO H",
               "aplazado": false,
-              "jugado": false,
-              "enJuego": true,
+              "jugado": true,
+              "enJuego": false,
               "setsLocal": 2,
               "setsVisitante": 0,
               "parciales": "25-15, 25-21"
@@ -71,37 +71,37 @@
                   "pos": 1,
                   "equipo": "Manzanares Voley A",
                   "esManzanares": true,
-                  "pts": 0,
-                  "pj": 0,
-                  "setsFavor": 0,
+                  "pts": 2,
+                  "pj": 1,
+                  "setsFavor": 2,
                   "setsContra": 0
                 },
                 {
                   "pos": 2,
-                  "equipo": "E.S. Las Arenas Al-Bayyana",
+                  "equipo": "DSV Sant Cugat U",
                   "esManzanares": false,
-                  "pts": 0,
-                  "pj": 0,
-                  "setsFavor": 0,
+                  "pts": 2,
+                  "pj": 1,
+                  "setsFavor": 2,
                   "setsContra": 0
                 },
                 {
                   "pos": 3,
-                  "equipo": "DSV Sant Cugat U",
+                  "equipo": "E.S. Las Arenas Al-Bayyana",
                   "esManzanares": false,
-                  "pts": 0,
-                  "pj": 0,
+                  "pts": 1,
+                  "pj": 1,
                   "setsFavor": 0,
-                  "setsContra": 0
+                  "setsContra": 2
                 },
                 {
                   "pos": 4,
                   "equipo": "L,Illa Grau Azul",
                   "esManzanares": false,
-                  "pts": 0,
-                  "pj": 0,
+                  "pts": 1,
+                  "pj": 1,
                   "setsFavor": 0,
-                  "setsContra": 0
+                  "setsContra": 2
                 }
               ]
             }
@@ -140,11 +140,11 @@
               "fase": "FASE DE GRUPOS",
               "grupo": "GRUPO C",
               "aplazado": false,
-              "jugado": false,
+              "jugado": true,
               "enJuego": false,
               "setsLocal": 0,
-              "setsVisitante": 0,
-              "parciales": ""
+              "setsVisitante": 2,
+              "parciales": "18-25, 23-25"
             },
             {
               "id": 8125,
@@ -171,39 +171,39 @@
               "filas": [
                 {
                   "pos": 1,
-                  "equipo": "Manzanares Voley B",
-                  "esManzanares": true,
-                  "pts": 2,
-                  "pj": 1,
-                  "setsFavor": 2,
+                  "equipo": "CV Alcañiz Cadete B",
+                  "esManzanares": false,
+                  "pts": 4,
+                  "pj": 2,
+                  "setsFavor": 4,
                   "setsContra": 0
                 },
                 {
                   "pos": 2,
-                  "equipo": "Inv. Mario Al-Bayyana",
-                  "esManzanares": false,
-                  "pts": 1,
-                  "pj": 1,
-                  "setsFavor": 0,
+                  "equipo": "Manzanares Voley B",
+                  "esManzanares": true,
+                  "pts": 3,
+                  "pj": 2,
+                  "setsFavor": 2,
                   "setsContra": 2
                 },
                 {
                   "pos": 3,
-                  "equipo": "CV Alcañiz Cadete B",
+                  "equipo": "Inv. Mario Al-Bayyana",
                   "esManzanares": false,
-                  "pts": 0,
-                  "pj": 0,
-                  "setsFavor": 0,
-                  "setsContra": 0
+                  "pts": 3,
+                  "pj": 2,
+                  "setsFavor": 2,
+                  "setsContra": 3
                 },
                 {
                   "pos": 4,
                   "equipo": "CV Barberà Cadet C Femení",
                   "esManzanares": false,
-                  "pts": 0,
-                  "pj": 0,
-                  "setsFavor": 0,
-                  "setsContra": 0
+                  "pts": 2,
+                  "pj": 2,
+                  "setsFavor": 1,
+                  "setsContra": 4
                 }
               ]
             }
@@ -242,11 +242,11 @@
               "fase": "FASE DE GRUPOS",
               "grupo": "GRUPO B",
               "aplazado": false,
-              "jugado": false,
+              "jugado": true,
               "enJuego": false,
               "setsLocal": 0,
-              "setsVisitante": 0,
-              "parciales": ""
+              "setsVisitante": 2,
+              "parciales": "16-25, 20-25"
             },
             {
               "id": 6302,
@@ -273,39 +273,39 @@
               "filas": [
                 {
                   "pos": 1,
-                  "equipo": "AD Eliocroca",
+                  "equipo": "Fcbarcelona",
                   "esManzanares": false,
-                  "pts": 2,
-                  "pj": 1,
-                  "setsFavor": 2,
+                  "pts": 4,
+                  "pj": 2,
+                  "setsFavor": 4,
                   "setsContra": 0
                 },
                 {
                   "pos": 2,
-                  "equipo": "Fcbarcelona",
+                  "equipo": "AD Eliocroca",
                   "esManzanares": false,
-                  "pts": 2,
-                  "pj": 1,
-                  "setsFavor": 2,
+                  "pts": 4,
+                  "pj": 2,
+                  "setsFavor": 4,
                   "setsContra": 0
                 },
                 {
                   "pos": 3,
                   "equipo": "Manzanares Voley",
                   "esManzanares": true,
-                  "pts": 1,
-                  "pj": 1,
+                  "pts": 2,
+                  "pj": 2,
                   "setsFavor": 0,
-                  "setsContra": 2
+                  "setsContra": 4
                 },
                 {
                   "pos": 4,
                   "equipo": "Conqueridor Valencia B",
                   "esManzanares": false,
-                  "pts": 1,
-                  "pj": 1,
+                  "pts": 2,
+                  "pj": 2,
                   "setsFavor": 0,
-                  "setsContra": 2
+                  "setsContra": 4
                 }
               ]
             }
@@ -350,11 +350,11 @@
               "fase": "FASE DE GRUPOS",
               "grupo": "GRUPO B",
               "aplazado": false,
-              "jugado": false,
+              "jugado": true,
               "enJuego": false,
               "setsLocal": 0,
-              "setsVisitante": 0,
-              "parciales": ""
+              "setsVisitante": 2,
+              "parciales": "17-25, 13-25"
             },
             {
               "id": 5736,
@@ -383,37 +383,37 @@
                   "pos": 1,
                   "equipo": "Infantil Femenino Cnterrassa",
                   "esManzanares": false,
-                  "pts": 2,
-                  "pj": 1,
-                  "setsFavor": 2,
+                  "pts": 4,
+                  "pj": 2,
+                  "setsFavor": 4,
                   "setsContra": 0
                 },
                 {
                   "pos": 2,
-                  "equipo": "Nobe Energia Voleibol Ancares",
+                  "equipo": "Villanas Pink",
                   "esManzanares": false,
-                  "pts": 1,
-                  "pj": 1,
-                  "setsFavor": 0,
-                  "setsContra": 2
+                  "pts": 2,
+                  "pj": 2,
+                  "setsFavor": 4,
+                  "setsContra": 1
                 },
                 {
                   "pos": 3,
-                  "equipo": "Villanas Pink",
+                  "equipo": "Nobe Energia Voleibol Ancares",
                   "esManzanares": false,
-                  "pts": 0,
-                  "pj": 1,
-                  "setsFavor": 2,
-                  "setsContra": 1
+                  "pts": 2,
+                  "pj": 2,
+                  "setsFavor": 0,
+                  "setsContra": 4
                 },
                 {
                   "pos": 4,
                   "equipo": "Manzanares Voley A",
                   "esManzanares": true,
-                  "pts": 0,
-                  "pj": 1,
+                  "pts": 1,
+                  "pj": 2,
                   "setsFavor": 1,
-                  "setsContra": 2
+                  "setsContra": 4
                 }
               ]
             }
@@ -452,11 +452,11 @@
               "fase": "FASE DE GRUPOS",
               "grupo": "GRUPO D",
               "aplazado": false,
-              "jugado": false,
+              "jugado": true,
               "enJuego": false,
               "setsLocal": 0,
-              "setsVisitante": 0,
-              "parciales": ""
+              "setsVisitante": 2,
+              "parciales": "20-25, 9-25"
             },
             {
               "id": 5844,
@@ -483,6 +483,15 @@
               "filas": [
                 {
                   "pos": 1,
+                  "equipo": "CEV L'Hospitalet",
+                  "esManzanares": false,
+                  "pts": 3,
+                  "pj": 2,
+                  "setsFavor": 2,
+                  "setsContra": 2
+                },
+                {
+                  "pos": 2,
                   "equipo": "Las Flores Real Alcázar",
                   "esManzanares": false,
                   "pts": 2,
@@ -491,31 +500,22 @@
                   "setsContra": 0
                 },
                 {
-                  "pos": 2,
-                  "equipo": "Manzanares Voley B",
-                  "esManzanares": true,
-                  "pts": 1,
-                  "pj": 1,
-                  "setsFavor": 0,
-                  "setsContra": 2
-                },
-                {
                   "pos": 3,
-                  "equipo": "CEV L'Hospitalet",
+                  "equipo": "SD Ayto Lucena del Pto",
                   "esManzanares": false,
-                  "pts": 0,
-                  "pj": 0,
-                  "setsFavor": 0,
+                  "pts": 2,
+                  "pj": 1,
+                  "setsFavor": 2,
                   "setsContra": 0
                 },
                 {
                   "pos": 4,
-                  "equipo": "SD Ayto Lucena del Pto",
-                  "esManzanares": false,
-                  "pts": 0,
-                  "pj": 0,
+                  "equipo": "Manzanares Voley B",
+                  "esManzanares": true,
+                  "pts": 2,
+                  "pj": 2,
                   "setsFavor": 0,
-                  "setsContra": 0
+                  "setsContra": 4
                 }
               ]
             }
@@ -537,11 +537,11 @@
               "fase": "FASE DE GRUPOS",
               "grupo": "GRUPO B",
               "aplazado": false,
-              "jugado": false,
-              "enJuego": true,
+              "jugado": true,
+              "enJuego": false,
               "setsLocal": 0,
-              "setsVisitante": 0,
-              "parciales": "13-13"
+              "setsVisitante": 2,
+              "parciales": "23-25, 15-25"
             },
             {
               "id": 6266,
@@ -553,6 +553,57 @@
               "pista": "1",
               "fase": "FASE DE GRUPOS",
               "grupo": "GRUPO B",
+              "aplazado": false,
+              "jugado": true,
+              "enJuego": false,
+              "setsLocal": 2,
+              "setsVisitante": 0,
+              "parciales": "25-15, 25-19"
+            },
+            {
+              "id": 8267,
+              "fechaHora": "2026-12-28T13:00:00.000Z",
+              "local": "Manzanares Voley",
+              "visitante": "Fase de Grupos - Grupo Grupo C - 3",
+              "esLocal": true,
+              "pabellon": "Polideportivo Barrio de Las Delicias",
+              "pista": "2",
+              "fase": "PUESTOS 9-12",
+              "grupo": "GRUPO 3",
+              "aplazado": false,
+              "jugado": false,
+              "enJuego": false,
+              "setsLocal": 0,
+              "setsVisitante": 0,
+              "parciales": ""
+            },
+            {
+              "id": 8268,
+              "fechaHora": "2026-12-29T13:00:00.000Z",
+              "local": "Vp Madrid Amarillo A C.E.",
+              "visitante": "Manzanares Voley",
+              "esLocal": false,
+              "pabellon": "La Victoria",
+              "pista": "1",
+              "fase": "PUESTOS 9-12",
+              "grupo": "GRUPO 3",
+              "aplazado": false,
+              "jugado": false,
+              "enJuego": false,
+              "setsLocal": 0,
+              "setsVisitante": 0,
+              "parciales": ""
+            },
+            {
+              "id": 8271,
+              "fechaHora": "2026-12-29T17:30:00.000Z",
+              "local": "Manzanares Voley",
+              "visitante": "Fase de Grupos - Grupo Grupo D - 3",
+              "esLocal": true,
+              "pabellon": "La Victoria",
+              "pista": "2",
+              "fase": "PUESTOS 9-12",
+              "grupo": "GRUPO 3",
               "aplazado": false,
               "jugado": false,
               "enJuego": false,
@@ -603,10 +654,10 @@
               "grupo": "GRUPO A",
               "aplazado": false,
               "jugado": false,
-              "enJuego": false,
+              "enJuego": true,
               "setsLocal": 0,
               "setsVisitante": 0,
-              "parciales": ""
+              "parciales": "1-0"
             },
             {
               "id": 4517,
@@ -635,28 +686,28 @@
                   "pos": 1,
                   "equipo": "Master Volley Spain",
                   "esManzanares": false,
-                  "pts": 2,
-                  "pj": 1,
-                  "setsFavor": 2,
-                  "setsContra": 0
+                  "pts": 6,
+                  "pj": 3,
+                  "setsFavor": 6,
+                  "setsContra": 1
                 },
                 {
                   "pos": 2,
                   "equipo": "CV Andorra Veteranos",
                   "esManzanares": false,
-                  "pts": 2,
-                  "pj": 1,
-                  "setsFavor": 2,
-                  "setsContra": 0
+                  "pts": 3,
+                  "pj": 2,
+                  "setsFavor": 3,
+                  "setsContra": 2
                 },
                 {
                   "pos": 3,
                   "equipo": "España Master UAM",
                   "esManzanares": false,
-                  "pts": 1,
-                  "pj": 1,
+                  "pts": 2,
+                  "pj": 2,
                   "setsFavor": 0,
-                  "setsContra": 2
+                  "setsContra": 4
                 },
                 {
                   "pos": 4,
@@ -704,11 +755,11 @@
               "fase": "FASE DE GRUPOS",
               "grupo": "GRUPO A",
               "aplazado": false,
-              "jugado": false,
+              "jugado": true,
               "enJuego": false,
-              "setsLocal": 0,
-              "setsVisitante": 0,
-              "parciales": ""
+              "setsLocal": 1,
+              "setsVisitante": 2,
+              "parciales": "26-24, 19-25, 6-15"
             },
             {
               "id": 7713,
@@ -752,48 +803,48 @@
               "filas": [
                 {
                   "pos": 1,
-                  "equipo": "Coslada Voley",
+                  "equipo": "AD Perales",
                   "esManzanares": false,
-                  "pts": 2,
-                  "pj": 1,
-                  "setsFavor": 2,
-                  "setsContra": 0
+                  "pts": 6,
+                  "pj": 3,
+                  "setsFavor": 6,
+                  "setsContra": 1
                 },
                 {
                   "pos": 2,
-                  "equipo": "AD Perales",
+                  "equipo": "Coslada Voley",
                   "esManzanares": false,
-                  "pts": 2,
-                  "pj": 1,
-                  "setsFavor": 2,
-                  "setsContra": 0
+                  "pts": 4,
+                  "pj": 2,
+                  "setsFavor": 4,
+                  "setsContra": 1
                 },
                 {
                   "pos": 3,
                   "equipo": "Juvenil Masculino Cnterrassa",
                   "esManzanares": false,
-                  "pts": 2,
-                  "pj": 1,
-                  "setsFavor": 2,
-                  "setsContra": 0
+                  "pts": 3,
+                  "pj": 2,
+                  "setsFavor": 3,
+                  "setsContra": 2
                 },
                 {
                   "pos": 4,
                   "equipo": "RGC Covadonga Copa",
                   "esManzanares": false,
-                  "pts": 2,
-                  "pj": 2,
+                  "pts": 3,
+                  "pj": 3,
                   "setsFavor": 0,
-                  "setsContra": 4
+                  "setsContra": 6
                 },
                 {
                   "pos": 5,
                   "equipo": "Manzanares Voley",
                   "esManzanares": true,
-                  "pts": 1,
-                  "pj": 1,
-                  "setsFavor": 0,
-                  "setsContra": 2
+                  "pts": 2,
+                  "pj": 2,
+                  "setsFavor": 1,
+                  "setsContra": 4
                 }
               ]
             }
@@ -815,11 +866,11 @@
               "fase": "FASE 1: GRUPOS",
               "grupo": "GRUPO G",
               "aplazado": false,
-              "jugado": false,
+              "jugado": true,
               "enJuego": false,
-              "setsLocal": 0,
-              "setsVisitante": 0,
-              "parciales": ""
+              "setsLocal": 1,
+              "setsVisitante": 2,
+              "parciales": "25-17, 23-25, 13-15"
             },
             {
               "id": 6785,
@@ -863,39 +914,39 @@
               "filas": [
                 {
                   "pos": 1,
-                  "equipo": "RGC Covadonga A",
+                  "equipo": "CV Leganés B",
                   "esManzanares": false,
-                  "pts": 0,
-                  "pj": 0,
-                  "setsFavor": 0,
+                  "pts": 2,
+                  "pj": 1,
+                  "setsFavor": 2,
                   "setsContra": 0
                 },
                 {
                   "pos": 2,
-                  "equipo": "Cecell Juvenil Groc",
-                  "esManzanares": false,
-                  "pts": 0,
-                  "pj": 0,
-                  "setsFavor": 0,
-                  "setsContra": 0
+                  "equipo": "Manzanares Voley A",
+                  "esManzanares": true,
+                  "pts": 2,
+                  "pj": 1,
+                  "setsFavor": 2,
+                  "setsContra": 1
                 },
                 {
                   "pos": 3,
-                  "equipo": "CV Leganés B",
+                  "equipo": "RGC Covadonga A",
                   "esManzanares": false,
-                  "pts": 0,
-                  "pj": 0,
-                  "setsFavor": 0,
-                  "setsContra": 0
+                  "pts": 1,
+                  "pj": 1,
+                  "setsFavor": 1,
+                  "setsContra": 2
                 },
                 {
                   "pos": 4,
-                  "equipo": "Manzanares Voley A",
-                  "esManzanares": true,
-                  "pts": 0,
-                  "pj": 0,
+                  "equipo": "Cecell Juvenil Groc",
+                  "esManzanares": false,
+                  "pts": 1,
+                  "pj": 1,
                   "setsFavor": 0,
-                  "setsContra": 0
+                  "setsContra": 2
                 }
               ]
             }
@@ -934,11 +985,11 @@
               "fase": "FASE 1: GRUPOS",
               "grupo": "GRUPO B",
               "aplazado": false,
-              "jugado": false,
+              "jugado": true,
               "enJuego": false,
-              "setsLocal": 0,
-              "setsVisitante": 0,
-              "parciales": ""
+              "setsLocal": 1,
+              "setsVisitante": 2,
+              "parciales": "16-25, 25-17, 15-17"
             },
             {
               "id": 7114,
@@ -967,37 +1018,37 @@
                   "pos": 1,
                   "equipo": "CV Almodóvar del Río Cañete Medica House",
                   "esManzanares": false,
-                  "pts": 2,
-                  "pj": 1,
-                  "setsFavor": 2,
-                  "setsContra": 0
+                  "pts": 4,
+                  "pj": 2,
+                  "setsFavor": 4,
+                  "setsContra": 1
                 },
                 {
                   "pos": 2,
                   "equipo": "C.D. Inicia",
                   "esManzanares": false,
-                  "pts": 2,
-                  "pj": 1,
-                  "setsFavor": 2,
-                  "setsContra": 0
+                  "pts": 3,
+                  "pj": 2,
+                  "setsFavor": 3,
+                  "setsContra": 2
                 },
                 {
                   "pos": 3,
-                  "equipo": "Manzanares Voley B",
-                  "esManzanares": true,
-                  "pts": 1,
-                  "pj": 1,
-                  "setsFavor": 0,
-                  "setsContra": 2
+                  "equipo": "Kevanes Voleibol Ancares UVa B",
+                  "esManzanares": false,
+                  "pts": 3,
+                  "pj": 2,
+                  "setsFavor": 2,
+                  "setsContra": 3
                 },
                 {
                   "pos": 4,
-                  "equipo": "Kevanes Voleibol Ancares UVa B",
-                  "esManzanares": false,
-                  "pts": 1,
-                  "pj": 1,
-                  "setsFavor": 0,
-                  "setsContra": 2
+                  "equipo": "Manzanares Voley B",
+                  "esManzanares": true,
+                  "pts": 2,
+                  "pj": 2,
+                  "setsFavor": 1,
+                  "setsContra": 4
                 }
               ]
             }
@@ -1019,11 +1070,11 @@
               "fase": "FASE 1: GRUPOS",
               "grupo": "GRUPO D",
               "aplazado": false,
-              "jugado": false,
+              "jugado": true,
               "enJuego": false,
-              "setsLocal": 0,
-              "setsVisitante": 0,
-              "parciales": ""
+              "setsLocal": 1,
+              "setsVisitante": 2,
+              "parciales": "25-17, 20-25, 14-16"
             },
             {
               "id": 6719,
@@ -1067,6 +1118,15 @@
               "filas": [
                 {
                   "pos": 1,
+                  "equipo": "AD Perales Juvenil Femenino Blanco",
+                  "esManzanares": false,
+                  "pts": 3,
+                  "pj": 2,
+                  "setsFavor": 3,
+                  "setsContra": 2
+                },
+                {
+                  "pos": 2,
                   "equipo": "Intervoley Morado",
                   "esManzanares": false,
                   "pts": 2,
@@ -1075,31 +1135,22 @@
                   "setsContra": 0
                 },
                 {
-                  "pos": 2,
-                  "equipo": "RGC Covadonga E",
-                  "esManzanares": false,
-                  "pts": 1,
-                  "pj": 1,
-                  "setsFavor": 0,
-                  "setsContra": 2
-                },
-                {
                   "pos": 3,
-                  "equipo": "AD Perales Juvenil Femenino Blanco",
-                  "esManzanares": false,
-                  "pts": 0,
-                  "pj": 0,
-                  "setsFavor": 0,
-                  "setsContra": 0
+                  "equipo": "Manzanares Voley C",
+                  "esManzanares": true,
+                  "pts": 2,
+                  "pj": 1,
+                  "setsFavor": 2,
+                  "setsContra": 1
                 },
                 {
                   "pos": 4,
-                  "equipo": "Manzanares Voley C",
-                  "esManzanares": true,
-                  "pts": 0,
-                  "pj": 0,
+                  "equipo": "RGC Covadonga E",
+                  "esManzanares": false,
+                  "pts": 2,
+                  "pj": 2,
                   "setsFavor": 0,
-                  "setsContra": 0
+                  "setsContra": 4
                 }
               ]
             }
