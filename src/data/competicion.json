@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T05:03:15.507Z",
+  "actualizado": "2026-12-28T18:40:05.096Z",
   "temporada": "2026/2027",
   "grupos": [
     {
@@ -3108,10 +3108,10 @@
             {
               "id": 59925,
               "jornada": 11,
-              "fechaHora": "2027-01-10T00:00:00.000Z",
+              "fechaHora": "2027-01-10T10:00:00.000Z",
               "local": "Coslada Voley A",
               "visitante": "Sad Recuerdo A",
-              "pabellon": null,
+              "pabellon": "El Olivo, Polideportivo Municipal",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -5207,6 +5207,20 @@
               "aplazado": false
             },
             {
+              "id": 73324,
+              "jornada": 11,
+              "fechaHora": "2027-01-09T10:30:00.000Z",
+              "local": "Salesianos San Miguel",
+              "visitante": "Manzanares Voley B",
+              "pabellon": "San Miguel, Colegio Salesianos",
+              "esManzanares": true,
+              "esLocal": false,
+              "aplazado": false,
+              "direccion": "CABELLO LAPIEDRA, 4",
+              "mapa": "https://www.google.com/maps/search/?api=1&query=SAN MIGUEL, COLEGIO SALESIANOS CABELLO LAPIEDRA, 4, MADRID",
+              "jugado": false
+            },
+            {
               "id": 73326,
               "jornada": 11,
               "fechaHora": "2027-01-09T16:00:00.000Z",
@@ -5227,18 +5241,6 @@
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
-            },
-            {
-              "id": 73324,
-              "jornada": 11,
-              "fechaHora": "2027-01-10T00:00:00.000Z",
-              "local": "Salesianos San Miguel",
-              "visitante": "Manzanares Voley B",
-              "pabellon": null,
-              "esManzanares": true,
-              "esLocal": false,
-              "aplazado": false,
-              "jugado": false
             },
             {
               "id": 73327,
@@ -6244,13 +6246,15 @@
         {
           "id": 73324,
           "jornada": 11,
-          "fechaHora": "2027-01-10T00:00:00.000Z",
+          "fechaHora": "2027-01-09T10:30:00.000Z",
           "local": "Salesianos San Miguel",
           "visitante": "Manzanares Voley B",
-          "pabellon": null,
+          "pabellon": "San Miguel, Colegio Salesianos",
           "esManzanares": true,
           "esLocal": false,
           "aplazado": false,
+          "direccion": "CABELLO LAPIEDRA, 4",
+          "mapa": "https://www.google.com/maps/search/?api=1&query=SAN MIGUEL, COLEGIO SALESIANOS CABELLO LAPIEDRA, 4, MADRID",
           "jugado": false
         },
         {
@@ -7340,6 +7344,20 @@
           "fecha": "2027-01-10T00:00:00.000Z",
           "partidos": [
             {
+              "id": 59650,
+              "jornada": 11,
+              "fechaHora": "2027-01-09T10:00:00.000Z",
+              "local": "Cuv Alcorcón A",
+              "visitante": "Manzanares Voley A",
+              "pabellon": "Polideportivo Los Cantos",
+              "esManzanares": true,
+              "esLocal": false,
+              "aplazado": false,
+              "direccion": "CALLE LOS CANTOS, 28",
+              "mapa": "https://www.google.com/maps/search/?api=1&query=POLIDEPORTIVO LOS CANTOS CALLE LOS CANTOS, 28, ALCORCÓN",
+              "jugado": false
+            },
+            {
               "id": 59649,
               "jornada": 11,
               "fechaHora": "2027-01-10T00:00:00.000Z",
@@ -7349,18 +7367,6 @@
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
-            },
-            {
-              "id": 59650,
-              "jornada": 11,
-              "fechaHora": "2027-01-10T00:00:00.000Z",
-              "local": "Cuv Alcorcón A",
-              "visitante": "Manzanares Voley A",
-              "pabellon": null,
-              "esManzanares": true,
-              "esLocal": false,
-              "aplazado": false,
-              "jugado": false
             },
             {
               "id": 59651,
@@ -7398,10 +7404,10 @@
             {
               "id": 59654,
               "jornada": 11,
-              "fechaHora": "2027-01-10T00:00:00.000Z",
+              "fechaHora": "2027-01-10T18:00:00.000Z",
               "local": "Cvleganes.com A",
               "visitante": "Club Voleibol Móstoles",
-              "pabellon": null,
+              "pabellon": "Europa, Pabellon",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -8386,13 +8392,15 @@
         {
           "id": 59650,
           "jornada": 11,
-          "fechaHora": "2027-01-10T00:00:00.000Z",
+          "fechaHora": "2027-01-09T10:00:00.000Z",
           "local": "Cuv Alcorcón A",
           "visitante": "Manzanares Voley A",
-          "pabellon": null,
+          "pabellon": "Polideportivo Los Cantos",
           "esManzanares": true,
           "esLocal": false,
           "aplazado": false,
+          "direccion": "CALLE LOS CANTOS, 28",
+          "mapa": "https://www.google.com/maps/search/?api=1&query=POLIDEPORTIVO LOS CANTOS CALLE LOS CANTOS, 28, ALCORCÓN",
           "jugado": false
         },
         {
@@ -11620,22 +11628,22 @@
           "fecha": "2027-01-10T00:00:00.000Z",
           "partidos": [
             {
-              "id": 67210,
+              "id": 67211,
               "jornada": 11,
-              "fechaHora": "2027-01-10T00:00:00.000Z",
-              "local": "Gsd Las Suertes",
-              "visitante": "Las Nieves A",
-              "pabellon": null,
+              "fechaHora": "2027-01-09T14:00:00.000Z",
+              "local": "C.d.v. Vallecas Cadete Femenino",
+              "visitante": "Nuestra Señora Del Pilar Cadete Femenino",
+              "pabellon": "Virgen Del Cerro, Colegio",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
             },
             {
-              "id": 67211,
+              "id": 67210,
               "jornada": 11,
               "fechaHora": "2027-01-10T00:00:00.000Z",
-              "local": "C.d.v. Vallecas Cadete Femenino",
-              "visitante": "Nuestra Señora Del Pilar Cadete Femenino",
+              "local": "Gsd Las Suertes",
+              "visitante": "Las Nieves A",
               "pabellon": null,
               "esManzanares": false,
               "esLocal": false,
@@ -13753,6 +13761,17 @@
               "aplazado": false
             },
             {
+              "id": 72198,
+              "jornada": 11,
+              "fechaHora": "2027-01-09T16:00:00.000Z",
+              "local": "CV Getafe Verde",
+              "visitante": "Cde Parla Voley Folder D Cadete Femenino",
+              "pabellon": "Ignacio Pinedo, Pabellon",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
               "id": 72194,
               "jornada": 11,
               "fechaHora": "2027-01-10T00:00:00.000Z",
@@ -13780,17 +13799,6 @@
               "fechaHora": "2027-01-10T00:00:00.000Z",
               "local": "Cde Parla Voley Maxcolchon E Cadete Femenino",
               "visitante": "CV Aranjuez",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
-              "id": 72198,
-              "jornada": 11,
-              "fechaHora": "2027-01-10T00:00:00.000Z",
-              "local": "CV Getafe Verde",
-              "visitante": "Cde Parla Voley Folder D Cadete Femenino",
               "pabellon": null,
               "esManzanares": false,
               "esLocal": false,
@@ -15878,6 +15886,20 @@
               "aplazado": false
             },
             {
+              "id": 63022,
+              "jornada": 11,
+              "fechaHora": "2027-01-09T12:30:00.000Z",
+              "local": "Cuv Alcorcón B",
+              "visitante": "Manzanares Voley A",
+              "pabellon": "Polideportivo Los Cantos",
+              "esManzanares": true,
+              "esLocal": false,
+              "aplazado": false,
+              "direccion": "CALLE LOS CANTOS, 28",
+              "mapa": "https://www.google.com/maps/search/?api=1&query=POLIDEPORTIVO LOS CANTOS CALLE LOS CANTOS, 28, ALCORCÓN",
+              "jugado": false
+            },
+            {
               "id": 63025,
               "jornada": 11,
               "fechaHora": "2027-01-09T14:00:00.000Z",
@@ -15920,18 +15942,6 @@
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
-            },
-            {
-              "id": 63022,
-              "jornada": 11,
-              "fechaHora": "2027-01-10T00:00:00.000Z",
-              "local": "Cuv Alcorcón B",
-              "visitante": "Manzanares Voley A",
-              "pabellon": null,
-              "esManzanares": true,
-              "esLocal": false,
-              "aplazado": false,
-              "jugado": false
             }
           ]
         },
@@ -16910,13 +16920,15 @@
         {
           "id": 63022,
           "jornada": 11,
-          "fechaHora": "2027-01-10T00:00:00.000Z",
+          "fechaHora": "2027-01-09T12:30:00.000Z",
           "local": "Cuv Alcorcón B",
           "visitante": "Manzanares Voley A",
-          "pabellon": null,
+          "pabellon": "Polideportivo Los Cantos",
           "esManzanares": true,
           "esLocal": false,
           "aplazado": false,
+          "direccion": "CALLE LOS CANTOS, 28",
+          "mapa": "https://www.google.com/maps/search/?api=1&query=POLIDEPORTIVO LOS CANTOS CALLE LOS CANTOS, 28, ALCORCÓN",
           "jugado": false
         },
         {
@@ -19718,6 +19730,17 @@
           "fecha": "2027-01-10T00:00:00.000Z",
           "partidos": [
             {
+              "id": 56816,
+              "jornada": 13,
+              "fechaHora": "2027-01-09T16:00:00.000Z",
+              "local": "Cvleganes.com A",
+              "visitante": "CV Bulldogs A",
+              "pabellon": "Europa, Pabellon",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
               "id": 56812,
               "jornada": 13,
               "fechaHora": "2027-01-10T00:00:00.000Z",
@@ -19757,17 +19780,6 @@
               "fechaHora": "2027-01-10T00:00:00.000Z",
               "local": "Baumit CV Collado Villalba",
               "visitante": "Club Voleibol Móstoles A",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
-              "id": 56816,
-              "jornada": 13,
-              "fechaHora": "2027-01-10T00:00:00.000Z",
-              "local": "Cvleganes.com A",
-              "visitante": "CV Bulldogs A",
               "pabellon": null,
               "esManzanares": false,
               "esLocal": false,
@@ -21722,6 +21734,17 @@
           "fecha": "2027-01-10T00:00:00.000Z",
           "partidos": [
             {
+              "id": 60946,
+              "jornada": 11,
+              "fechaHora": "2027-01-09T18:00:00.000Z",
+              "local": "Cde Parla Voley Folder",
+              "visitante": "Arganvoley",
+              "pabellon": "Miguel Hernandez, Ceip",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
               "id": 60941,
               "jornada": 11,
               "fechaHora": "2027-01-10T00:00:00.000Z",
@@ -21772,17 +21795,6 @@
               "fechaHora": "2027-01-10T00:00:00.000Z",
               "local": "B. M. 2 Ciudad Getafe",
               "visitante": "Cuv Alcorcón Blanco",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
-              "id": 60946,
-              "jornada": 11,
-              "fechaHora": "2027-01-10T00:00:00.000Z",
-              "local": "Cde Parla Voley Folder",
-              "visitante": "Arganvoley",
               "pabellon": null,
               "esManzanares": false,
               "esLocal": false,
@@ -25410,17 +25422,6 @@
               "aplazado": false
             },
             {
-              "id": 62654,
-              "jornada": 11,
-              "fechaHora": "2027-01-10T00:00:00.000Z",
-              "local": "CV Getafe Azul",
-              "visitante": "A.D.perales",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
               "id": 62655,
               "jornada": 11,
               "fechaHora": "2027-01-10T00:00:00.000Z",
@@ -25442,6 +25443,17 @@
               "esLocal": false,
               "aplazado": false,
               "jugado": false
+            },
+            {
+              "id": 62654,
+              "jornada": 11,
+              "fechaHora": "2027-01-10T13:00:00.000Z",
+              "local": "CV Getafe Azul",
+              "visitante": "A.D.perales",
+              "pabellon": "Ignacio Pinedo, Pabellon",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
             }
           ]
         },
@@ -27594,6 +27606,17 @@
           "fecha": "2027-01-10T00:00:00.000Z",
           "partidos": [
             {
+              "id": 57350,
+              "jornada": 12,
+              "fechaHora": "2027-01-09T19:30:00.000Z",
+              "local": "Cde Parla Voley Ortopedia A",
+              "visitante": "V-Valley CValcalá G1",
+              "pabellon": "Miguel Hernandez, Ceip",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
               "id": 57348,
               "jornada": 12,
               "fechaHora": "2027-01-10T00:00:00.000Z",
@@ -27617,33 +27640,11 @@
               "aplazado": false
             },
             {
-              "id": 57350,
-              "jornada": 12,
-              "fechaHora": "2027-01-10T00:00:00.000Z",
-              "local": "Cde Parla Voley Ortopedia A",
-              "visitante": "V-Valley CValcalá G1",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
               "id": 57351,
               "jornada": 12,
               "fechaHora": "2027-01-10T00:00:00.000Z",
               "local": "CV Nueva Castilla",
               "visitante": "Cvleganes.com",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
-              "id": 57352,
-              "jornada": 12,
-              "fechaHora": "2027-01-10T00:00:00.000Z",
-              "local": "Cuv Alcorcón Azul",
-              "visitante": "CV Las Rozas A",
               "pabellon": null,
               "esManzanares": false,
               "esLocal": false,
@@ -27656,6 +27657,17 @@
               "local": "Ucam Torrejón",
               "visitante": "CV Collado Villalba",
               "pabellon": null,
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
+              "id": 57352,
+              "jornada": 12,
+              "fechaHora": "2027-01-10T10:00:00.000Z",
+              "local": "Cuv Alcorcón Azul",
+              "visitante": "CV Las Rozas A",
+              "pabellon": "Polideportivo Los Cantos",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -32511,28 +32523,6 @@
               "aplazado": false
             },
             {
-              "id": 58138,
-              "jornada": 11,
-              "fechaHora": "2027-01-10T00:00:00.000Z",
-              "local": "Cde Parla Voley Ortopedia",
-              "visitante": "CV Sanse A",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
-              "id": 58139,
-              "jornada": 11,
-              "fechaHora": "2027-01-10T00:00:00.000Z",
-              "local": "Salesianos San Miguel B",
-              "visitante": "Abv Boadilla B",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
               "id": 58140,
               "jornada": 11,
               "fechaHora": "2027-01-10T00:00:00.000Z",
@@ -32543,6 +32533,28 @@
               "esLocal": true,
               "aplazado": false,
               "jugado": false
+            },
+            {
+              "id": 58139,
+              "jornada": 11,
+              "fechaHora": "2027-01-10T11:30:00.000Z",
+              "local": "Salesianos San Miguel B",
+              "visitante": "Abv Boadilla B",
+              "pabellon": "San Miguel, Colegio Salesianos",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
+              "id": 58138,
+              "jornada": 11,
+              "fechaHora": "2027-01-10T13:00:00.000Z",
+              "local": "Cde Parla Voley Ortopedia",
+              "visitante": "CV Sanse A",
+              "pabellon": "Miguel Hernandez, Ceip",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
             }
           ]
         },
@@ -35207,6 +35219,36 @@
   ],
   "proximos": [
     {
+      "id": 59650,
+      "jornada": 11,
+      "fechaHora": "2027-01-09T10:00:00.000Z",
+      "local": "Cuv Alcorcón A",
+      "visitante": "Manzanares Voley A",
+      "pabellon": "Polideportivo Los Cantos",
+      "esManzanares": true,
+      "esLocal": false,
+      "aplazado": false,
+      "direccion": "CALLE LOS CANTOS, 28",
+      "mapa": "https://www.google.com/maps/search/?api=1&query=POLIDEPORTIVO LOS CANTOS CALLE LOS CANTOS, 28, ALCORCÓN",
+      "jugado": false,
+      "categoria": "Infantil Masculino"
+    },
+    {
+      "id": 73324,
+      "jornada": 11,
+      "fechaHora": "2027-01-09T10:30:00.000Z",
+      "local": "Salesianos San Miguel",
+      "visitante": "Manzanares Voley B",
+      "pabellon": "San Miguel, Colegio Salesianos",
+      "esManzanares": true,
+      "esLocal": false,
+      "aplazado": false,
+      "direccion": "CABELLO LAPIEDRA, 4",
+      "mapa": "https://www.google.com/maps/search/?api=1&query=SAN MIGUEL, COLEGIO SALESIANOS CABELLO LAPIEDRA, 4, MADRID",
+      "jugado": false,
+      "categoria": "Infantil Femenino B"
+    },
+    {
       "id": 59924,
       "jornada": 11,
       "fechaHora": "2027-01-09T12:30:00.000Z",
@@ -35222,6 +35264,21 @@
       "categoria": "Infantil Femenino A"
     },
     {
+      "id": 63022,
+      "jornada": 11,
+      "fechaHora": "2027-01-09T12:30:00.000Z",
+      "local": "Cuv Alcorcón B",
+      "visitante": "Manzanares Voley A",
+      "pabellon": "Polideportivo Los Cantos",
+      "esManzanares": true,
+      "esLocal": false,
+      "aplazado": false,
+      "direccion": "CALLE LOS CANTOS, 28",
+      "mapa": "https://www.google.com/maps/search/?api=1&query=POLIDEPORTIVO LOS CANTOS CALLE LOS CANTOS, 28, ALCORCÓN",
+      "jugado": false,
+      "categoria": "Cadete Masculino A"
+    },
+    {
       "id": 75839,
       "jornada": 8,
       "fechaHora": "2027-01-10T00:00:00.000Z",
@@ -35233,32 +35290,6 @@
       "aplazado": false,
       "jugado": false,
       "categoria": "Alevín Femenino"
-    },
-    {
-      "id": 73324,
-      "jornada": 11,
-      "fechaHora": "2027-01-10T00:00:00.000Z",
-      "local": "Salesianos San Miguel",
-      "visitante": "Manzanares Voley B",
-      "pabellon": null,
-      "esManzanares": true,
-      "esLocal": false,
-      "aplazado": false,
-      "jugado": false,
-      "categoria": "Infantil Femenino B"
-    },
-    {
-      "id": 59650,
-      "jornada": 11,
-      "fechaHora": "2027-01-10T00:00:00.000Z",
-      "local": "Cuv Alcorcón A",
-      "visitante": "Manzanares Voley A",
-      "pabellon": null,
-      "esManzanares": true,
-      "esLocal": false,
-      "aplazado": false,
-      "jugado": false,
-      "categoria": "Infantil Masculino"
     },
     {
       "id": 57204,
@@ -35298,19 +35329,6 @@
       "aplazado": false,
       "jugado": false,
       "categoria": "Cadete Femenino C"
-    },
-    {
-      "id": 63022,
-      "jornada": 11,
-      "fechaHora": "2027-01-10T00:00:00.000Z",
-      "local": "Cuv Alcorcón B",
-      "visitante": "Manzanares Voley A",
-      "pabellon": null,
-      "esManzanares": true,
-      "esLocal": false,
-      "aplazado": false,
-      "jugado": false,
-      "categoria": "Cadete Masculino A"
     },
     {
       "id": 56813,
