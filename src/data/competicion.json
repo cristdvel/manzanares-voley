@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T15:28:42.037Z",
+  "actualizado": "2026-12-28T05:03:15.507Z",
   "temporada": "2026/2027",
   "grupos": [
     {
@@ -15878,6 +15878,17 @@
               "aplazado": false
             },
             {
+              "id": 63025,
+              "jornada": 11,
+              "fechaHora": "2027-01-09T14:00:00.000Z",
+              "local": "Mintonette CV Pozuelo",
+              "visitante": "Club Voleibol Móstoles B",
+              "pabellon": "Valle De Las Cañas, Ciudad Deportiva",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
               "id": 63024,
               "jornada": 11,
               "fechaHora": "2027-01-09T15:30:00.000Z",
@@ -15921,17 +15932,6 @@
               "esLocal": false,
               "aplazado": false,
               "jugado": false
-            },
-            {
-              "id": 63025,
-              "jornada": 11,
-              "fechaHora": "2027-01-10T00:00:00.000Z",
-              "local": "Mintonette CV Pozuelo",
-              "visitante": "Club Voleibol Móstoles B",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
             }
           ]
         },
