@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T18:40:05.096Z",
+  "actualizado": "2026-12-29T02:48:39.535Z",
   "temporada": "2026/2027",
   "grupos": [
     {
@@ -3059,6 +3059,17 @@
               "aplazado": false
             },
             {
+              "id": 59922,
+              "jornada": 11,
+              "fechaHora": "2027-01-09T12:00:00.000Z",
+              "local": "Cde Voleibol Colmenar A",
+              "visitante": "Dragons Voleibol Moralzarzal Blanco B",
+              "pabellon": "Lorenzo Rico",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
               "id": 59924,
               "jornada": 11,
               "fechaHora": "2027-01-09T12:30:00.000Z",
@@ -3089,17 +3100,6 @@
               "fechaHora": "2027-01-10T00:00:00.000Z",
               "local": "Club Voleibol Torrelodones A",
               "visitante": "Cd Newman A",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
-              "id": 59922,
-              "jornada": 11,
-              "fechaHora": "2027-01-10T00:00:00.000Z",
-              "local": "Cde Voleibol Colmenar A",
-              "visitante": "Dragons Voleibol Moralzarzal Blanco B",
               "pabellon": null,
               "esManzanares": false,
               "esLocal": false,
@@ -5245,10 +5245,10 @@
             {
               "id": 73327,
               "jornada": 11,
-              "fechaHora": "2027-01-10T00:00:00.000Z",
+              "fechaHora": "2027-01-10T09:30:00.000Z",
               "local": "Cde Parla Voley Folder C",
               "visitante": "Cuv Alcorcón Blanco B",
-              "pabellon": null,
+              "pabellon": "Miguel Hernandez, Ceip",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -7358,6 +7358,17 @@
               "jugado": false
             },
             {
+              "id": 59652,
+              "jornada": 11,
+              "fechaHora": "2027-01-09T11:15:00.000Z",
+              "local": "Cde Parla Voley Parlazul",
+              "visitante": "V-Valley CValcalá G1",
+              "pabellon": "Miguel Hernandez, Ceip",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
               "id": 59649,
               "jornada": 11,
               "fechaHora": "2027-01-10T00:00:00.000Z",
@@ -7380,23 +7391,12 @@
               "aplazado": false
             },
             {
-              "id": 59652,
-              "jornada": 11,
-              "fechaHora": "2027-01-10T00:00:00.000Z",
-              "local": "Cde Parla Voley Parlazul",
-              "visitante": "V-Valley CValcalá G1",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
               "id": 59653,
               "jornada": 11,
-              "fechaHora": "2027-01-10T00:00:00.000Z",
+              "fechaHora": "2027-01-10T13:30:00.000Z",
               "local": "CV Tres Cantos",
               "visitante": "Cvleganes.com B",
-              "pabellon": null,
+              "pabellon": "Espacio Enrique Mas, Polideportivo",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -9488,23 +9488,34 @@
           "fecha": "2027-01-10T00:00:00.000Z",
           "partidos": [
             {
+              "id": 57205,
+              "jornada": 11,
+              "fechaHora": "2027-01-09T10:00:00.000Z",
+              "local": "Ucam Torrejón A",
+              "visitante": "CV Collado Villalba A",
+              "pabellon": "M-4 (Sonia Abejón), Pabellón Municipal",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
+              "id": 57207,
+              "jornada": 11,
+              "fechaHora": "2027-01-09T11:00:00.000Z",
+              "local": "A. D. Voleibol Rivas Verde",
+              "visitante": "Cvleganes.com A",
+              "pabellon": "Jose Hierro, Polideportivo",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
               "id": 57206,
               "jornada": 11,
               "fechaHora": "2027-01-09T12:00:00.000Z",
               "local": "Dragons Voleibol Moralzarzal A",
               "visitante": "Feel Alcobendas Negro",
               "pabellon": "Moralzarzal, Pol (Ciudad Deportiva Navafria)",
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
-              "id": 57203,
-              "jornada": 11,
-              "fechaHora": "2027-01-10T00:00:00.000Z",
-              "local": "CV Las Rozas A",
-              "visitante": "Club Voleibol Móstoles A",
-              "pabellon": null,
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -9522,34 +9533,23 @@
               "jugado": false
             },
             {
-              "id": 57205,
-              "jornada": 11,
-              "fechaHora": "2027-01-10T00:00:00.000Z",
-              "local": "Ucam Torrejón A",
-              "visitante": "CV Collado Villalba A",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
-              "id": 57207,
-              "jornada": 11,
-              "fechaHora": "2027-01-10T00:00:00.000Z",
-              "local": "A. D. Voleibol Rivas Verde",
-              "visitante": "Cvleganes.com A",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
               "id": 57208,
               "jornada": 11,
               "fechaHora": "2027-01-10T00:00:00.000Z",
               "local": "Cvleganes.com B",
               "visitante": "CV Sanse Rojo",
               "pabellon": null,
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
+              "id": 57203,
+              "jornada": 11,
+              "fechaHora": "2027-01-10T11:00:00.000Z",
+              "local": "CV Las Rozas A",
+              "visitante": "Club Voleibol Móstoles A",
+              "pabellon": "Centro Deportivo Y Cultural - La Marazuela",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -11639,17 +11639,6 @@
               "aplazado": false
             },
             {
-              "id": 67210,
-              "jornada": 11,
-              "fechaHora": "2027-01-10T00:00:00.000Z",
-              "local": "Gsd Las Suertes",
-              "visitante": "Las Nieves A",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
               "id": 67213,
               "jornada": 11,
               "fechaHora": "2027-01-10T00:00:00.000Z",
@@ -11664,10 +11653,21 @@
             {
               "id": 67214,
               "jornada": 11,
-              "fechaHora": "2027-01-10T00:00:00.000Z",
+              "fechaHora": "2027-01-10T11:30:00.000Z",
               "local": "CV Nueva Castilla A",
               "visitante": "Grupo Egido Pinto B",
-              "pabellon": null,
+              "pabellon": "Pabellon Nueva Castilla",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
+              "id": 67210,
+              "jornada": 11,
+              "fechaHora": "2027-01-10T15:00:00.000Z",
+              "local": "Gsd Las Suertes",
+              "visitante": "Las Nieves A",
+              "pabellon": "Gsd Las Suertes",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -11675,10 +11675,10 @@
             {
               "id": 67215,
               "jornada": 11,
-              "fechaHora": "2027-01-10T00:00:00.000Z",
+              "fechaHora": "2027-01-10T18:00:00.000Z",
               "local": "Cde Parla Voley Parlazul B",
               "visitante": "Cuv Alcorcón Blanco",
-              "pabellon": null,
+              "pabellon": "Miguel Hernandez, Ceip",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -13794,17 +13794,6 @@
               "aplazado": false
             },
             {
-              "id": 72197,
-              "jornada": 11,
-              "fechaHora": "2027-01-10T00:00:00.000Z",
-              "local": "Cde Parla Voley Maxcolchon E Cadete Femenino",
-              "visitante": "CV Aranjuez",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
               "id": 72199,
               "jornada": 11,
               "fechaHora": "2027-01-10T00:00:00.000Z",
@@ -13815,6 +13804,17 @@
               "esLocal": true,
               "aplazado": false,
               "jugado": false
+            },
+            {
+              "id": 72197,
+              "jornada": 11,
+              "fechaHora": "2027-01-10T14:45:00.000Z",
+              "local": "Cde Parla Voley Maxcolchon E Cadete Femenino",
+              "visitante": "CV Aranjuez",
+              "pabellon": "Miguel Hernandez, Ceip",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
             }
           ]
         },
@@ -19730,6 +19730,17 @@
           "fecha": "2027-01-10T00:00:00.000Z",
           "partidos": [
             {
+              "id": 56815,
+              "jornada": 13,
+              "fechaHora": "2027-01-09T15:30:00.000Z",
+              "local": "Baumit CV Collado Villalba",
+              "visitante": "Club Voleibol Móstoles A",
+              "pabellon": "Antonio Machado, Colegio",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
               "id": 56816,
               "jornada": 13,
               "fechaHora": "2027-01-09T16:00:00.000Z",
@@ -19739,6 +19750,20 @@
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
+            },
+            {
+              "id": 56813,
+              "jornada": 13,
+              "fechaHora": "2027-01-09T17:00:00.000Z",
+              "local": "CV Las Rozas A",
+              "visitante": "Manzanares Voley A",
+              "pabellon": "Centro Deportivo Y Cultural - La Marazuela",
+              "esManzanares": true,
+              "esLocal": false,
+              "aplazado": false,
+              "direccion": "CALLE ACANTO, 8",
+              "mapa": "https://www.google.com/maps/search/?api=1&query=CENTRO DEPORTIVO Y CULTURAL - LA MARAZUELA CALLE ACANTO, 8, LAS ROZAS DE MADRID",
+              "jugado": false
             },
             {
               "id": 56812,
@@ -19752,46 +19777,23 @@
               "aplazado": false
             },
             {
-              "id": 56813,
-              "jornada": 13,
-              "fechaHora": "2027-01-10T00:00:00.000Z",
-              "local": "CV Las Rozas A",
-              "visitante": "Manzanares Voley A",
-              "pabellon": null,
-              "esManzanares": true,
-              "esLocal": false,
-              "aplazado": false,
-              "jugado": false
-            },
-            {
-              "id": 56814,
-              "jornada": 13,
-              "fechaHora": "2027-01-10T00:00:00.000Z",
-              "local": "Ucam Torrejón A",
-              "visitante": "Assa Abloy Sanse",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
-              "id": 56815,
-              "jornada": 13,
-              "fechaHora": "2027-01-10T00:00:00.000Z",
-              "local": "Baumit CV Collado Villalba",
-              "visitante": "Club Voleibol Móstoles A",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
               "id": 56817,
               "jornada": 13,
               "fechaHora": "2027-01-10T00:00:00.000Z",
               "local": "Feel Alcobendas Negro",
               "visitante": "VP Madrid A Amarillo Juvenil Femenino",
               "pabellon": null,
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
+              "id": 56814,
+              "jornada": 13,
+              "fechaHora": "2027-01-10T14:00:00.000Z",
+              "local": "Ucam Torrejón A",
+              "visitante": "Assa Abloy Sanse",
+              "pabellon": "M-4 (Sonia Abejón), Pabellón Municipal",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -20664,13 +20666,15 @@
         {
           "id": 56813,
           "jornada": 13,
-          "fechaHora": "2027-01-10T00:00:00.000Z",
+          "fechaHora": "2027-01-09T17:00:00.000Z",
           "local": "CV Las Rozas A",
           "visitante": "Manzanares Voley A",
-          "pabellon": null,
+          "pabellon": "Centro Deportivo Y Cultural - La Marazuela",
           "esManzanares": true,
           "esLocal": false,
           "aplazado": false,
+          "direccion": "CALLE ACANTO, 8",
+          "mapa": "https://www.google.com/maps/search/?api=1&query=CENTRO DEPORTIVO Y CULTURAL - LA MARAZUELA CALLE ACANTO, 8, LAS ROZAS DE MADRID",
           "jugado": false
         },
         {
@@ -21745,6 +21749,17 @@
               "aplazado": false
             },
             {
+              "id": 60945,
+              "jornada": 11,
+              "fechaHora": "2027-01-09T18:30:00.000Z",
+              "local": "B. M. 2 Ciudad Getafe",
+              "visitante": "Cuv Alcorcón Blanco",
+              "pabellon": "Amanecer, Colegio",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
               "id": 60941,
               "jornada": 11,
               "fechaHora": "2027-01-10T00:00:00.000Z",
@@ -21754,18 +21769,6 @@
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
-            },
-            {
-              "id": 60942,
-              "jornada": 11,
-              "fechaHora": "2027-01-10T00:00:00.000Z",
-              "local": "Abv Boadilla B",
-              "visitante": "Manzanares Voley B",
-              "pabellon": null,
-              "esManzanares": true,
-              "esLocal": false,
-              "aplazado": false,
-              "jugado": false
             },
             {
               "id": 60943,
@@ -21790,15 +21793,18 @@
               "aplazado": false
             },
             {
-              "id": 60945,
+              "id": 60942,
               "jornada": 11,
-              "fechaHora": "2027-01-10T00:00:00.000Z",
-              "local": "B. M. 2 Ciudad Getafe",
-              "visitante": "Cuv Alcorcón Blanco",
-              "pabellon": null,
-              "esManzanares": false,
+              "fechaHora": "2027-01-10T14:00:00.000Z",
+              "local": "Abv Boadilla B",
+              "visitante": "Manzanares Voley B",
+              "pabellon": "Ceip Principe Don Felipe",
+              "esManzanares": true,
               "esLocal": false,
-              "aplazado": false
+              "aplazado": false,
+              "direccion": "C. JUAN CARLOS I, 40",
+              "mapa": "https://www.google.com/maps/search/?api=1&query=CEIP PRINCIPE DON FELIPE C. JUAN CARLOS I, 40, BOADILLA DEL MONTE, MADRID",
+              "jugado": false
             }
           ]
         },
@@ -22780,13 +22786,15 @@
         {
           "id": 60942,
           "jornada": 11,
-          "fechaHora": "2027-01-10T00:00:00.000Z",
+          "fechaHora": "2027-01-10T14:00:00.000Z",
           "local": "Abv Boadilla B",
           "visitante": "Manzanares Voley B",
-          "pabellon": null,
+          "pabellon": "Ceip Principe Don Felipe",
           "esManzanares": true,
           "esLocal": false,
           "aplazado": false,
+          "direccion": "C. JUAN CARLOS I, 40",
+          "mapa": "https://www.google.com/maps/search/?api=1&query=CEIP PRINCIPE DON FELIPE C. JUAN CARLOS I, 40, BOADILLA DEL MONTE, MADRID",
           "jugado": false
         },
         {
@@ -27606,12 +27614,34 @@
           "fecha": "2027-01-10T00:00:00.000Z",
           "partidos": [
             {
+              "id": 57349,
+              "jornada": 12,
+              "fechaHora": "2027-01-09T16:00:00.000Z",
+              "local": "CV Sanse",
+              "visitante": "Feel Alcobendas",
+              "pabellon": "Centro Velodromo, Polid (Eduardo Lopez Mateo)",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
               "id": 57350,
               "jornada": 12,
               "fechaHora": "2027-01-09T19:30:00.000Z",
               "local": "Cde Parla Voley Ortopedia A",
               "visitante": "V-Valley CValcalá G1",
               "pabellon": "Miguel Hernandez, Ceip",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
+              "id": 57353,
+              "jornada": 12,
+              "fechaHora": "2027-01-09T19:30:00.000Z",
+              "local": "Ucam Torrejón",
+              "visitante": "CV Collado Villalba",
+              "pabellon": "M-4 (Sonia Abejón), Pabellón Municipal",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -27629,12 +27659,12 @@
               "jugado": false
             },
             {
-              "id": 57349,
+              "id": 57352,
               "jornada": 12,
-              "fechaHora": "2027-01-10T00:00:00.000Z",
-              "local": "CV Sanse",
-              "visitante": "Feel Alcobendas",
-              "pabellon": null,
+              "fechaHora": "2027-01-10T10:00:00.000Z",
+              "local": "Cuv Alcorcón Azul",
+              "visitante": "CV Las Rozas A",
+              "pabellon": "Polideportivo Los Cantos",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -27642,32 +27672,10 @@
             {
               "id": 57351,
               "jornada": 12,
-              "fechaHora": "2027-01-10T00:00:00.000Z",
+              "fechaHora": "2027-01-10T18:00:00.000Z",
               "local": "CV Nueva Castilla",
               "visitante": "Cvleganes.com",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
-              "id": 57353,
-              "jornada": 12,
-              "fechaHora": "2027-01-10T00:00:00.000Z",
-              "local": "Ucam Torrejón",
-              "visitante": "CV Collado Villalba",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
-              "id": 57352,
-              "jornada": 12,
-              "fechaHora": "2027-01-10T10:00:00.000Z",
-              "local": "Cuv Alcorcón Azul",
-              "visitante": "CV Las Rozas A",
-              "pabellon": "Polideportivo Los Cantos",
+              "pabellon": "Pabellon Nueva Castilla",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -29992,6 +30000,28 @@
           "fecha": "2027-01-10T00:00:00.000Z",
           "partidos": [
             {
+              "id": 61251,
+              "jornada": 13,
+              "fechaHora": "2027-01-09T18:30:00.000Z",
+              "local": "CV Yma Majadahonda Junior Femenino",
+              "visitante": "Stars Sport Madrid",
+              "pabellon": "Principe Felipe, Polideportivo",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
+              "id": 61250,
+              "jornada": 13,
+              "fechaHora": "2027-01-09T20:00:00.000Z",
+              "local": "B. M. 2 De Mayo",
+              "visitante": "CV Getafe Azul",
+              "pabellon": "Amanecer, Colegio",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
               "id": 61247,
               "jornada": 13,
               "fechaHora": "2027-01-10T00:00:00.000Z",
@@ -30026,28 +30056,6 @@
               "jugado": false
             },
             {
-              "id": 61250,
-              "jornada": 13,
-              "fechaHora": "2027-01-10T00:00:00.000Z",
-              "local": "B. M. 2 De Mayo",
-              "visitante": "CV Getafe Azul",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
-              "id": 61251,
-              "jornada": 13,
-              "fechaHora": "2027-01-10T00:00:00.000Z",
-              "local": "CV Yma Majadahonda Junior Femenino",
-              "visitante": "Stars Sport Madrid",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
               "id": 61252,
               "jornada": 13,
               "fechaHora": "2027-01-10T00:00:00.000Z",
@@ -30061,10 +30069,10 @@
             {
               "id": 61253,
               "jornada": 13,
-              "fechaHora": "2027-01-10T00:00:00.000Z",
+              "fechaHora": "2027-01-10T17:30:00.000Z",
               "local": "Cde Voleibol Colmenar A",
               "visitante": "Chv1995 Arganzuela",
-              "pabellon": null,
+              "pabellon": "Lorenzo Rico",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -32501,17 +32509,6 @@
               "aplazado": false
             },
             {
-              "id": 58136,
-              "jornada": 11,
-              "fechaHora": "2027-01-10T00:00:00.000Z",
-              "local": "CV Bulldogs A",
-              "visitante": "Club Voleibol Torrelodones B",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
               "id": 58137,
               "jornada": 11,
               "fechaHora": "2027-01-10T00:00:00.000Z",
@@ -32533,6 +32530,17 @@
               "esLocal": true,
               "aplazado": false,
               "jugado": false
+            },
+            {
+              "id": 58136,
+              "jornada": 11,
+              "fechaHora": "2027-01-10T09:30:00.000Z",
+              "local": "CV Bulldogs A",
+              "visitante": "Club Voleibol Torrelodones B",
+              "pabellon": "Universidad Camilo Jose Cela, Pabellon",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
             },
             {
               "id": 58139,
@@ -35279,6 +35287,21 @@
       "categoria": "Cadete Masculino A"
     },
     {
+      "id": 56813,
+      "jornada": 13,
+      "fechaHora": "2027-01-09T17:00:00.000Z",
+      "local": "CV Las Rozas A",
+      "visitante": "Manzanares Voley A",
+      "pabellon": "Centro Deportivo Y Cultural - La Marazuela",
+      "esManzanares": true,
+      "esLocal": false,
+      "aplazado": false,
+      "direccion": "CALLE ACANTO, 8",
+      "mapa": "https://www.google.com/maps/search/?api=1&query=CENTRO DEPORTIVO Y CULTURAL - LA MARAZUELA CALLE ACANTO, 8, LAS ROZAS DE MADRID",
+      "jugado": false,
+      "categoria": "Juvenil Femenino A"
+    },
+    {
       "id": 75839,
       "jornada": 8,
       "fechaHora": "2027-01-10T00:00:00.000Z",
@@ -35331,32 +35354,6 @@
       "categoria": "Cadete Femenino C"
     },
     {
-      "id": 56813,
-      "jornada": 13,
-      "fechaHora": "2027-01-10T00:00:00.000Z",
-      "local": "CV Las Rozas A",
-      "visitante": "Manzanares Voley A",
-      "pabellon": null,
-      "esManzanares": true,
-      "esLocal": false,
-      "aplazado": false,
-      "jugado": false,
-      "categoria": "Juvenil Femenino A"
-    },
-    {
-      "id": 60942,
-      "jornada": 11,
-      "fechaHora": "2027-01-10T00:00:00.000Z",
-      "local": "Abv Boadilla B",
-      "visitante": "Manzanares Voley B",
-      "pabellon": null,
-      "esManzanares": true,
-      "esLocal": false,
-      "aplazado": false,
-      "jugado": false,
-      "categoria": "Juvenil Femenino B"
-    },
-    {
       "id": 62656,
       "jornada": 11,
       "fechaHora": "2027-01-10T00:00:00.000Z",
@@ -35407,6 +35404,21 @@
       "aplazado": false,
       "jugado": false,
       "categoria": "Sénior Femenino"
+    },
+    {
+      "id": 60942,
+      "jornada": 11,
+      "fechaHora": "2027-01-10T14:00:00.000Z",
+      "local": "Abv Boadilla B",
+      "visitante": "Manzanares Voley B",
+      "pabellon": "Ceip Principe Don Felipe",
+      "esManzanares": true,
+      "esLocal": false,
+      "aplazado": false,
+      "direccion": "C. JUAN CARLOS I, 40",
+      "mapa": "https://www.google.com/maps/search/?api=1&query=CEIP PRINCIPE DON FELIPE C. JUAN CARLOS I, 40, BOADILLA DEL MONTE, MADRID",
+      "jugado": false,
+      "categoria": "Juvenil Femenino B"
     },
     {
       "id": 63029,
