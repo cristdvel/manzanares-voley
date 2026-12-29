@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T16:00:23.800Z",
+  "actualizado": "2026-12-29T00:37:09.828Z",
   "sedes": [
     {
       "id": "almeria",
@@ -82,7 +82,7 @@
               "id": 5209,
               "fechaHora": "2026-12-29T11:30:00.000Z",
               "local": "Manzanares Voley A",
-              "visitante": "Puestos 9-16 - Grupo 54 - 1",
+              "visitante": "Cvb Barça Grana",
               "esLocal": true,
               "pabellon": "Pabellon Moises Ruiz",
               "pista": "3",
@@ -208,16 +208,16 @@
               "fase": "PUESTOS 7-12",
               "grupo": "GRUPO 3",
               "aplazado": false,
-              "jugado": false,
+              "jugado": true,
               "enJuego": false,
-              "setsLocal": 0,
+              "setsLocal": 2,
               "setsVisitante": 0,
-              "parciales": ""
+              "parciales": "25-7, 25-14"
             },
             {
               "id": 8161,
               "fechaHora": "2026-12-29T13:00:00.000Z",
-              "local": "Fase de Grupos - Grupo Grupo E - 2",
+              "local": "C.V. Al-Kazar Azul",
               "visitante": "Manzanares Voley B",
               "esLocal": false,
               "pabellon": "Pabellón de Deportes Infanta Cristina",
@@ -496,7 +496,7 @@
               "id": 5808,
               "fechaHora": "2026-12-29T16:00:00.000Z",
               "local": "Manzanares Voley A",
-              "visitante": "Fase de Grupos - Grupo Grupo F - 4",
+              "visitante": "Las Viñas",
               "esLocal": true,
               "pabellon": "San Isidro",
               "pista": "3",
@@ -577,7 +577,7 @@
                 },
                 {
                   "pos": 3,
-                  "equipo": "Por Decidir",
+                  "equipo": "Las Viñas",
                   "esManzanares": false,
                   "pts": 0,
                   "pj": 0,
@@ -807,11 +807,11 @@
               "fase": "PUESTOS 9-12",
               "grupo": "GRUPO 3",
               "aplazado": false,
-              "jugado": false,
+              "jugado": true,
               "enJuego": false,
-              "setsLocal": 0,
+              "setsLocal": 2,
               "setsVisitante": 0,
-              "parciales": ""
+              "parciales": "25-21, 25-8"
             },
             {
               "id": 8268,
@@ -888,6 +888,15 @@
               "filas": [
                 {
                   "pos": 1,
+                  "equipo": "Manzanares Voley",
+                  "esManzanares": true,
+                  "pts": 2,
+                  "pj": 1,
+                  "setsFavor": 2,
+                  "setsContra": 0
+                },
+                {
+                  "pos": 2,
                   "equipo": "Vp Madrid Amarillo A C.E.",
                   "esManzanares": false,
                   "pts": 2,
@@ -896,7 +905,7 @@
                   "setsContra": 1
                 },
                 {
-                  "pos": 2,
+                  "pos": 3,
                   "equipo": "A. D. Voleibol Rivas",
                   "esManzanares": false,
                   "pts": 1,
@@ -905,22 +914,13 @@
                   "setsContra": 2
                 },
                 {
-                  "pos": 3,
-                  "equipo": "Manzanares Voley",
-                  "esManzanares": true,
-                  "pts": 0,
-                  "pj": 0,
-                  "setsFavor": 0,
-                  "setsContra": 0
-                },
-                {
                   "pos": 4,
                   "equipo": "Sporting Río Duero",
                   "esManzanares": false,
-                  "pts": 0,
-                  "pj": 0,
+                  "pts": 1,
+                  "pj": 1,
                   "setsFavor": 0,
-                  "setsContra": 0
+                  "setsContra": 2
                 }
               ]
             }
@@ -1128,7 +1128,7 @@
               "id": 7770,
               "fechaHora": "2026-12-29T18:00:00.000Z",
               "local": "Manzanares Voley",
-              "visitante": "Fase de Grupos - Grupo Grupo D - 4",
+              "visitante": "Ucam Torrejon",
               "esLocal": true,
               "pabellon": "Multiusos",
               "pista": "3",
@@ -1277,7 +1277,7 @@
               "filas": [
                 {
                   "pos": 1,
-                  "equipo": "CV Leganés B",
+                  "equipo": "RGC Covadonga A",
                   "esManzanares": false,
                   "pts": 5,
                   "pj": 3,
@@ -1286,7 +1286,7 @@
                 },
                 {
                   "pos": 2,
-                  "equipo": "RGC Covadonga A",
+                  "equipo": "CV Leganés B",
                   "esManzanares": false,
                   "pts": 5,
                   "pj": 3,
