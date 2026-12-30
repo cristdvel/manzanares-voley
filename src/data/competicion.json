@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T22:01:58.927Z",
+  "actualizado": "2026-12-30T15:50:07.930Z",
   "temporada": "2026/2027",
   "grupos": [
     {
@@ -19772,10 +19772,10 @@
             {
               "id": 56812,
               "jornada": 13,
-              "fechaHora": "2027-01-10T00:00:00.000Z",
+              "fechaHora": "2027-01-10T11:30:00.000Z",
               "local": "V-Valley CValcalá G1",
               "visitante": "Chv1995 A",
-              "pabellon": null,
+              "pabellon": "La Nevera (Pabellón Demetrio Lozano)",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -25490,6 +25490,17 @@
               "jugado": false
             },
             {
+              "id": 62661,
+              "jornada": 12,
+              "fechaHora": "2027-01-16T19:30:00.000Z",
+              "local": "Club Voleibol Torrelodones",
+              "visitante": "A.D.perales",
+              "pabellon": "Cerrobuenavista, Polideportivo Municipal",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
               "id": 62658,
               "jornada": 12,
               "fechaHora": "2027-01-17T00:00:00.000Z",
@@ -25506,17 +25517,6 @@
               "fechaHora": "2027-01-17T00:00:00.000Z",
               "local": "CV Aranjuez",
               "visitante": "Cuv Alcorcón B",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
-              "id": 62661,
-              "jornada": 12,
-              "fechaHora": "2027-01-17T00:00:00.000Z",
-              "local": "Club Voleibol Torrelodones",
-              "visitante": "A.D.perales",
               "pabellon": null,
               "esManzanares": false,
               "esLocal": false,
