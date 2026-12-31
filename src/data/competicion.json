@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T15:50:07.930Z",
+  "actualizado": "2026-12-31T16:01:40.247Z",
   "temporada": "2026/2027",
   "grupos": [
     {
@@ -19734,17 +19734,6 @@
           "fecha": "2027-01-10T00:00:00.000Z",
           "partidos": [
             {
-              "id": 56815,
-              "jornada": 13,
-              "fechaHora": "2027-01-09T15:30:00.000Z",
-              "local": "Baumit CV Collado Villalba",
-              "visitante": "Club Voleibol Móstoles A",
-              "pabellon": "Antonio Machado, Colegio",
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
               "id": 56816,
               "jornada": 13,
               "fechaHora": "2027-01-09T16:00:00.000Z",
@@ -19768,6 +19757,17 @@
               "direccion": "CALLE ACANTO, 8",
               "mapa": "https://www.google.com/maps/search/?api=1&query=CENTRO DEPORTIVO Y CULTURAL - LA MARAZUELA CALLE ACANTO, 8, LAS ROZAS DE MADRID",
               "jugado": false
+            },
+            {
+              "id": 56815,
+              "jornada": 13,
+              "fechaHora": "2027-01-09T17:15:00.000Z",
+              "local": "Baumit CV Collado Villalba",
+              "visitante": "Club Voleibol Móstoles A",
+              "pabellon": "Antonio Machado, Colegio",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
             },
             {
               "id": 56812,
