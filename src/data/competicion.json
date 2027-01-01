@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T16:01:40.247Z",
+  "actualizado": "2027-01-01T01:14:07.265Z",
   "temporada": "2026/2027",
   "grupos": [
     {
@@ -30030,17 +30030,6 @@
               "aplazado": false
             },
             {
-              "id": 61247,
-              "jornada": 13,
-              "fechaHora": "2027-01-10T00:00:00.000Z",
-              "local": "Cd Newman B",
-              "visitante": "Cde Voleibol Colmenar B",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
               "id": 61249,
               "jornada": 13,
               "fechaHora": "2027-01-10T00:00:00.000Z",
@@ -30059,6 +30048,17 @@
               "local": "Chv1995 B",
               "visitante": "Salesianos Estrecho Auxiliadora",
               "pabellon": null,
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
+              "id": 61247,
+              "jornada": 13,
+              "fechaHora": "2027-01-10T11:00:00.000Z",
+              "local": "Cd Newman B",
+              "visitante": "Cde Voleibol Colmenar B",
+              "pabellon": "Club Deportivo Newman",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
