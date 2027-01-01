@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T01:14:07.265Z",
+  "actualizado": "2027-01-01T21:59:39.792Z",
   "temporada": "2026/2027",
   "grupos": [
     {
@@ -7369,23 +7369,23 @@
               "aplazado": false
             },
             {
+              "id": 59651,
+              "jornada": 11,
+              "fechaHora": "2027-01-09T12:00:00.000Z",
+              "local": "Chv1995 A",
+              "visitante": "CV Collado Villalba A",
+              "pabellon": "Pabellón 5 Torres",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
               "id": 59653,
               "jornada": 11,
               "fechaHora": "2027-01-09T12:30:00.000Z",
               "local": "CV Tres Cantos",
               "visitante": "Cvleganes.com B",
               "pabellon": "Espacio Enrique Mas, Polideportivo",
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
-              "id": 59651,
-              "jornada": 11,
-              "fechaHora": "2027-01-10T00:00:00.000Z",
-              "local": "Chv1995 A",
-              "visitante": "CV Collado Villalba A",
-              "pabellon": null,
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
@@ -30092,6 +30092,17 @@
           "fecha": "2027-01-17T00:00:00.000Z",
           "partidos": [
             {
+              "id": 61260,
+              "jornada": 14,
+              "fechaHora": "2027-01-16T18:00:00.000Z",
+              "local": "Cd Newman B",
+              "visitante": "CV Bulldogs B Junior Femenino",
+              "pabellon": "Club Deportivo Newman",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
               "id": 61254,
               "jornada": 14,
               "fechaHora": "2027-01-17T00:00:00.000Z",
@@ -30153,17 +30164,6 @@
               "fechaHora": "2027-01-17T00:00:00.000Z",
               "local": "Saint Louis Morillon",
               "visitante": "CV Las Rozas B",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
-              "id": 61260,
-              "jornada": 14,
-              "fechaHora": "2027-01-17T00:00:00.000Z",
-              "local": "Cd Newman B",
-              "visitante": "CV Bulldogs B Junior Femenino",
               "pabellon": null,
               "esManzanares": false,
               "esLocal": false,
@@ -32508,10 +32508,10 @@
             {
               "id": 58135,
               "jornada": 11,
-              "fechaHora": "2027-01-10T00:00:00.000Z",
+              "fechaHora": "2027-01-09T20:00:00.000Z",
               "local": "Cd Newman A",
               "visitante": "CV Nueva Castilla",
-              "pabellon": null,
+              "pabellon": "Club Deportivo Newman",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
