@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T21:59:39.792Z",
+  "actualizado": "2027-01-02T05:06:29.969Z",
   "temporada": "2026/2027",
   "grupos": [
     {
@@ -30042,17 +30042,6 @@
               "jugado": false
             },
             {
-              "id": 61252,
-              "jornada": 13,
-              "fechaHora": "2027-01-10T00:00:00.000Z",
-              "local": "Chv1995 B",
-              "visitante": "Salesianos Estrecho Auxiliadora",
-              "pabellon": null,
-              "esManzanares": false,
-              "esLocal": false,
-              "aplazado": false
-            },
-            {
               "id": 61247,
               "jornada": 13,
               "fechaHora": "2027-01-10T11:00:00.000Z",
@@ -30070,6 +30059,17 @@
               "local": "Saint Louis Morillon",
               "visitante": "CV Bulldogs B Junior Femenino",
               "pabellon": "Colegio Saint Louis Des Francais",
+              "esManzanares": false,
+              "esLocal": false,
+              "aplazado": false
+            },
+            {
+              "id": 61252,
+              "jornada": 13,
+              "fechaHora": "2027-01-10T13:00:00.000Z",
+              "local": "Chv1995 B",
+              "visitante": "Salesianos Estrecho Auxiliadora",
+              "pabellon": "Ceip Antonio Fontán",
               "esManzanares": false,
               "esLocal": false,
               "aplazado": false
